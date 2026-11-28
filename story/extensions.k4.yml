@@ -218,7 +218,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -236,7 +236,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:1
@@ -310,7 +310,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:11
@@ -334,7 +334,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -347,7 +347,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:12
@@ -384,7 +384,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -402,7 +402,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:13
@@ -476,7 +476,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:23
@@ -500,7 +500,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -513,7 +513,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:24
@@ -550,7 +550,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -568,7 +568,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:25
@@ -642,7 +642,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:35
@@ -666,7 +666,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -679,7 +679,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:36
@@ -716,7 +716,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -734,7 +734,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:37
@@ -808,7 +808,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:47
@@ -832,7 +832,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -845,7 +845,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:48
@@ -882,7 +882,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -900,7 +900,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:49
@@ -974,7 +974,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:59
@@ -998,7 +998,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -1011,7 +1011,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:60
@@ -1048,7 +1048,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -1066,7 +1066,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:61
@@ -1141,7 +1141,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:71
@@ -1165,7 +1165,7 @@ scenes:
     - Moko.hide: {}
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:0
@@ -1178,7 +1178,7 @@ scenes:
         scale: 9.5
     - AdvanceCue.show:
         skin: AdvanceCue
-        x: 220
+        x: 216
         y: -151
         scale: 100
     - broadcastMessageAndWait: reading:72
