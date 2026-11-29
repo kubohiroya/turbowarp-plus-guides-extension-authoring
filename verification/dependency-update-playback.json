@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "headless": true,
+  "editorRevision": "bccf1c0fcac5707351ea7c7a1f4c01008de4a352",
+  "artifact": {
+    "filename": "extensions-4.0.sb3",
+    "bytes": 5231541,
+    "sha256": "e67ecce38c8d1d4b8282a108f037ca03cb67e841dfc186b42c4f163dbc3e4bbf"
+  },
+  "guideOutcome": {
+    "result": "",
+    "reason": "not-attached",
+    "searchTarget": false
+  },
+  "projectSource": "Local SB3 supplied to the published Editor",
+  "checks": [
+    "rendered canvas pixels show at least two source-defined blink transitions (ghost 0/80) while both actors are hidden",
+    "upper-left background, avatar, and Space each advance a single read; holding the pointer down does not skip",
+    "quiz and recap are readable without avatars; wrong answer retries and menu navigation still works",
+    "lower-right click advances while the cue is dimmed; blank clicks do not choose a menu item"
+  ]
+}
