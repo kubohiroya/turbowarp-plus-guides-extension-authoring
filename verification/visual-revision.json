@@ -1,0 +1,22 @@
+{
+  "headless": true,
+  "editorRevision": "dc09164e1633a7fe6bd8badafd9bfc91a707ce57",
+  "artifact": {
+    "filename": "extensions-4.0.sb3",
+    "bytes": 2498400,
+    "sha256": "61ded9b4d5eed6538102ca6f9dd7198975d76aec9d65f7585130f83ec10585f0"
+  },
+  "stageVisuals": 6,
+  "observedDialogueCostumes": [
+    "MokoSurprise",
+    "PuraSurprise",
+    "PuraExplain",
+    "MokoIdle",
+    "MokoThink",
+    "MokoExplain"
+  ],
+  "checks": [
+    "diagram, read pacing, expression switches",
+    "wrong-answer retry, both celebrations, return to menu"
+  ]
+}
