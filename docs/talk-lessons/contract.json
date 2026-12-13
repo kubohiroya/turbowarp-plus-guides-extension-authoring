@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "id": "extension-authoring-contract",
+  "title": "拡張づくり：見た目と処理",
+  "summary": "宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。",
+  "sprite": "assets/contract.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "ブロックの見た目は出たのに、クリックしても期待した処理が動かない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "表示用の文と、内部で呼ぶメソッド名の対応を調べたいのかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "そう。どの名前が一致していなければいけないか知りたい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "getInfoって「情報ください！」と大声で言う関数？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "エディタへブロックの説明を渡すメソッドだよ。拡張のid、表示名、ブロック一覧などを返すんだ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "表示名は変えられるけど、idは作品の識別に使うんだね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "そう。英数字の適切なidを選び、他の拡張と衝突させない。公開後に変えると既存作品との関係が変わり得るよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-4",
+          "actor": "moko",
+          "text": "opcodeがgreetなら、実装もgreet(args)。名前がつながっている！",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-5",
+          "actor": "pura",
+          "text": "見た目のtextと、内部の識別子opcodeは別。翻訳で表示文を変えても、内部の約束は保つとよいね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-6",
+          "actor": "moko",
+          "text": "ブロックの形は全部丸にする？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-7",
+          "actor": "pura",
+          "text": "値を返すreporter、真偽を返すboolean、動作するcommandなど、使う側が期待する役割に合わせよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-8",
+          "actor": "moko",
+          "text": "最後にScratch.extensions.registerで登録すると、エディタに見つけてもらえるんだ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-9",
+          "actor": "pura",
+          "text": "宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さな状態で確認しよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「見た目と処理」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。追加される講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-contract"
+            },
+            {
+              "label": "あいさつ拡張のJavaScript例",
+              "url": "../examples/greeting-extension.js"
+            },
+            {
+              "label": "機能ガイド：拡張を読み込む",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/open/"
+            },
+            {
+              "label": "機能ガイド：テストを開発に組み込む",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "例のgetInfoでidがpuramokolesson、最初のopcodeがgreetであることを確認しよう。表示文のNAMEとargumentsのNAMEも照合する。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "あいさつ拡張のJavaScript例",
+              "url": "../examples/greeting-extension.js"
+            }
+          ]
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "同じクラスのgreet(args)を見つけるね。args.NAMEを文字列に変えて「さん」をつなぎ、returnしている。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "opcodeがgreetのブロックの処理は？\nA：対応するgreetメソッドに書く\nB：表示名と同じ文章のファイルを作ればよい\n自分の答えを考えてから「次」で説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "操作した場所と結果を自分で確かめるね。\ngetInfoはブロックの説明を返す\nopcodeと処理メソッドを対応させる\n表示文と内部の識別子を区別する",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-contract"
+            },
+            {
+              "label": "あいさつ拡張のJavaScript例",
+              "url": "../examples/greeting-extension.js"
+            },
+            {
+              "label": "機能ガイド：拡張を読み込む",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/open/"
+            },
+            {
+              "label": "機能ガイド：テストを開発に組み込む",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

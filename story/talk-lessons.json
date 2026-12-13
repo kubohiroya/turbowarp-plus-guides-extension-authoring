@@ -1,0 +1,296 @@
+{
+  "id": "extension-authoring",
+  "name": "拡張づくり",
+  "intro": "ブロックの宣言・入力・状態・待機を、比較用スプライトと実際のJavaScript例で確かめます。",
+  "units": {
+    "first": {
+      "summary": "標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。",
+      "want": "「モコさん」と返す自分のブロックを一つ作ってみたい。",
+      "clarify": "まず表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたいのかな？",
+      "answer": "うん。標準ブロックと同じ結果になることを確認したい。",
+      "steps": [
+        {
+          "text": "講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "JavaScript例を開き、getInfoの宣言とgreetの処理を読むね。ネット通信やファイル操作をしない例だよ。",
+          "target": "code.workspace",
+          "links": [
+            {
+              "label": "あいさつ拡張のJavaScript例",
+              "url": "../examples/greeting-extension.js"
+            }
+          ]
+        },
+        {
+          "text": "練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込もう。読み込み方法は利用しているEditorの機能ガイドで確認する。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。",
+          "target": "code.workspace"
+        }
+      ],
+      "cautions": [
+        "「とびだすガイド」をオンにしても、教材のJavaScript例を信用・実行したことにはならない。読み込むコードと権限は別に確認する。",
+        "標準の比較コードが動くことは、JavaScript拡張が読み込めた証拠ではない。追加カテゴリと実際の結果の両方を見る。"
+      ],
+      "featureReplacements": {
+        "8": "完成例は教材のリンクから読めるよ。講座の会話を読むために、その例を読み込む必要はないんだ。"
+      },
+      "preparation": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。追加される講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+      "links": [
+        {
+          "label": "あいさつ拡張のJavaScript例",
+          "url": "../examples/greeting-extension.js"
+        },
+        {
+          "label": "機能ガイド：拡張を読み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/open/"
+        },
+        {
+          "label": "機能ガイド：テストを開発に組み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+        }
+      ]
+    },
+    "contract": {
+      "summary": "宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。",
+      "want": "ブロックの見た目は出たのに、クリックしても期待した処理が動かない。",
+      "clarify": "表示用の文と、内部で呼ぶメソッド名の対応を調べたいのかな？",
+      "answer": "そう。どの名前が一致していなければいけないか知りたい。",
+      "steps": [
+        {
+          "text": "例のgetInfoでidがpuramokolesson、最初のopcodeがgreetであることを確認しよう。表示文のNAMEとargumentsのNAMEも照合する。",
+          "target": "code.workspace",
+          "links": [
+            {
+              "label": "あいさつ拡張のJavaScript例",
+              "url": "../examples/greeting-extension.js"
+            }
+          ]
+        },
+        {
+          "text": "同じクラスのgreet(args)を見つけるね。args.NAMEを文字列に変えて「さん」をつなぎ、returnしている。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。",
+          "target": "code.workspace"
+        }
+      ],
+      "cautions": [
+        "表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。",
+        "ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。"
+      ],
+      "preparation": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。追加される講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+      "links": [
+        {
+          "label": "あいさつ拡張のJavaScript例",
+          "url": "../examples/greeting-extension.js"
+        },
+        {
+          "label": "機能ガイド：拡張を読み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/open/"
+        },
+        {
+          "label": "機能ガイド：テストを開発に組み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+        }
+      ]
+    },
+    "arguments": {
+      "summary": "文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。",
+      "want": "入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。",
+      "clarify": "文字列として扱う約束と、許す入力の範囲を先に決めたいのかな？",
+      "answer": "うん。三つの入力で同じ規則を使えているか確かめたい。",
+      "steps": [
+        {
+          "text": "この例の約束を「入力を文字列にして、その後ろへ『さん』を付ける」と読む。期待値はモコさん、さん、123さんだよ。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "実際の拡張ブロックでも同じ三つの入力を試し、決めた期待値と照合しよう。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "もし数値の計算をする拡張なら、数値変換・範囲・不正な入力を別に設計するね。文字列の例の動きをそのまま一般化しない。",
+          "target": "code.workspace"
+        }
+      ],
+      "cautions": [
+        "見た目が数字でも文字列の用途がある。この例では123を計算せず、文字として扱う。",
+        "入力の宣言だけで処理が正しくなるわけではない。実装側の変換と範囲チェックを読む。"
+      ],
+      "preparation": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。追加される講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+      "links": [
+        {
+          "label": "あいさつ拡張のJavaScript例",
+          "url": "../examples/greeting-extension.js"
+        },
+        {
+          "label": "機能ガイド：拡張を読み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/open/"
+        },
+        {
+          "label": "機能ガイド：テストを開発に組み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+        }
+      ]
+    },
+    "state": {
+      "summary": "状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。",
+      "want": "実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。",
+      "clarify": "拡張が持つ回数と、スプライトの変数を分けて理解したいのかな？",
+      "answer": "そう。読むだけの処理と、増やす処理と、初期化を分けたい。",
+      "steps": [
+        {
+          "text": "標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "JavaScript例のconstructor、nextCount、readCount、resetCountを読むね。countはこの拡張インスタンスが持ち、同じインスタンスのブロックから共有される。",
+          "target": "code.workspace",
+          "links": [
+            {
+              "label": "あいさつ拡張のJavaScript例",
+              "url": "../examples/greeting-extension.js"
+            }
+          ]
+        },
+        {
+          "text": "実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "最後にリセットして0を読むね。greetは同じ入力なら同じ文字列を返す処理で、カウンターを増やす処理とは別だと説明しよう。",
+          "target": "code.workspace"
+        }
+      ],
+      "cautions": [
+        "この例はcountを作品の保存データへ書き出さない。SB3の保存や緑の旗で自動的に保存・初期化されるとは考えない。",
+        "同じ値を何度読むかが結果を変える処理は、モニター表示や繰り返し評価にも注意する。読むだけのreadCountと変更するnextCountを使い分ける。"
+      ],
+      "preparation": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。追加される講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+      "links": [
+        {
+          "label": "あいさつ拡張のJavaScript例",
+          "url": "../examples/greeting-extension.js"
+        },
+        {
+          "label": "機能ガイド：拡張を読み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/open/"
+        },
+        {
+          "label": "機能ガイド：テストを開発に組み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+        }
+      ]
+    },
+    "async": {
+      "summary": "Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。",
+      "want": "待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。",
+      "clarify": "待機中にほかの処理が動くことと、タイマーの後片付けを分けたいのかな？",
+      "answer": "うん。この短い例が保証することと、まだ実装していないことを知りたい。",
+      "steps": [
+        {
+          "text": "greetLaterは秒数を数値化し、0から2秒の範囲に収めてからPromiseを返す、とコードから確認しよう。",
+          "target": "code.workspace",
+          "links": [
+            {
+              "label": "あいさつ拡張のJavaScript例",
+              "url": "../examples/greeting-extension.js"
+            }
+          ]
+        },
+        {
+          "text": "拡張の待つブロックへ1秒とモコを入れ、結果を「言う」で表示するね。約1秒後にモコさんとなることを確認する。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "0、負の値、2より大きな値も試そう。負の値は0秒、大きな値は2秒までに制限され、無制限に長く待たない。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "停止ボタンを押す場合と、結果まで待つ場合を分けて観察するね。この例のsetTimeout自体には取消処理がないので、中断できるネット通信の完成例とは扱わない。",
+          "target": "code.workspace"
+        }
+      ],
+      "cautions": [
+        "待ち時間は正確な時計の保証ではない。負荷などで結果が遅れる場合がある。",
+        "外部通信を追加する場合は許可・失敗・タイムアウト・取消・古い結果の無視を別に設計する。教材の短いタイマーだけではそこまで扱っていない。"
+      ],
+      "preparation": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。追加される講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+      "links": [
+        {
+          "label": "あいさつ拡張のJavaScript例",
+          "url": "../examples/greeting-extension.js"
+        },
+        {
+          "label": "機能ガイド：拡張を読み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/open/"
+        },
+        {
+          "label": "機能ガイド：テストを開発に組み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+        }
+      ]
+    },
+    "share": {
+      "summary": "拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。",
+      "want": "自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。",
+      "clarify": "使うEditor、拡張ファイル、試す入力と結果を一緒に案内したいのかな？",
+      "answer": "そう。必要のない権限まで要求しないことも確認したい。",
+      "steps": [
+        {
+          "text": "配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しよう。例は外部通信やファイル操作を行わない。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "モコ・空欄・123の期待値、カウンターのリセット、待ち時間0〜2秒の確認を実際の拡張で行うね。標準の比較例だけで済ませない。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認しよう。更新時は既存作品との互換性も確認する。",
+          "target": "code.workspace"
+        },
+        {
+          "text": "配布物には出典・ライセンス・既知の制限・未確認の環境を記すね。公開する前に、秘密情報や不要なURLが入っていないかコードを見直す。",
+          "target": "code.workspace"
+        }
+      ],
+      "cautions": [
+        "Guideや紙芝居runtimeの権限と、今作る拡張の権限は別々に確認する。教材で使っているから同じ権限が必要とは限らない。",
+        "拡張URLから後日違うコードが届く場合がある。共有する版と入手元を明確にし、変更内容を確認できるようにする。"
+      ],
+      "preparation": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。追加される講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+      "links": [
+        {
+          "label": "あいさつ拡張のJavaScript例",
+          "url": "../examples/greeting-extension.js"
+        },
+        {
+          "label": "機能ガイド：拡張を読み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/open/"
+        },
+        {
+          "label": "機能ガイド：テストを開発に組み込む",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+        }
+      ]
+    }
+  },
+  "extraSources": [
+    "docs/examples/greeting-extension.js",
+    "scripts/check-example.mjs"
+  ]
+}

@@ -4,6 +4,9 @@
   'use strict';
 
   class PuraMokoLesson {
+    constructor() {
+      this.count = 0;
+    }
     getInfo() {
       return {
         id: 'puramokolesson',
@@ -26,7 +29,10 @@
               SECONDS: {type: Scratch.ArgumentType.NUMBER, defaultValue: 1},
               NAME: {type: Scratch.ArgumentType.STRING, defaultValue: 'プラ'}
             }
-          }
+          },
+          {opcode: 'nextCount', blockType: Scratch.BlockType.REPORTER, text: 'あいさつの回数を1増やして返す'},
+          {opcode: 'readCount', blockType: Scratch.BlockType.REPORTER, text: 'あいさつの回数'},
+          {opcode: 'resetCount', blockType: Scratch.BlockType.COMMAND, text: 'あいさつの回数を0にする'}
         ]
       };
     }
@@ -34,6 +40,10 @@
     greet(args) {
       return Scratch.Cast.toString(args.NAME) + 'さん';
     }
+
+    nextCount() { this.count += 1; return this.count; }
+    readCount() { return this.count; }
+    resetCount() { this.count = 0; }
 
     greetLater(args) {
       // This finite teaching example does not perform external work or claim timer cancellation.
