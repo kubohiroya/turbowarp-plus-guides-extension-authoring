@@ -1,49 +1,73 @@
 {
   "version": 1,
   "course": "extension-authoring",
-  "title": "拡張づくり",
+  "title": "プラとモコの拡張づくり講座",
   "lessons": [
     {
       "id": "extension-authoring-first",
       "unit": "first",
+      "file": "first.json",
+      "source": "lessons/extension-authoring-first.k4.yml",
+      "presentation": "lessons/extension-authoring-first.presentation.json",
       "title": "拡張づくり：ブロックを増やす",
       "summary": "標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。",
-      "file": "first.json"
+      "project": "../work/extension-authoring-first-4.0.sb3",
+      "script": "../work/extension-authoring-first.k4.yml"
     },
     {
       "id": "extension-authoring-contract",
       "unit": "contract",
+      "file": "contract.json",
+      "source": "lessons/extension-authoring-contract.k4.yml",
+      "presentation": "lessons/extension-authoring-contract.presentation.json",
       "title": "拡張づくり：見た目と処理",
       "summary": "宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。",
-      "file": "contract.json"
+      "project": "../work/extension-authoring-contract-4.0.sb3",
+      "script": "../work/extension-authoring-contract.k4.yml"
     },
     {
       "id": "extension-authoring-arguments",
       "unit": "arguments",
+      "file": "arguments.json",
+      "source": "lessons/extension-authoring-arguments.k4.yml",
+      "presentation": "lessons/extension-authoring-arguments.presentation.json",
       "title": "拡張づくり：入力と結果",
       "summary": "文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。",
-      "file": "arguments.json"
+      "project": "../work/extension-authoring-arguments-4.0.sb3",
+      "script": "../work/extension-authoring-arguments.k4.yml"
     },
     {
       "id": "extension-authoring-state",
       "unit": "state",
+      "file": "state.json",
+      "source": "lessons/extension-authoring-state.k4.yml",
+      "presentation": "lessons/extension-authoring-state.presentation.json",
       "title": "拡張づくり：状態を持つなら",
       "summary": "状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。",
-      "file": "state.json"
+      "project": "../work/extension-authoring-state-4.0.sb3",
+      "script": "../work/extension-authoring-state.k4.yml"
     },
     {
       "id": "extension-authoring-async",
       "unit": "async",
+      "file": "async.json",
+      "source": "lessons/extension-authoring-async.k4.yml",
+      "presentation": "lessons/extension-authoring-async.presentation.json",
       "title": "拡張づくり：待つ処理を作る",
       "summary": "Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。",
-      "file": "async.json"
+      "project": "../work/extension-authoring-async-4.0.sb3",
+      "script": "../work/extension-authoring-async.k4.yml"
     },
     {
       "id": "extension-authoring-share",
       "unit": "share",
+      "file": "share.json",
+      "source": "lessons/extension-authoring-share.k4.yml",
+      "presentation": "lessons/extension-authoring-share.presentation.json",
       "title": "拡張づくり：試す・配る",
       "summary": "拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。",
-      "file": "share.json"
+      "project": "../work/extension-authoring-share-4.0.sb3",
+      "script": "../work/extension-authoring-share.k4.yml"
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "extension-authoring",
+  "title": "プラとモコの拡張づくり講座",
+  "summary": "ブロックの宣言・入力・状態・待機を、比較用スプライトと実際のJavaScript例で確かめます。",
+  "legacyName": "extensions",
+  "extraSources": [
+    "docs/examples/greeting-extension.js",
+    "scripts/check-example.mjs"
+  ],
+  "lessons": [
+    {
+      "id": "extension-authoring-first",
+      "unit": "first",
+      "file": "first.json",
+      "source": "lessons/extension-authoring-first.k4.yml",
+      "presentation": "lessons/extension-authoring-first.presentation.json"
+    },
+    {
+      "id": "extension-authoring-contract",
+      "unit": "contract",
+      "file": "contract.json",
+      "source": "lessons/extension-authoring-contract.k4.yml",
+      "presentation": "lessons/extension-authoring-contract.presentation.json"
+    },
+    {
+      "id": "extension-authoring-arguments",
+      "unit": "arguments",
+      "file": "arguments.json",
+      "source": "lessons/extension-authoring-arguments.k4.yml",
+      "presentation": "lessons/extension-authoring-arguments.presentation.json"
+    },
+    {
+      "id": "extension-authoring-state",
+      "unit": "state",
+      "file": "state.json",
+      "source": "lessons/extension-authoring-state.k4.yml",
+      "presentation": "lessons/extension-authoring-state.presentation.json"
+    },
+    {
+      "id": "extension-authoring-async",
+      "unit": "async",
+      "file": "async.json",
+      "source": "lessons/extension-authoring-async.k4.yml",
+      "presentation": "lessons/extension-authoring-async.presentation.json"
+    },
+    {
+      "id": "extension-authoring-share",
+      "unit": "share",
+      "file": "share.json",
+      "source": "lessons/extension-authoring-share.k4.yml",
+      "presentation": "lessons/extension-authoring-share.presentation.json"
+    }
+  ]
+}
