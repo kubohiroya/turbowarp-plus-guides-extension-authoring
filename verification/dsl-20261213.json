@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "course": "extension-authoring",
+  "baseCommit": "8d4eb9bae601ce0deb3dddc92f2972e26c2dfd50",
+  "branch": "codex/guide/all-tutorial-dsl",
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "lessons": 6,
+  "sections": 24,
+  "speeches": 150,
+  "references": 52,
+  "wordingChanges": 13,
+  "contentParity": "All original speech IDs, actors, order, stamps, links and placement retained; only documented wording adapted to native playback.",
+  "practiceSprites": "Original practice target JSON and every asset matched the pre-migration git contents.",
+  "staticChecks": {
+    "talk": "passed",
+    "dslTests": 6,
+    "gitDiffCheck": "passed"
+  },
+  "headless": {
+    "editorCommit": "88477f07cbf7d0799e987595a18998cbaf904126",
+    "guiCommit": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+    "artifacts": [
+      {
+        "course": "extension-authoring",
+        "artifact": "extension-authoring-contract-4.0.sb3",
+        "source": "story/lessons/extension-authoring-contract.k4.yml",
+        "sha256": "076f119c7c0a3d89d27d3a87bda4eca29ec20f7fcf4d16ef1a4a47032806dda1",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "extension-authoring",
+        "artifact": "extension-authoring-state-4.0.sb3",
+        "source": "story/lessons/extension-authoring-state.k4.yml",
+        "sha256": "b70f53c6b2bec309e82da5871454d93cea351cd1f47b780d9093afa1c79bc160",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "extension-authoring",
+        "artifact": "extension-authoring-share-4.0.sb3",
+        "source": "story/lessons/extension-authoring-share.k4.yml",
+        "sha256": "12a40bf58ff9aa0c586256d2f75404d12410379386e03449df819cade4f74001",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "extension-authoring",
+        "artifact": "extension-authoring-first-4.0.sb3",
+        "source": "story/lessons/extension-authoring-first.k4.yml",
+        "sha256": "af1fb8360f6e77f87406a1735068c7fec9173a3d42034cd3191500f66e07ac43",
+        "fullFlow": true,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "extension-authoring",
+        "artifact": "extension-authoring-arguments-4.0.sb3",
+        "source": "story/lessons/extension-authoring-arguments.k4.yml",
+        "sha256": "64969a22274757c127f932e1a18dbdb1e592303058f0096ddb86d78ac3b071a4",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "extension-authoring",
+        "artifact": "extension-authoring-async-4.0.sb3",
+        "source": "story/lessons/extension-authoring-async.k4.yml",
+        "sha256": "36af204b5715b4422eefbce9cc8b7b84d27e8b783d30d9e6c8addd007dd2c405",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "extension-authoring",
+        "artifact": "extensions-4.0.sb3",
+        "source": "story/extensions.k4.yml",
+        "sha256": "e464ce4a1f139c8e5137235aae554ec457ad1168fca9a06a286ca82ed18bad63",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      }
+    ],
+    "errors": [],
+    "scope": "Every unit and combined course: editable source, direct start, default triangle, stable pair. Full dialogue playback for the first unit of each course and keyword search.",
+    "documentEditor": {
+      "version": "0.4.1",
+      "shasum": "3e7a81de8421cdfb6018bd808b71dbe0dbf9602a",
+      "integrity": "sha512-jmBlO5OY6YfiqOySCmQk97k8nBN2qgHYGLfyfteSu+eW4tgiCTzCDeI6+73RKW3ZDTggWL2RP6AwxsvijfTngw==",
+      "runtimeFilesMatchLocalPreview": true,
+      "provenance": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@kubohiroya%2fturbowarp-document-editor@0.4.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      }
+    },
+    "previewSnapshot": "1797150744198-c0657051"
+  },
+  "runtime": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "publication": "Built from the published App package and official SB3; every archive matches the headless-tested bytes. PR and Pages publication are tracked in GitHub.",
+  "publishedArtifactParity": {
+    "appRelease": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.91",
+    "appCommit": "4be764e233247b71897928ad0dd59a82592902b2",
+    "allCourseArchivesMatchBrowserTestedBytes": true,
+    "sha256": {
+      "extension-authoring-first-4.0.sb3": "af1fb8360f6e77f87406a1735068c7fec9173a3d42034cd3191500f66e07ac43",
+      "extension-authoring-contract-4.0.sb3": "076f119c7c0a3d89d27d3a87bda4eca29ec20f7fcf4d16ef1a4a47032806dda1",
+      "extension-authoring-arguments-4.0.sb3": "64969a22274757c127f932e1a18dbdb1e592303058f0096ddb86d78ac3b071a4",
+      "extension-authoring-state-4.0.sb3": "b70f53c6b2bec309e82da5871454d93cea351cd1f47b780d9093afa1c79bc160",
+      "extension-authoring-async-4.0.sb3": "36af204b5715b4422eefbce9cc8b7b84d27e8b783d30d9e6c8addd007dd2c405",
+      "extension-authoring-share-4.0.sb3": "12a40bf58ff9aa0c586256d2f75404d12410379386e03449df819cade4f74001",
+      "extensions-4.0.sb3": "e464ce4a1f139c8e5137235aae554ec457ad1168fca9a06a286ca82ed18bad63"
+    }
+  }
+}
