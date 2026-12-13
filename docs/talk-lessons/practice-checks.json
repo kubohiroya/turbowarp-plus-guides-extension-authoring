@@ -1,0 +1,50 @@
+[
+  {
+    "id": "extension-authoring-first",
+    "fixture": "assets/first.sprite3",
+    "key": "g",
+    "variables": {
+      "比較用の結果": "モコさん"
+    }
+  },
+  {
+    "id": "extension-authoring-contract",
+    "fixture": "assets/contract.sprite3",
+    "key": "g",
+    "variables": {
+      "比較用の結果": "モコさん"
+    }
+  },
+  {
+    "id": "extension-authoring-arguments",
+    "fixture": "assets/arguments.sprite3",
+    "key": "g",
+    "variables": {
+      "比較用の結果": "モコさん"
+    }
+  },
+  {
+    "id": "extension-authoring-state",
+    "fixture": "assets/state.sprite3",
+    "key": "g",
+    "variables": {
+      "比較用の結果": "モコさん"
+    }
+  },
+  {
+    "id": "extension-authoring-async",
+    "fixture": "assets/async.sprite3",
+    "key": "g",
+    "variables": {
+      "比較用の結果": "モコさん"
+    }
+  },
+  {
+    "id": "extension-authoring-share",
+    "fixture": "assets/share.sprite3",
+    "key": "g",
+    "variables": {
+      "比較用の結果": "モコさん"
+    }
+  }
+]
