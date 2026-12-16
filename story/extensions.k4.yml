@@ -5,7 +5,7 @@ variables:
   summary: ブロックの宣言・入力・状態・待機を、比較用スプライトと実際のJavaScript例で確かめます。
 scenes:
   extension-authoring-first__motivation:
-    - stage: extension-authoring-first__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -16,21 +16,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：ブロックを増やす
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__want
         text: 「モコさん」と返す自分のブロックを一つ作ってみたい。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__clarify
         text: まず表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__answer
         text: うん。標準ブロックと同じ結果になることを確認したい。
         waitFor: advance
     - goto: extension-authoring-first__feature
   extension-authoring-first__feature:
-    - stage: extension-authoring-first__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -41,57 +57,91 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：ブロックを増やす
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__capability
         text: 標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__feature-0
         text: 関数が分かったから、次はブロックを百個増やすぞ！
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__feature-1
         text: まず一個から。機能拡張は、エディタに新しいブロックとその処理を提供する仕組みだよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__feature-2
         text: Scratchの「ブロック定義」を作るのと同じ？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__feature-3
         text: 作品内の手順をまとめる定義ブロックとは違う。ここではTurboWarp互換のJavaScript拡張を作るんだ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__feature-4
         text: じゃあ標準Scratchのサイトにも、そのまま読み込める？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__feature-5
         text: 任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではないよ。Plusや対応するTurboWarp環境を使おう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__feature-6
         text: 題材は「名前にさんをつける」丸いブロック。小さくて、結果が分かりやすいね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__feature-7
         text: ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録する。この三つが入口だ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__feature-8
         text: 完成例は教材のリンクから読めるよ。講座の会話を読むために、その例を読み込む必要はないんだ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__feature-9
         text: 教材と開発例を分けてあるから、説明を読んでから、自分の練習用プロジェクトで試せるよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__how
         text: 「ブロックを増やす」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: extension-authoring-first__practice
   extension-authoring-first__practice:
-    - stage: extension-authoring-first__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -102,29 +152,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：ブロックを増やす
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__practice-0
         text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__practice-1
         text: JavaScript例を開き、getInfoの宣言とgreetの処理を読むね。ネット通信やファイル操作をしない例だよ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__practice-2
         text: 練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込もう。読み込み方法は利用しているEditorの機能ガイドで確認する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__practice-3
         text: 追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。
         waitFor: advance
     - goto: extension-authoring-first__more
   extension-authoring-first__more:
-    - stage: extension-authoring-first__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -135,7 +205,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：ブロックを増やす
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__question
         text: |-
           この講座で作るものは？
@@ -144,19 +226,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__explanation
         text: B。TurboWarp互換のAPIを使った機能拡張だよ。標準Scratchサイトと、対応環境の違いを確認して使おう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-first__caution-0
         text: この教材を開いても、教材のJavaScript例を信用・実行したことにはならない。読み込むコードと権限は別に確認する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__caution-1
         text: 標準の比較コードが動くことは、JavaScript拡張が読み込めた証拠ではない。追加カテゴリと実際の結果の両方を見る。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-first__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -166,7 +256,7 @@ scenes:
         waitFor: advance
     - goto: extension-authoring-contract__motivation
   extension-authoring-contract__motivation:
-    - stage: extension-authoring-contract__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -177,21 +267,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：見た目と処理
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__want
         text: ブロックの見た目は出たのに、クリックしても期待した処理が動かない。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__clarify
         text: 表示用の文と、内部で呼ぶメソッド名の対応を調べたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__answer
         text: そう。どの名前が一致していなければいけないか知りたい。
         waitFor: advance
     - goto: extension-authoring-contract__feature
   extension-authoring-contract__feature:
-    - stage: extension-authoring-contract__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -202,57 +308,91 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：見た目と処理
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__capability
         text: 宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__feature-0
         text: getInfoって「情報ください！」と大声で言う関数？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__feature-1
         text: エディタへブロックの説明を渡すメソッドだよ。拡張のid、表示名、ブロック一覧などを返すんだ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__feature-2
         text: 表示名は変えられるけど、idは作品の識別に使うんだね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__feature-3
         text: そう。英数字の適切なidを選び、他の拡張と衝突させない。公開後に変えると既存作品との関係が変わり得るよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__feature-4
         text: opcodeがgreetなら、実装もgreet(args)。名前がつながっている！
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__feature-5
         text: 見た目のtextと、内部の識別子opcodeは別。翻訳で表示文を変えても、内部の約束は保つとよいね。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__feature-6
         text: ブロックの形は全部丸にする？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__feature-7
         text: 値を返すreporter、真偽を返すboolean、動作するcommandなど、使う側が期待する役割に合わせよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__feature-8
         text: 最後にScratch.extensions.registerで登録すると、エディタに見つけてもらえるんだ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__feature-9
         text: 宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さな状態で確認しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__how
         text: 「見た目と処理」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: extension-authoring-contract__practice
   extension-authoring-contract__practice:
-    - stage: extension-authoring-contract__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -263,29 +403,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：見た目と処理
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__practice-0
         text: 例のgetInfoでidがpuramokolesson、最初のopcodeがgreetであることを確認しよう。表示文のNAMEとargumentsのNAMEも照合する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__practice-1
         text: 同じクラスのgreet(args)を見つけるね。args.NAMEを文字列に変えて「さん」をつなぎ、returnしている。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__practice-2
         text: 読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__practice-3
         text: 表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。
         waitFor: advance
     - goto: extension-authoring-contract__more
   extension-authoring-contract__more:
-    - stage: extension-authoring-contract__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -296,7 +456,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：見た目と処理
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__question
         text: |-
           opcodeがgreetのブロックの処理は？
@@ -305,19 +477,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__explanation
         text: A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-contract__caution-0
         text: 表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__caution-1
         text: ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-contract__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -327,7 +507,7 @@ scenes:
         waitFor: advance
     - goto: extension-authoring-arguments__motivation
   extension-authoring-arguments__motivation:
-    - stage: extension-authoring-arguments__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -338,21 +518,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：入力と結果
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__want
         text: 入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__clarify
         text: 文字列として扱う約束と、許す入力の範囲を先に決めたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__answer
         text: うん。三つの入力で同じ規則を使えているか確かめたい。
         waitFor: advance
     - goto: extension-authoring-arguments__feature
   extension-authoring-arguments__feature:
-    - stage: extension-authoring-arguments__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -363,57 +559,91 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：入力と結果
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__capability
         text: 文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__feature-0
         text: "[NAME]って書けば、ぼくの名前を自動で知ってくれる？"
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__feature-1
         text: そこは入力の置き場所。argumentsにNAMEの型や初期値を宣言し、実行時はargs.NAMEで受け取るよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__feature-2
         text: 初期値は「モコ」。そこへ「プラ」を入れれば「プラさん」が返るね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__feature-3
         text: reporterの結果はreturnで返す。consoleへのログや、画面へセリフを出すこととは違う働きだよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__feature-4
         text: 入力型を文字列に指定したから、絶対に文字しか来ないよね？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__feature-5
         text: 型の指定は入力欄の形などの目安で、実行時の値を保証しない。必要な型へ変換して扱おう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__feature-6
         text: 今回はScratch.Cast.toStringを使う。数値が入っても、文字としてつなげられるね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__feature-7
         text: 数値ならtoNumberなど、意図に合った変換を選ぼう。空欄や想定外の入力をどう扱うかも仕様にするんだ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__feature-8
         text: 「モコ」、空文字、123。別々の入力で、期待した結果と比べてみよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__feature-9
         text: 一般の関数講座で扱った入力・結果・契約が、拡張ブロックの設計にもつながるね。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__how
         text: 「入力と結果」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: extension-authoring-arguments__practice
   extension-authoring-arguments__practice:
-    - stage: extension-authoring-arguments__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -424,29 +654,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：入力と結果
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__practice-0
         text: この例の約束を「入力を文字列にして、その後ろへ『さん』を付ける」と読む。期待値はモコさん、さん、123さんだよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__practice-1
         text: 比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__practice-2
         text: 実際の拡張ブロックでも同じ三つの入力を試し、決めた期待値と照合しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__practice-3
         text: もし数値の計算をする拡張なら、数値変換・範囲・不正な入力を別に設計するね。文字列の例の動きをそのまま一般化しない。
         waitFor: advance
     - goto: extension-authoring-arguments__more
   extension-authoring-arguments__more:
-    - stage: extension-authoring-arguments__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -457,7 +707,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：入力と結果
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__question
         text: |-
           宣言した入力型について正しいのは？
@@ -466,19 +728,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__explanation
         text: B。別の形の値が届くことも考え、処理に必要な型へ変換しよう。初期値と実際の入力も区別してね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-arguments__caution-0
         text: 見た目が数字でも文字列の用途がある。この例では123を計算せず、文字として扱う。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__caution-1
         text: 入力の宣言だけで処理が正しくなるわけではない。実装側の変換と範囲チェックを読む。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-arguments__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -488,7 +758,7 @@ scenes:
         waitFor: advance
     - goto: extension-authoring-state__motivation
   extension-authoring-state__motivation:
-    - stage: extension-authoring-state__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -499,21 +769,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：状態を持つなら
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__want
         text: 実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__clarify
         text: 拡張が持つ回数と、スプライトの変数を分けて理解したいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__answer
         text: そう。読むだけの処理と、増やす処理と、初期化を分けたい。
         waitFor: advance
     - goto: extension-authoring-state__feature
   extension-authoring-state__feature:
-    - stage: extension-authoring-state__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -524,57 +810,91 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：状態を持つなら
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__capability
         text: 状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__feature-0
         text: 呼ぶたびに回数が増えるブロックを作ったよ。誰の回数かは、ひみつ！
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__feature-1
         text: そこを決めよう。拡張インスタンスのフィールドは、同じ拡張を呼ぶ複数のスクリプトで共有され得るよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__feature-2
         text: スプライトごとの点数のつもりでthis.countを使うと、混ざってしまうかも。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__feature-3
         text: そう。作品全体、スプライト、呼び出し一回。誰に属するデータかを先に決めよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__feature-4
         text: 緑の旗を押せば、JavaScriptのフィールドも必ずゼロに戻る？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__feature-5
         text: 自動でそうなると決めつけない。初期化やリセットの動作を設計し、対応する環境で確かめる必要があるよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__feature-6
         text: 保存して開き直したら、フィールドの値も全部残る？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__feature-7
         text: ただのJavaScriptフィールドを、作品データの保存と同じだと思わないでね。永続化は別の約束になる。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__feature-8
         text: 今回のあいさつブロックは、入力から結果を作るだけ。共有状態を持たなくて済むね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__feature-9
         text: 必要になるまで増やさないのも設計だよ。状態を持つなら、所有者・初期値・寿命・保存を説明できるようにしよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__how
         text: 「状態を持つなら」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: extension-authoring-state__practice
   extension-authoring-state__practice:
-    - stage: extension-authoring-state__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -585,29 +905,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：状態を持つなら
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__practice-0
         text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__practice-1
         text: JavaScript例のconstructor、nextCount、readCount、resetCountを読むね。countはこの拡張インスタンスが持ち、同じインスタンスのブロックから共有される。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__practice-2
         text: 実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__practice-3
         text: 最後にリセットして0を読むね。greetは同じ入力なら同じ文字列を返す処理で、カウンターを増やす処理とは別だと説明しよう。
         waitFor: advance
     - goto: extension-authoring-state__more
   extension-authoring-state__more:
-    - stage: extension-authoring-state__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -618,7 +958,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：状態を持つなら
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__question
         text: |-
           this.countのようなフィールドは？
@@ -627,19 +979,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__explanation
         text: A。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しよう。自動で作品変数になるわけではないよ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-state__caution-0
         text: この例はcountを作品の保存データへ書き出さない。SB3の保存や緑の旗で自動的に保存・初期化されるとは考えない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__caution-1
         text: 同じ値を何度読むかが結果を変える処理は、モニター表示や繰り返し評価にも注意する。読むだけのreadCountと変更するnextCountを使い分ける。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-state__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -649,7 +1009,7 @@ scenes:
         waitFor: advance
     - goto: extension-authoring-async__motivation
   extension-authoring-async__motivation:
-    - stage: extension-authoring-async__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -660,21 +1020,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：待つ処理を作る
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__want
         text: 待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__clarify
         text: 待機中にほかの処理が動くことと、タイマーの後片付けを分けたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__answer
         text: うん。この短い例が保証することと、まだ実装していないことを知りたい。
         waitFor: advance
     - goto: extension-authoring-async__feature
   extension-authoring-async__feature:
-    - stage: extension-authoring-async__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -685,57 +1061,91 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：待つ処理を作る
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__capability
         text: Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__feature-0
         text: 時間のかかる処理？ 完了するまで、whileでずっと待てばいい！
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__feature-1
         text: 忙しく回り続ける待ち方は、処理を占有してしまう。非同期の処理は、Promiseで完了や結果を知らせよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__feature-2
         text: Promiseを返すと、そのブロックを呼んだスクリプトが結果を待てるんだね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__feature-3
         text: そう。他のスクリプトまで全部止める待ち方とは違う。サンプルには、少し待ってあいさつを返すブロックもあるよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__feature-4
         text: 待ち時間の入力を、とんでもなく大きくしたら？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__feature-5
         text: 扱う範囲を決めよう。今回の例は0〜2秒に収める。実際のアプリなら、要求や外部処理の性質に合わせて考える。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__feature-6
         text: 通信に失敗したら、ずっと黙って待たせるのは困るね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__feature-7
         text: 失敗時に返す値や通知、タイムアウトなどを設計する。成功したふりをしないことが大切だよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__feature-8
         text: 停止ボタンを押したら、外部で始めた仕事も必ず止まる？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__feature-9
         text: Promise自体に一律の中止機能はない。止められる仕組みや後始末が必要か、利用するAPIと実行環境に合わせて設計しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__how
         text: 「待つ処理を作る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: extension-authoring-async__practice
   extension-authoring-async__practice:
-    - stage: extension-authoring-async__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -746,29 +1156,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：待つ処理を作る
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__practice-0
         text: greetLaterは秒数を数値化し、0から2秒の範囲に収めてからPromiseを返す、とコードから確認しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__practice-1
         text: 拡張の待つブロックへ1秒とモコを入れ、結果を「言う」で表示するね。約1秒後にモコさんとなることを確認する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__practice-2
         text: 0、負の値、2より大きな値も試そう。負の値は0秒、大きな値は2秒までに制限され、無制限に長く待たない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__practice-3
         text: 停止ボタンを押す場合と、結果まで待つ場合を分けて観察するね。この例のsetTimeout自体には取消処理がないので、中断できるネット通信の完成例とは扱わない。
         waitFor: advance
     - goto: extension-authoring-async__more
   extension-authoring-async__more:
-    - stage: extension-authoring-async__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -779,7 +1209,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：待つ処理を作る
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__question
         text: |-
           非同期処理の完了を知らせるには？
@@ -788,19 +1230,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__explanation
         text: B。完了の通知と失敗時の方針を用意しよう。停止やタイムアウト、後始末は別に設計が必要になる場合があるよ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-async__caution-0
         text: 待ち時間は正確な時計の保証ではない。負荷などで結果が遅れる場合がある。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__caution-1
         text: 外部通信を追加する場合は許可・失敗・タイムアウト・取消・古い結果の無視を別に設計する。教材の短いタイマーだけではそこまで扱っていない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-async__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -810,7 +1260,7 @@ scenes:
         waitFor: advance
     - goto: extension-authoring-share__motivation
   extension-authoring-share__motivation:
-    - stage: extension-authoring-share__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -821,21 +1271,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：試す・配る
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__want
         text: 自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__clarify
         text: 使うEditor、拡張ファイル、試す入力と結果を一緒に案内したいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__answer
         text: そう。必要のない権限まで要求しないことも確認したい。
         waitFor: advance
     - goto: extension-authoring-share__feature
   extension-authoring-share__feature:
-    - stage: extension-authoring-share__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -846,57 +1312,91 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：試す・配る
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__capability
         text: 拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__feature-0
         text: 動いた！ じゃあ、よく分からない設定も全部オンで配ろう！
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__feature-1
         text: 必要な権限と対応環境を説明してからだよ。単純な文字列処理の例では、sandboxを外す必要はない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__feature-2
         text: sandboxなしなら、なんでも速くなるから正義？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__feature-3
         text: できることと影響範囲が広がる。必要なAPIのためかを判断し、信頼するコードだけで使おう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__feature-4
         text: この教材のGuideや紙芝居runtimeの権限と、ぼくの練習拡張の権限も、別の話だね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__feature-5
         text: そう。例はネット通信もファイル操作も行わない。まず「モコ」「空欄」「123」で結果を確認してみよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__feature-6
         text: 公開後にopcodeや引数名を変えたら、見た目が似ていても古い作品が動かなくなるかも。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__feature-7
         text: 互換性の変更を説明し、版と配布元を記録しよう。対応するエディタでの実動作も確かめるんだ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__feature-8
         text: ソース、使い方、ライセンス、試した環境を添えれば、使う人も判断しやすいね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__feature-9
         text: 完成例を読んで、自分の小さな一個を考えてみよう。入力・結果・影響を説明できるブロックから始めよう！
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__how
         text: 「試す・配る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: extension-authoring-share__practice
   extension-authoring-share__practice:
-    - stage: extension-authoring-share__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -907,30 +1407,50 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：試す・配る
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__practice-0
         text: 配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しよう。例は外部通信やファイル操作を行わない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__practice-1
         text: モコ・空欄・123の期待値、カウンターのリセット、待ち時間0〜2秒の確認を実際の拡張で行うね。標準の比較例だけで済ませない。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__practice-2
         text: 新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認しよう。更新時は既存作品との互換性も確認する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__practice-3
         text: 配布物には出典・ライセンス・既知の制限・未確認の環境を記すね。公開する前に、秘密情報や不要なURLが入っていないかコードを見直す。
         waitFor: advance
     - broadcastMessageAndWait: extension-authoring-share__講座の操作を確かめる
     - goto: extension-authoring-share__more
   extension-authoring-share__more:
-    - stage: extension-authoring-share__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -941,7 +1461,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          拡張づくり：試す・配る
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__question
         text: |-
           単純なあいさつ拡張を試すなら？
@@ -950,19 +1482,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__explanation
         text: A。必要な権限から始めよう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすいね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: extension-authoring-share__caution-0
         text: Guideや紙芝居runtimeの権限と、今作る拡張の権限は別々に確認する。教材で使っているから同じ権限が必要とは限らない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__caution-1
         text: 拡張URLから後日違うコードが届く場合がある。共有する版と入手元を明確にし、変更内容を確認できるようにする。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: extension-authoring-share__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -970,6 +1510,17 @@ scenes:
           入力と境界、対応環境をテストする
           互換性・版・使い方・ライセンスを伝える
         waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
 assets:
   PuraExplain:
     kind: costume
@@ -983,83 +1534,19 @@ assets:
     kind: costume
     target: Moko
     name: MokoCelebrate
-  extension-authoring-first__motivationBoard:
+  board:
     kind: backdrop
-    name: extension-authoring-first__motivation
-  extension-authoring-first__featureBoard:
-    kind: backdrop
-    name: extension-authoring-first__feature
-  extension-authoring-first__practiceBoard:
-    kind: backdrop
-    name: extension-authoring-first__practice
-  extension-authoring-first__moreBoard:
-    kind: backdrop
-    name: extension-authoring-first__more
-  extension-authoring-contract__motivationBoard:
-    kind: backdrop
-    name: extension-authoring-contract__motivation
-  extension-authoring-contract__featureBoard:
-    kind: backdrop
-    name: extension-authoring-contract__feature
-  extension-authoring-contract__practiceBoard:
-    kind: backdrop
-    name: extension-authoring-contract__practice
-  extension-authoring-contract__moreBoard:
-    kind: backdrop
-    name: extension-authoring-contract__more
-  extension-authoring-arguments__motivationBoard:
-    kind: backdrop
-    name: extension-authoring-arguments__motivation
-  extension-authoring-arguments__featureBoard:
-    kind: backdrop
-    name: extension-authoring-arguments__feature
-  extension-authoring-arguments__practiceBoard:
-    kind: backdrop
-    name: extension-authoring-arguments__practice
-  extension-authoring-arguments__moreBoard:
-    kind: backdrop
-    name: extension-authoring-arguments__more
-  extension-authoring-state__motivationBoard:
-    kind: backdrop
-    name: extension-authoring-state__motivation
-  extension-authoring-state__featureBoard:
-    kind: backdrop
-    name: extension-authoring-state__feature
-  extension-authoring-state__practiceBoard:
-    kind: backdrop
-    name: extension-authoring-state__practice
-  extension-authoring-state__moreBoard:
-    kind: backdrop
-    name: extension-authoring-state__more
-  extension-authoring-async__motivationBoard:
-    kind: backdrop
-    name: extension-authoring-async__motivation
-  extension-authoring-async__featureBoard:
-    kind: backdrop
-    name: extension-authoring-async__feature
-  extension-authoring-async__practiceBoard:
-    kind: backdrop
-    name: extension-authoring-async__practice
-  extension-authoring-async__moreBoard:
-    kind: backdrop
-    name: extension-authoring-async__more
-  extension-authoring-share__motivationBoard:
-    kind: backdrop
-    name: extension-authoring-share__motivation
-  extension-authoring-share__featureBoard:
-    kind: backdrop
-    name: extension-authoring-share__feature
-  extension-authoring-share__practiceBoard:
-    kind: backdrop
-    name: extension-authoring-share__practice
-  extension-authoring-share__moreBoard:
-    kind: backdrop
-    name: extension-authoring-share__more
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
 actors:
   Pura: PuraExplain
   Moko: MokoThink
+  Heading: Heading
 cover:
-  backdrop: extension-authoring-first__motivationBoard
+  backdrop: board
 controls:
   keymaps:
     production:

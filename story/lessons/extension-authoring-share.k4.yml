@@ -12,98 +12,124 @@ variables:
 scenes:
   motivation:
     # 1 動機
-    - stage: motivationBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
+        styles: [moko]
         stableId: want
         text: 自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: clarify
         text: 使うEditor、拡張ファイル、試す入力と結果を一緒に案内したいのかな？
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: answer
         text: そう。必要のない権限まで要求しないことも確認したい。
         waitFor: advance
     - goto: feature
   feature:
     # 2 機能
-    - stage: featureBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: capability
         text: 拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-0
         text: 動いた！ じゃあ、よく分からない設定も全部オンで配ろう！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-1
         text: 必要な権限と対応環境を説明してからだよ。単純な文字列処理の例では、sandboxを外す必要はない。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-2
         text: sandboxなしなら、なんでも速くなるから正義？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-3
         text: できることと影響範囲が広がる。必要なAPIのためかを判断し、信頼するコードだけで使おう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-4
         text: この教材のGuideや紙芝居runtimeの権限と、ぼくの練習拡張の権限も、別の話だね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-5
         text: そう。例はネット通信もファイル操作も行わない。まず「モコ」「空欄」「123」で結果を確認してみよう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-6
         text: 公開後にopcodeや引数名を変えたら、見た目が似ていても古い作品が動かなくなるかも。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-7
         text: 互換性の変更を説明し、版と配布元を記録しよう。対応するエディタでの実動作も確かめるんだ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-8
         text: ソース、使い方、ライセンス、試した環境を添えれば、使う人も判断しやすいね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-9
         text: 完成例を読んで、自分の小さな一個を考えてみよう。入力・結果・影響を説明できるブロックから始めよう！
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: how
         text: 「試す・配る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
   practice:
     # 3 使い方
-    - stage: practiceBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-0
         text: 配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しよう。例は外部通信やファイル操作を行わない。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-1
         text: モコ・空欄・123の期待値、カウンターのリセット、待ち時間0〜2秒の確認を実際の拡張で行うね。標準の比較例だけで済ませない。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-2
         text: 新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認しよう。更新時は既存作品との互換性も確認する。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-3
         text: 配布物には出典・ライセンス・既知の制限・未確認の環境を記すね。公開する前に、秘密情報や不要なURLが入っていないかコードを見直す。
         waitFor: advance
@@ -111,10 +137,13 @@ scenes:
     - goto: more
   more:
     # 4 補足
-    - stage: moreBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: question
         text: |-
           単純なあいさつ拡張を試すなら？
@@ -123,19 +152,23 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: explanation
         text: A。必要な権限から始めよう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすいね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-0
         text: Guideや紙芝居runtimeの権限と、今作る拡張の権限は別々に確認する。教材で使っているから同じ権限が必要とは限らない。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: caution-1
         text: 拡張URLから後日違うコードが届く場合がある。共有する版と入手元を明確にし、変更内容を確認できるようにする。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles: [moko]
         stableId: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -143,17 +176,22 @@ scenes:
           入力と境界、対応環境をテストする
           互換性・版・使い方・ライセンスを伝える
         waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
   MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-  motivationBoard: { kind: backdrop, name: motivation }
-  featureBoard: { kind: backdrop, name: feature }
-  practiceBoard: { kind: backdrop, name: practice }
-  moreBoard: { kind: backdrop, name: more }
-actors: { Pura: PuraExplain, Moko: MokoThink }
-cover: { backdrop: motivationBoard }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
 controls:
   keymaps:
     production:
