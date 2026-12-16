@@ -5,43 +5,43 @@
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.91",
-    "tag": "v4.0.91",
-    "commit": "4be764e233247b71897928ad0dd59a82592902b2",
-    "publishedAt": "2026-12-13T09:38:58Z",
-    "sourceIdentity": "sha256:1d392641a1e93e7b1754570737f360976523760c9a5fed9990655b940c91a146",
+    "version": "4.0.102",
+    "tag": "v4.0.102",
+    "commit": "9b4ddcb252b8d98f31e40a86c2524baaaacb0530",
+    "publishedAt": "2026-12-16T08:34:48Z",
+    "sourceIdentity": "sha256:f598618aea73dfde7cf340984fb239152fc22e0adf6d5eb2cf9e697ef42173a8",
     "artifact": {
-      "filename": "kamishibai-4.0.91.sb3",
-      "sha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
-      "size": 1772373,
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.91/kamishibai-4.0.91.sb3"
+      "filename": "kamishibai-4.0.102.sb3",
+      "sha256": "5f4b558b2e2ee140d07f9e5ff9972cb105b5a1ad728896a5434a851875e0729f",
+      "size": 1781179,
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.102/kamishibai-4.0.102.sb3"
     }
   },
   "runtime": {
-    "version": "4.0.91",
-    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
-    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "version": "4.0.102",
+    "baseSha256": "5f4b558b2e2ee140d07f9e5ff9972cb105b5a1ad728896a5434a851875e0729f",
+    "runtimeSha256": "79b0cb408c2f8ef72bf7bfa97e3501657059a1183ff68889ab13dd4d7283c718",
     "requiredCapability": "direct-story-start-v1"
   },
   "sources": {
     "scripts/build.ts": "4ac4d2e92d59997f00dee7efe166518c02a20e65be80a3965b85e8252f228bd0",
-    "scripts/build-dsl-lessons.ts": "2aeee3e48da6f8f120b4411db935a78be2664e0966d43657a813edc33278b723",
-    "scripts/lesson-dsl.ts": "249b37d21b8d84e9380a17da2e475c641b93dfa19c49b26693856eaaf1a7eb0b",
+    "scripts/build-dsl-lessons.ts": "6c5dad5a2e3022eb427cee10cb003b36c58ca91c67998a251bc7eeafedf213fb",
+    "scripts/lesson-dsl.ts": "671e0f67540e128c14a9c039c5f9fda0f4b2a05fd2dcb2d7788cc6d17b5d4591",
     "story/course.json": "7a9a687b3bc82586ac1257d3f8558f53ef2b7e98cba0a43d3e07d4e0815ffc8b",
-    "story/lessons/extension-authoring-first.k4.yml": "810dbb2401bc51eac230d33099a7f2123b5ad572a71e87753e096813bf486e34",
-    "story/lessons/extension-authoring-contract.k4.yml": "3497373eb913753181b1b32bd718327579e4dd54cfc2db49feccc2ffef263d41",
-    "story/lessons/extension-authoring-arguments.k4.yml": "5db95b881ed195928997956a59fee8afe6696d03f58d0c707fd1a789e9bd9588",
-    "story/lessons/extension-authoring-state.k4.yml": "685111d8a3aea019c65c758ae34974fa9c9f666b69050add305f5cbec74ab807",
-    "story/lessons/extension-authoring-async.k4.yml": "4edd809fa96cfa703744b1ec132b76c0175d0ee9ff86cbe6d260832928e8e1c8",
-    "story/lessons/extension-authoring-share.k4.yml": "4810af0008c77a0934eb9c31073ac225626b907647ea4dd58823a18605996907",
-    "story/extensions.k4.yml": "18583c7d3d444eaaf1b9ac83cd7ca0ba41b1990cb3eb0b3aa3473e4bc3f54587"
+    "story/lessons/extension-authoring-first.k4.yml": "eac0d80e63e62c9c784dd96a2722dc7b130666387aae7fcc738e77074e93d5a9",
+    "story/lessons/extension-authoring-contract.k4.yml": "fc3d8d785fda9fd3b2b9af8445555642211455e68ba4eaa7a8e39b296b914c7d",
+    "story/lessons/extension-authoring-arguments.k4.yml": "2ef346c580b57c0623b749b325ccb97b49ea61b67fe2227c620f98804a79bd1b",
+    "story/lessons/extension-authoring-state.k4.yml": "be36b5897913c1255ebfc40574be2982e355ea49845099ad5481e8a2f8e4c34b",
+    "story/lessons/extension-authoring-async.k4.yml": "6fb0d171143aadc7aaf0c8c38ae91a090278c72ca9ef56286119c160f04cff34",
+    "story/lessons/extension-authoring-share.k4.yml": "cb14915fb4cfb9fdf0b39873982ed3a57eabaa7dd6b19836f8229380cd8eed2c",
+    "story/extensions.k4.yml": "eb1ce8a1e6b15d290352631283c95d014d7daa2ebae067e61a88b28f7be92bdf"
   },
   "artifact": {
     "filename": "extensions-4.0.sb3",
-    "bytes": 1891242,
-    "sha256": "e464ce4a1f139c8e5137235aae554ec457ad1168fca9a06a286ca82ed18bad63",
+    "bytes": 1896844,
+    "sha256": "234297aaa865b119ad2273007b84a648f2b2b44838a8d104dac1026fa395959e",
     "source": "story/extensions.k4.yml",
-    "sourceSha256": "18583c7d3d444eaaf1b9ac83cd7ca0ba41b1990cb3eb0b3aa3473e4bc3f54587",
+    "sourceSha256": "eb1ce8a1e6b15d290352631283c95d014d7daa2ebae067e61a88b28f7be92bdf",
     "sections": 24,
     "speeches": 150,
     "targets": [
@@ -53,113 +53,120 @@
       "講座：待つ処理を作る",
       "講座：試す・配る",
       "Pura",
-      "Moko"
+      "Moko",
+      "Heading"
     ],
     "operationWaits": 1
   },
   "artifacts": [
     {
       "filename": "extension-authoring-first-4.0.sb3",
-      "bytes": 1845992,
-      "sha256": "af1fb8360f6e77f87406a1735068c7fec9173a3d42034cd3191500f66e07ac43",
+      "bytes": 1854659,
+      "sha256": "4ccc965871e07376718ac5196978cd42692b78d73fdd32bb0a52e13585eb3e76",
       "source": "story/lessons/extension-authoring-first.k4.yml",
-      "sourceSha256": "810dbb2401bc51eac230d33099a7f2123b5ad572a71e87753e096813bf486e34",
+      "sourceSha256": "eac0d80e63e62c9c784dd96a2722dc7b130666387aae7fcc738e77074e93d5a9",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：ブロックを増やす",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "extension-authoring-contract-4.0.sb3",
-      "bytes": 1846124,
-      "sha256": "076f119c7c0a3d89d27d3a87bda4eca29ec20f7fcf4d16ef1a4a47032806dda1",
+      "bytes": 1854739,
+      "sha256": "f5d1af2f7d5516f65e799b4181ccd7c35fcbcacdfcc82526bc242def065b38b0",
       "source": "story/lessons/extension-authoring-contract.k4.yml",
-      "sourceSha256": "3497373eb913753181b1b32bd718327579e4dd54cfc2db49feccc2ffef263d41",
+      "sourceSha256": "fc3d8d785fda9fd3b2b9af8445555642211455e68ba4eaa7a8e39b296b914c7d",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：見た目と処理",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "extension-authoring-arguments-4.0.sb3",
-      "bytes": 1846122,
-      "sha256": "64969a22274757c127f932e1a18dbdb1e592303058f0096ddb86d78ac3b071a4",
+      "bytes": 1854749,
+      "sha256": "1abfa2b8fe1e59735004c4245d2c0e795da834dac85338aa8b95173cd924ff3d",
       "source": "story/lessons/extension-authoring-arguments.k4.yml",
-      "sourceSha256": "5db95b881ed195928997956a59fee8afe6696d03f58d0c707fd1a789e9bd9588",
+      "sourceSha256": "2ef346c580b57c0623b749b325ccb97b49ea61b67fe2227c620f98804a79bd1b",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：入力と結果",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "extension-authoring-state-4.0.sb3",
-      "bytes": 1846171,
-      "sha256": "b70f53c6b2bec309e82da5871454d93cea351cd1f47b780d9093afa1c79bc160",
+      "bytes": 1854831,
+      "sha256": "bc01e6df3d4abc68d7bff9460e6aa505f3fc2f4f35fd5cff5f70728772be594a",
       "source": "story/lessons/extension-authoring-state.k4.yml",
-      "sourceSha256": "685111d8a3aea019c65c758ae34974fa9c9f666b69050add305f5cbec74ab807",
+      "sourceSha256": "be36b5897913c1255ebfc40574be2982e355ea49845099ad5481e8a2f8e4c34b",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：状態を持つなら",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "extension-authoring-async-4.0.sb3",
-      "bytes": 1846495,
-      "sha256": "36af204b5715b4422eefbce9cc8b7b84d27e8b783d30d9e6c8addd007dd2c405",
+      "bytes": 1855128,
+      "sha256": "c811288668cdfafe5c6cf2e924e4de7871469767058bf7e4cb87cfa2cdfabc9a",
       "source": "story/lessons/extension-authoring-async.k4.yml",
-      "sourceSha256": "4edd809fa96cfa703744b1ec132b76c0175d0ee9ff86cbe6d260832928e8e1c8",
+      "sourceSha256": "6fb0d171143aadc7aaf0c8c38ae91a090278c72ca9ef56286119c160f04cff34",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：待つ処理を作る",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "extension-authoring-share-4.0.sb3",
-      "bytes": 1847189,
-      "sha256": "12a40bf58ff9aa0c586256d2f75404d12410379386e03449df819cade4f74001",
+      "bytes": 1855726,
+      "sha256": "4d3e7e95430a11cfea756e66d6f799f9d1a899d7fad72cae53effdbdb0add1b8",
       "source": "story/lessons/extension-authoring-share.k4.yml",
-      "sourceSha256": "4810af0008c77a0934eb9c31073ac225626b907647ea4dd58823a18605996907",
+      "sourceSha256": "cb14915fb4cfb9fdf0b39873982ed3a57eabaa7dd6b19836f8229380cd8eed2c",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：試す・配る",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 1
     },
     {
       "filename": "extensions-4.0.sb3",
-      "bytes": 1891242,
-      "sha256": "e464ce4a1f139c8e5137235aae554ec457ad1168fca9a06a286ca82ed18bad63",
+      "bytes": 1896844,
+      "sha256": "234297aaa865b119ad2273007b84a648f2b2b44838a8d104dac1026fa395959e",
       "source": "story/extensions.k4.yml",
-      "sourceSha256": "18583c7d3d444eaaf1b9ac83cd7ca0ba41b1990cb3eb0b3aa3473e4bc3f54587",
+      "sourceSha256": "eb1ce8a1e6b15d290352631283c95d014d7daa2ebae067e61a88b28f7be92bdf",
       "sections": 24,
       "speeches": 150,
       "targets": [
@@ -171,7 +178,8 @@
         "講座：待つ処理を作る",
         "講座：試す・配る",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 1
     }
