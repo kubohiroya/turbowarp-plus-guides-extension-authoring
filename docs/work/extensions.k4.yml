@@ -223,7 +223,7 @@ scenes:
           この講座で作るものは？
           A：標準Scratchへ必ず追加できるブロック
           B：対応環境向けのJavaScript機能拡張
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -474,7 +474,7 @@ scenes:
           opcodeがgreetのブロックの処理は？
           A：対応するgreetメソッドに書く
           B：表示名と同じ文章のファイルを作ればよい
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -725,7 +725,7 @@ scenes:
           宣言した入力型について正しいのは？
           A：実行時の値の型を常に保証する
           B：必要に応じて実装で型を変換する
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -976,7 +976,7 @@ scenes:
           this.countのようなフィールドは？
           A：所有範囲とリセット・保存を設計する
           B：必ずスプライト別に保存される
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1227,7 +1227,7 @@ scenes:
           非同期処理の完了を知らせるには？
           A：無限ループで処理を占有する
           B：Promiseを返して結果や失敗を扱う
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1479,7 +1479,7 @@ scenes:
           単純なあいさつ拡張を試すなら？
           A：sandboxを外さず、練習作品で確認
           B：理由を調べず、すべての権限を許可
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1550,7 +1550,6 @@ cover:
 controls:
   keymaps:
     tutorial:
-      Space: null
       ArrowLeft: history.previousAction
       ArrowRight: navigation.nextAction
       ArrowUp: history.previousScene
