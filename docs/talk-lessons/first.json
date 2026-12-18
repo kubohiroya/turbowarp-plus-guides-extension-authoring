@@ -371,7 +371,7 @@
         {
           "id": "question",
           "actor": "pura",
-          "text": "この講座で作るものは？\nA：標準Scratchへ必ず追加できるブロック\nB：対応環境向けのJavaScript機能拡張\n自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。",
+          "text": "この講座で作るものは？\nA：標準Scratchへ必ず追加できるブロック\nB：対応環境向けのJavaScript機能拡張\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
           "placement": {
             "pura": {
               "target": "code.workspace",

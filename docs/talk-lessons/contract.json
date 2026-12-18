@@ -371,7 +371,7 @@
         {
           "id": "question",
           "actor": "pura",
-          "text": "opcodeがgreetのブロックの処理は？\nA：対応するgreetメソッドに書く\nB：表示名と同じ文章のファイルを作ればよい\n自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。",
+          "text": "opcodeがgreetのブロックの処理は？\nA：対応するgreetメソッドに書く\nB：表示名と同じ文章のファイルを作ればよい\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
