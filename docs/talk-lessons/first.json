@@ -266,7 +266,7 @@
         {
           "id": "prepare",
           "actor": "pura",
-          "text": "この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -465,6 +465,52 @@
             }
           ]
         }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "ブロックを増やす",
+      "description": "標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。",
+      "src": "assets/diagram-extension-authoring-first-0.gif",
+      "captions": [
+        "名前の文字列を受け取る",
+        "処理が末尾に「さん」を足す",
+        "一つのブロックで結果を得られる"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "拡張ブロック",
+      "description": "拡張のプログラムが追加する命令。標準ブロックの組み合わせと動きを比べられる。",
+      "src": "assets/diagram-extension-authoring-first-1.gif",
+      "captions": [
+        "拡張ブロックとは？",
+        "拡張のプログラムが追加する命令",
+        "標準ブロックの組み合わせと動きを比べられる"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "ブロックを増やす（操作手順）",
+      "description": "比較用スプライトでGを実行する → 結果の「モコさん」を確認する → 例のgetInfoとgreetを見比べる",
+      "src": "assets/diagram-extension-authoring-first-2.gif",
+      "captions": [
+        "比較用スプライトでGを実行する",
+        "結果の「モコさん」を確認する",
+        "例のgetInfoとgreetを見比べる"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "Gで拡張も読み込まれた？",
+      "description": "教材の比較用コードは標準ブロックで動く。拡張の例は別に開いて内容を読もう。",
+      "src": "assets/diagram-extension-authoring-first-3.gif",
+      "captions": [
+        "Gで拡張も読み込まれた？",
+        "教材の比較用コードは標準ブロックで動く",
+        "拡張の例は別に開いて内容を読もう"
       ]
     }
   ]

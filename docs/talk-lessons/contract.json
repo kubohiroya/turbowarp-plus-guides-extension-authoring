@@ -266,7 +266,7 @@
         {
           "id": "prepare",
           "actor": "pura",
-          "text": "この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -465,6 +465,52 @@
             }
           ]
         }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "見た目と処理",
+      "description": "宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。",
+      "src": "assets/diagram-extension-authoring-contract-0.gif",
+      "captions": [
+        "ブロックに名前の入力欄がある",
+        "opcodeが処理の名前を示す",
+        "greetが入力を受けて実行する"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "opcode",
+      "description": "ブロックと処理を対応付ける識別子。例ではgreetが同じ名前の処理を指す。",
+      "src": "assets/diagram-extension-authoring-contract-1.gif",
+      "captions": [
+        "opcodeとは？",
+        "ブロックと処理を対応付ける識別子",
+        "例ではgreetが同じ名前の処理を指す"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "見た目と処理（操作手順）",
+      "description": "getInfoのidとopcodeを探す → 表示文と入力のNAMEを照合する → 同じクラスのgreetを読む",
+      "src": "assets/diagram-extension-authoring-contract-2.gif",
+      "captions": [
+        "getInfoのidとopcodeを探す",
+        "表示文と入力のNAMEを照合する",
+        "同じクラスのgreetを読む"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "入力した名前が届かない？",
+      "description": "入力欄と処理で名前がずれると読めない。宣言と処理でNAMEの表記をそろえよう。",
+      "src": "assets/diagram-extension-authoring-contract-3.gif",
+      "captions": [
+        "入力した名前が届かない？",
+        "入力欄と処理で名前がずれると読めない",
+        "宣言と処理でNAMEの表記をそろえよう"
       ]
     }
   ]
