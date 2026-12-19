@@ -2,6 +2,18 @@
 # ステージをクリックして進みます。Space で一時停止・再生します。操作の指示が出たら、その操作を行ってください。
 
 kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: プラとモコ
+  speakers:
+    Pura: {name: プラ, side: left}
+    Moko: {name: モコ, side: right}
 variables:
   title: 拡張づくり：入力と結果
   summary: 文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。
