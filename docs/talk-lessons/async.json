@@ -266,7 +266,7 @@
         {
           "id": "prepare",
           "actor": "pura",
-          "text": "この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -465,6 +465,52 @@
             }
           ]
         }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "待つ処理を作る",
+      "description": "Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。",
+      "src": "assets/diagram-extension-authoring-async-0.gif",
+      "captions": [
+        "待つ秒数を0から2に収める",
+        "完了を待つ仕組みを返す",
+        "時間が来ると結果を渡す"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "Promise",
+      "description": "後で処理が完了したときの結果を表すもの。待ち終わってからセリフに使える。",
+      "src": "assets/diagram-extension-authoring-async-1.gif",
+      "captions": [
+        "Promiseとは？",
+        "後で処理が完了したときの結果を表すもの",
+        "待ち終わってからセリフに使える"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "待つ処理を作る（操作手順）",
+      "description": "例でgreetLaterの秒数の扱いを読む → 待つブロックに1秒とモコを入れる → 「言う」で結果が出るまでの時間を見る",
+      "src": "assets/diagram-extension-authoring-async-2.gif",
+      "captions": [
+        "例でgreetLaterの秒数の扱いを読む",
+        "待つブロックに1秒とモコを入れる",
+        "「言う」で結果が出るまでの時間を見る"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "5秒を入れても早く終わる？",
+      "description": "この例は最長2秒に制限する。上限を超えた入力の扱いを読もう。",
+      "src": "assets/diagram-extension-authoring-async-3.gif",
+      "captions": [
+        "5秒を入れても早く終わる？",
+        "この例は最長2秒に制限する",
+        "上限を超えた入力の扱いを読もう"
       ]
     }
   ]

@@ -1,0 +1,438 @@
+{
+  "inputs": "ec6c82e4c0a1dbf7b8ed0aa113b7885415cd1c217f9e818e1070b6d5779229d9",
+  "renderer": "9194208b0a08ac000fc4f628148e183c083d3be79df6ba71df5d811628a675bc",
+  "files": {
+    "assets/diagram-extension-authoring-first-0.gif": {
+      "input": "b32bd292a5fa9f6de351c45017becc8798bee5e1fe2a3665597d7261dee38581",
+      "sha256": "c3af9de03da28e49a5e48e2c120d65900fc60b2d3c48f1a211380a41017656c8",
+      "frames": [
+        [
+          800,
+          17495
+        ],
+        [
+          56376,
+          73616
+        ],
+        [
+          111942,
+          129269
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-first-1.gif": {
+      "input": "2bd4f3ce5f8d230ad1221c8ea5eeef738eb56a2e778087884f146b3a5e733c46",
+      "sha256": "7ee3275e4fcf9407ac262198233d444a67e5181d4679e465a1a3015ee7ec44a2",
+      "frames": [
+        [
+          800,
+          14307
+        ],
+        [
+          30120,
+          46368
+        ],
+        [
+          64360,
+          82515
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-first-2.gif": {
+      "input": "eadca8c86c4334639b94e47bb36d96b522b4e4d7f7e5c009f4b70e235955d969",
+      "sha256": "e1c375f3a8e3fcfe2ad6852ed829dec2107d4eff1c9cc877af10ba7601d9870d",
+      "frames": [
+        [
+          800,
+          15861
+        ],
+        [
+          45512,
+          62158
+        ],
+        [
+          91054,
+          106667
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-first-3.gif": {
+      "input": "ee30c7a31d927ed4ea54ed9095e0186a85af44ad91a0fbfa5a1669352d965c80",
+      "sha256": "478c00be547ffc0a76156e041b859c9635b9f5b77534c9889b27157179df68a5",
+      "frames": [
+        [
+          800,
+          17926
+        ],
+        [
+          49492,
+          68254
+        ],
+        [
+          102755,
+          121916
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-contract-0.gif": {
+      "input": "c03f7235ea8216786702ce7f5c6af7d526b1235e80ec2d728a62a160288949a8",
+      "sha256": "082c7d18781a7217d2e51f0318310ea3a3df40a5ffe11716bf81f7e7c93fd742",
+      "frames": [
+        [
+          800,
+          18820
+        ],
+        [
+          60430,
+          78789
+        ],
+        [
+          120163,
+          138307
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-contract-1.gif": {
+      "input": "994ac19210f3e3403b869aac2db63455bc10d5ce9475a9bb600f47f0bfb74402",
+      "sha256": "c1d501e49fe67152aa2071522665a8dc484b7860713c33a37019817ee1688944",
+      "frames": [
+        [
+          800,
+          14428
+        ],
+        [
+          33032,
+          49523
+        ],
+        [
+          68540,
+          86820
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-contract-2.gif": {
+      "input": "cea5ad529c57108b848ab7b9380db5a8351416364c8f8764e195ec6d3408dbca",
+      "sha256": "83b879b78d6d76ed958e8e3c682de60636cc153c84cabb9a354b37fa6f7ccd53",
+      "frames": [
+        [
+          800,
+          16308
+        ],
+        [
+          48403,
+          65562
+        ],
+        [
+          94889,
+          110310
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-contract-3.gif": {
+      "input": "7866e5471001136e505551b4c7366eb6658b2358852c6c88bf0d93bde9f86629",
+      "sha256": "2440fd5d80fce118365f3d2c2c4a213ad84dbbe8ef7142e471f72aec42ab3478",
+      "frames": [
+        [
+          800,
+          18294
+        ],
+        [
+          51189,
+          70389
+        ],
+        [
+          107844,
+          127217
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-arguments-0.gif": {
+      "input": "81370fd8a6627f380dedd09e4dd085cad722ea13f08f5f6b1867247e43a089bd",
+      "sha256": "548a3b4c797cece4194dd4a19a7552dde7a25c107aaca1e361759eb818e0d251",
+      "frames": [
+        [
+          800,
+          17313
+        ],
+        [
+          56299,
+          72601
+        ],
+        [
+          109855,
+          127187
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-arguments-1.gif": {
+      "input": "7efa0e09f9527e899cef2a3561f96e7431aac5606b41af9127e47bffaeac80a8",
+      "sha256": "15df7cde6ed1da24fa21da93ad39f7847e5b9cdb4f8fa20eda3590f04674c4ec",
+      "frames": [
+        [
+          800,
+          12671
+        ],
+        [
+          26773,
+          40191
+        ],
+        [
+          57604,
+          74201
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-arguments-2.gif": {
+      "input": "7c4ecced0eed7694e7996a111d3c51e39481c82a8d58a81befdca827e3fc3180",
+      "sha256": "241307ca1012aa942167d2a968b4e79bcf34811694fc8747594a2744080dec56",
+      "frames": [
+        [
+          800,
+          16663
+        ],
+        [
+          43627,
+          57935
+        ],
+        [
+          86214,
+          101794
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-arguments-3.gif": {
+      "input": "8f34b25c28adc657ee9a3e106e447e15fa63d01ca4cb0829c6a160eb975cada8",
+      "sha256": "f79587adc0b2669d827959af1f008a2022d768761ffeeaff05792199a949aba1",
+      "frames": [
+        [
+          800,
+          17956
+        ],
+        [
+          49133,
+          66456
+        ],
+        [
+          100052,
+          118749
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-state-0.gif": {
+      "input": "9425521bfd2ae91621d64b15a9c7e2dda850f52f2abd2d1f7e01c338885d1761",
+      "sha256": "bdfe0b86fe36a617acb489b15c97ed11c746b21ce620b1f3ad27e56e79d36e86",
+      "frames": [
+        [
+          800,
+          18419
+        ],
+        [
+          55790,
+          73577
+        ],
+        [
+          112016,
+          130388
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-state-1.gif": {
+      "input": "e027b98c833c6668068e4251fdc71f450f80ccf942b824bf4adcdc4b40d9ac5f",
+      "sha256": "9f6d69797d588c82437410eec82463acba91388032427a6aa13dd38d4ff6e661",
+      "frames": [
+        [
+          800,
+          12620
+        ],
+        [
+          27127,
+          40897
+        ],
+        [
+          58695,
+          76575
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-state-2.gif": {
+      "input": "fb8f248462db667c90487fb1b99c829ba538926caa0ea27d5b5a85a31a7980fa",
+      "sha256": "c05dc456c88fc9d5e3915b2708d8c4b85e3c74e080f5f5bcd898c860b61d305f",
+      "frames": [
+        [
+          800,
+          15885
+        ],
+        [
+          43526,
+          60266
+        ],
+        [
+          90182,
+          108543
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-state-3.gif": {
+      "input": "9ce8c4b1691133f41cb4f1496fee453bc61e85d6bec3c5f57b8bbd8cc92082f2",
+      "sha256": "f4d7f9a8692d14d510e48ae86785491652162ca0c1081c03b434f46d31163910",
+      "frames": [
+        [
+          800,
+          17772
+        ],
+        [
+          48916,
+          67922
+        ],
+        [
+          103636,
+          123419
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-async-0.gif": {
+      "input": "3a042d6288479d8a6b5fd1923192800e2659c23b263ab3003ba75675d7aa88bf",
+      "sha256": "8da25279f197d94f1e38cd9d38b0360d9d88d7ac14dd1442f39e8e6431e84b11",
+      "frames": [
+        [
+          800,
+          18296
+        ],
+        [
+          59781,
+          77238
+        ],
+        [
+          117487,
+          134923
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-async-1.gif": {
+      "input": "eb7b177483bbf1ecdb2ab940cd7d5c4e79f8788503fd634c183fa8722cd8349e",
+      "sha256": "22e310b2455398220f03da829368c2cc601d3d20ddd21aa8361664a346c6d13c",
+      "frames": [
+        [
+          800,
+          14567
+        ],
+        [
+          35394,
+          53538
+        ],
+        [
+          70581,
+          88184
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-async-2.gif": {
+      "input": "7e676f5c8513f2a17e0c9dcc49dc59bbdb10029fb76078423e064325600571d3",
+      "sha256": "7596e7de1f09f61d54c7c3749c191310484294967ddc6ed84503ac9e7a5937ab",
+      "frames": [
+        [
+          800,
+          16356
+        ],
+        [
+          49586,
+          66483
+        ],
+        [
+          95587,
+          111360
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-async-3.gif": {
+      "input": "c89bf3ed8ee09a5287b8d38a743e863d30cc2acb978291e7e8bb96256ade8726",
+      "sha256": "38f303c50a0ad23df90f79f468a163bfbca987876be64c47074cd3d5c13a9715",
+      "frames": [
+        [
+          800,
+          17957
+        ],
+        [
+          50298,
+          68159
+        ],
+        [
+          104268,
+          122789
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-share-0.gif": {
+      "input": "7920c2822467ca3b656bb2dcf502f0085a26ffa04f1d46364417d214ede6ef4c",
+      "sha256": "08d6f43bebdb9ac262f482c4aec7eb5349030fc6bd316c2e9e5aeaf4988001df",
+      "frames": [
+        [
+          800,
+          17707
+        ],
+        [
+          57372,
+          75194
+        ],
+        [
+          115600,
+          134001
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-share-1.gif": {
+      "input": "365f1498b64e800f67338b5dfa4931922932e5b5c5820a267d6afc941e987856",
+      "sha256": "814c7e851615f87d07b3436cd3167b8ae1498d0155cac725d5e6860ff490fdfe",
+      "frames": [
+        [
+          800,
+          15606
+        ],
+        [
+          33095,
+          50467
+        ],
+        [
+          69265,
+          88039
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-share-2.gif": {
+      "input": "0c37d07a92d184558cdcc9353aebe9e9369fe8b7987c4fa9b4ee0c68f1d4bdc3",
+      "sha256": "eeede791310184afabf64fe03baf4f13f48fe9f3e0eb56c20592ab886c60a087",
+      "frames": [
+        [
+          800,
+          17000
+        ],
+        [
+          47684,
+          64663
+        ],
+        [
+          95342,
+          112760
+        ]
+      ]
+    },
+    "assets/diagram-extension-authoring-share-3.gif": {
+      "input": "1f273e047c500dd5c8a5a80fa93ceacab5052eec51436cd78e4be6a67ec95e7f",
+      "sha256": "9c5cd5a0aea2cd76526599b1c681b6ed5f156c38366807c57a4ee96a396524b1",
+      "frames": [
+        [
+          800,
+          18795
+        ],
+        [
+          51254,
+          70753
+        ],
+        [
+          106955,
+          126655
+        ]
+      ]
+    }
+  }
+}
