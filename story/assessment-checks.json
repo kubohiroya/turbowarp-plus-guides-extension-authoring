@@ -1,0 +1,8 @@
+{
+  "extension-authoring-first": "標準ブロックの比較例と追加したあいさつブロックを実行し、両方の結果を記す。",
+  "extension-authoring-contract": "宣言のopcode・引数名・実装メソッドの対応を三つ示し、表示だけの変更と契約の変更を区別する。",
+  "extension-authoring-arguments": "文字列・空欄・数値を入力し、文字列変換の結果を三例記録する。",
+  "extension-authoring-state": "カウンターを増やす、読む、リセットする順に値を記録し、greetと区別する。",
+  "extension-authoring-async": "待って結果を読む場合と停止する場合を比較し、この例には取消処理がないことを説明する。",
+  "extension-authoring-share": "配布する版、必要権限、動作確認条件、利用条件、未確認項目を受け手向けにまとめる。"
+}
