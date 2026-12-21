@@ -191,12 +191,15 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-first__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: extension-authoring-first__practice-0
+        point:
+          block: key
         text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
         waitFor: advance
     - Moko.say:
@@ -451,6 +454,7 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-contract__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
@@ -715,6 +719,7 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-arguments__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
@@ -727,6 +732,8 @@ scenes:
         styles:
           - moko
         stableId: extension-authoring-arguments__practice-1
+        point:
+          block: key
         text: 比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。
         waitFor: advance
     - Pura.say:
@@ -979,12 +986,15 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-state__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: extension-authoring-state__practice-0
+        point:
+          block: reset
         text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
         waitFor: advance
     - Moko.say:
@@ -1243,6 +1253,7 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-async__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
@@ -1506,6 +1517,7 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-share__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
