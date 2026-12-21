@@ -99,7 +99,16 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-first__feature-1
-        text: まず一個から。機能拡張は、エディタに新しいブロックとその処理を提供する仕組みだよ。
+        text:
+          - まず一個から。機能拡張は、エディタに
+          - span:
+              text: 新しいブロックとその処理
+              style: keyword
+          - を提供する仕組みだよ。
+        figure:
+          asset: figure_extension_authoring_first
+          alt: ブロックを増やすの説明図
+          caption: ブロックを増やす
         waitFor: advance
     - Moko.say:
         styles:
@@ -350,7 +359,16 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-contract__feature-1
-        text: エディタへブロックの説明を渡すメソッドだよ。拡張のid、表示名、ブロック一覧などを返すんだ。
+        text:
+          - エディタへブロックの説明を渡すメソッドだよ。
+          - span:
+              text: 拡張のid、表示名、ブロック一覧
+              style: keyword
+          - などを返すんだ。
+        figure:
+          asset: figure_extension_authoring_contract
+          alt: 見た目と処理の説明図
+          caption: 見た目と処理
         waitFor: advance
     - Moko.say:
         styles:
@@ -601,7 +619,20 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-arguments__feature-1
-        text: そこは入力の置き場所。argumentsにNAMEの型や初期値を宣言し、実行時はargs.NAMEで受け取るよ。
+        text:
+          - そこは入力の置き場所。
+          - span:
+              text: arguments
+              style: keyword
+          - にNAMEの型や初期値を宣言し、実行時は
+          - span:
+              text: args.NAME
+              style: keyword
+          - で受け取るよ。
+        figure:
+          asset: figure_extension_authoring_arguments
+          alt: 入力と結果の説明図
+          caption: 入力と結果
         waitFor: advance
     - Moko.say:
         styles:
@@ -852,7 +883,20 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-state__feature-1
-        text: そこを決めよう。拡張インスタンスのフィールドは、同じ拡張を呼ぶ複数のスクリプトで共有され得るよ。
+        text:
+          - そこを決めよう。
+          - span:
+              text: 拡張インスタンスのフィールド
+              style: keyword
+          - は、同じ拡張を呼ぶ複数のスクリプトで
+          - span:
+              text: 共有
+              style: keyword
+          - され得るよ。
+        figure:
+          asset: figure_extension_authoring_state
+          alt: 状態を持つならの説明図
+          caption: 状態を持つなら
         waitFor: advance
     - Moko.say:
         styles:
@@ -1103,7 +1147,20 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-async__feature-1
-        text: 忙しく回り続ける待ち方は、処理を占有してしまう。非同期の処理は、Promiseで完了や結果を知らせよう。
+        text:
+          - 忙しく回り続ける待ち方は、処理を占有してしまう。
+          - span:
+              text: 非同期の処理
+              style: keyword
+          - は、
+          - span:
+              text: Promise
+              style: keyword
+          - で完了や結果を知らせよう。
+        figure:
+          asset: figure_extension_authoring_async
+          alt: 待つ処理を作るの説明図
+          caption: 待つ処理を作る
         waitFor: advance
     - Moko.say:
         styles:
@@ -1354,7 +1411,19 @@ scenes:
         styles:
           - pura
         stableId: extension-authoring-share__feature-1
-        text: 必要な権限と対応環境を説明してからだよ。単純な文字列処理の例では、sandboxを外す必要はない。
+        text:
+          - span:
+              text: 必要な権限と対応環境
+              style: keyword
+          - を説明してからだよ。単純な文字列処理の例では、
+          - span:
+              text: sandbox
+              style: keyword
+          - を外す必要はない。
+        figure:
+          asset: figure_extension_authoring_share
+          alt: 試す・配るの説明図
+          caption: 試す・配る
         waitFor: advance
     - Moko.say:
         styles:
@@ -1557,6 +1626,48 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  figure_extension_authoring_first:
+    kind: image
+    file: lessons/figures/first.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_extension_authoring_contract:
+    kind: image
+    file: lessons/figures/contract.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_extension_authoring_arguments:
+    kind: image
+    file: lessons/figures/arguments.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_extension_authoring_state:
+    kind: image
+    file: lessons/figures/state.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_extension_authoring_async:
+    kind: image
+    file: lessons/figures/async.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_extension_authoring_share:
+    kind: image
+    file: lessons/figures/share.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
 actors:
   Pura: PuraExplain
   Moko: MokoThink

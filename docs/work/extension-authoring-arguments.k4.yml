@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: 拡張づくり：入力と結果
   summary: 文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。
@@ -65,7 +68,16 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: そこは入力の置き場所。argumentsにNAMEの型や初期値を宣言し、実行時はargs.NAMEで受け取るよ。
+        text:
+          - "そこは入力の置き場所。"
+          - span: {text: "arguments", style: keyword}
+          - "にNAMEの型や初期値を宣言し、実行時は"
+          - span: {text: "args.NAME", style: keyword}
+          - "で受け取るよ。"
+        figure:
+          asset: figure_extension_authoring_arguments
+          alt: "入力と結果の説明図"
+          caption: "入力と結果"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -195,6 +207,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_extension_authoring_arguments:
+    kind: image
+    file: figures/arguments.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
