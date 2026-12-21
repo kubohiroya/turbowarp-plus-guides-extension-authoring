@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: 拡張づくり：待つ処理を作る
   summary: Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。
@@ -65,7 +68,16 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: 忙しく回り続ける待ち方は、処理を占有してしまう。非同期の処理は、Promiseで完了や結果を知らせよう。
+        text:
+          - "忙しく回り続ける待ち方は、処理を占有してしまう。"
+          - span: {text: "非同期の処理", style: keyword}
+          - "は、"
+          - span: {text: "Promise", style: keyword}
+          - "で完了や結果を知らせよう。"
+        figure:
+          asset: figure_extension_authoring_async
+          alt: "待つ処理を作るの説明図"
+          caption: "待つ処理を作る"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -195,6 +207,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_extension_authoring_async:
+    kind: image
+    file: figures/async.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
