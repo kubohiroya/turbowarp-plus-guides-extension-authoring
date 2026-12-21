@@ -11,8 +11,8 @@
   "artifacts": [
     {
       "filename": "extension-authoring-first-4.0.sb3",
-      "bytes": 274512,
-      "sha256": "2e1412680f57b6b83fb010593359d63ac4886af18f747bf60dc7f97eab78e610",
+      "bytes": 88148,
+      "sha256": "8f903c299dc38c29cf43f97d64fe97a10fd9fbfc346b236cfe73a1484cb46347",
       "source": "story/lessons/extension-authoring-first.k4.yml",
       "sourceSha256": "e0944db4db744705a95d406a383550d836690ba6c8d9da09413c814474174a28",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "extension-authoring-contract-4.0.sb3",
-      "bytes": 274676,
-      "sha256": "566c11b24199709dbc5c7b1ae8a1701ee03d9fa5b27e3e3bb2acee725878956e",
+      "bytes": 88314,
+      "sha256": "8dcc1f4e073b732cc158e4989f3d19bd425bebc04ab41658dc5fe8803b878b92",
       "source": "story/lessons/extension-authoring-contract.k4.yml",
       "sourceSha256": "0da74c134e9cf0f1e408ca369db3b3a235adcac0d225dae8cd17e77608d032c5",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "extension-authoring-arguments-4.0.sb3",
-      "bytes": 274741,
-      "sha256": "6b1444198ab4494a5e816e803c9fa4f19fef04700dfbd0a7873617e55eedcb99",
+      "bytes": 88383,
+      "sha256": "7ee2cce00c1622684fced640a7308c8b4f61456fb4a5a28500d8c37bb1ac1a06",
       "source": "story/lessons/extension-authoring-arguments.k4.yml",
       "sourceSha256": "d8bf7ecd921e5792c955b180ee2b77be42e74cbb6a871c6ae528433343c4a3ed",
       "sections": 4,
@@ -62,8 +62,8 @@
     },
     {
       "filename": "extension-authoring-state-4.0.sb3",
-      "bytes": 274556,
-      "sha256": "31a4a809c59e0b144bfede055f32ede9dee6cad679f55a5466334e15af9cd3f4",
+      "bytes": 88197,
+      "sha256": "40257dc5ec159ec7a80d543ab2d9f6499a1a115e2569bfe1ee422e342d968848",
       "source": "story/lessons/extension-authoring-state.k4.yml",
       "sourceSha256": "52ddd5ab31eff63fe27ce944173e292c980d10269fa53e5c15f252d1e5773f74",
       "sections": 4,
@@ -79,8 +79,8 @@
     },
     {
       "filename": "extension-authoring-async-4.0.sb3",
-      "bytes": 275032,
-      "sha256": "68a8eca4781f67b247f2de484ea4cdb026c518138f0bcb03ab95c00e1c480585",
+      "bytes": 88670,
+      "sha256": "f9cead9d6fbc2fef15fda9d4d8f1a2632fb8b33ffa869582f0f8fc4259c1562f",
       "source": "story/lessons/extension-authoring-async.k4.yml",
       "sourceSha256": "ae58c6c6ce3dcea276bc9a9c49e4f12091157c6eeb62abed1419f08d9a93951f",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "extension-authoring-share-4.0.sb3",
-      "bytes": 275778,
-      "sha256": "771fa7180399a4a71982c925e3eea79b882a7a39b504bc085fdaf99cbd5185eb",
+      "bytes": 89415,
+      "sha256": "42da6c9dfccb615a7e9c68c0a51985864aafbf93e441520f9778e81b703ba633",
       "source": "story/lessons/extension-authoring-share.k4.yml",
       "sourceSha256": "b8ead2cf112bd49762a8c9746fc7b06d2cd72c5ca17bb7fc0ee65b97884d1e56",
       "sections": 4,
@@ -113,8 +113,8 @@
     },
     {
       "filename": "extensions-4.0.sb3",
-      "bytes": 321000,
-      "sha256": "6bdc4df9ac79bf2e24639a8d746fe5ad06f13be9c047d27d77407d427d9aef4e",
+      "bytes": 134633,
+      "sha256": "e8db7948a0e3b14d15b4175999ce61eda6a6538b56611a995477f88a359d82bc",
       "source": "story/extensions.k4.yml",
       "sourceSha256": "82a3160501840b57651bac05ce4a62a8af4e4b865cdce21cd3b8172ad7c44187",
       "sections": 24,
