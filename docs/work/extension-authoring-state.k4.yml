@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。
+        anchor: want
+        text: "実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。数えるのは得意だけど、やめどきが分からない。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 拡張が持つ回数と、スプライトの変数を分けて理解したいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。読むだけの処理と、増やす処理と、初期化を分けたい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 呼ぶたびに回数が増えるブロックを作ったよ。誰の回数かは、ひみつ！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "そこを決めよう。"
           - span: {text: "拡張インスタンスのフィールド", style: keyword}
@@ -81,47 +81,47 @@ scenes:
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-2
+        anchor: feature-2
         text: スプライトごとの点数のつもりでthis.countを使うと、混ざってしまうかも。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-3
+        anchor: feature-3
         text: そう。作品全体、スプライト、呼び出し一回。誰に属するデータかを先に決めよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-4
+        anchor: feature-4
         text: 緑の旗を押せば、JavaScriptのフィールドも必ずゼロに戻る？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-5
+        anchor: feature-5
         text: 自動でそうなると決めつけない。初期化やリセットの動作を設計し、対応する環境で確かめる必要があるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-6
+        anchor: feature-6
         text: 保存して開き直したら、フィールドの値も全部残る？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-7
+        anchor: feature-7
         text: ただのJavaScriptフィールドを、作品データの保存と同じだと思わないでね。永続化は別の約束になる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-8
+        anchor: feature-8
         text: 今回のあいさつブロックは、入力から結果を作るだけ。共有状態を持たなくて済むね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-9
+        anchor: feature-9
         text: 必要になるまで増やさないのも設計だよ。状態を持つなら、所有者・初期値・寿命・保存を説明できるようにしよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「状態を持つなら」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -134,29 +134,29 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         point: {block: reset}
         text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: JavaScript例のconstructor、nextCount、readCount、resetCountを読むね。countはこの拡張インスタンスが持ち、同じインスタンスのブロックから共有される。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 最後にリセットして0を読むね。greetは同じ入力なら同じ文字列を返す処理で、カウンターを増やす処理とは別だと説明しよう。
         waitFor: advance
     - goto: more
@@ -169,7 +169,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           this.countのようなフィールドは？
           A：所有範囲とリセット・保存を設計する
@@ -178,23 +178,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しよう。自動で作品変数になるわけではないよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: この例はcountを作品の保存データへ書き出さない。SB3の保存や緑の旗で自動的に保存・初期化されるとは考えない。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: 同じ値を何度読むかが結果を変える処理は、モニター表示や繰り返し評価にも注意する。読むだけのreadCountと変更するnextCountを使い分ける。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           状態の所有範囲を決める

@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。
+        anchor: want
+        text: "自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。「最新版はこれ」って言ったファイルが三つあったんだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 使うEditor、拡張ファイル、試す入力と結果を一緒に案内したいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。必要のない権限まで要求しないことも確認したい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 動いた！ じゃあ、よく分からない設定も全部オンで配ろう！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - span: {text: "必要な権限と対応環境", style: keyword}
           - "を説明してからだよ。単純な文字列処理の例では、"
@@ -80,47 +80,47 @@ scenes:
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-2
+        anchor: feature-2
         text: sandboxなしなら、なんでも速くなるから正義？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-3
+        anchor: feature-3
         text: できることと影響範囲が広がる。必要なAPIのためかを判断し、信頼するコードだけで使おう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-4
+        anchor: feature-4
         text: この教材のGuideや紙芝居runtimeの権限と、ぼくの練習拡張の権限も、別の話だね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-5
+        anchor: feature-5
         text: そう。例はネット通信もファイル操作も行わない。まず「モコ」「空欄」「123」で結果を確認してみよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-6
+        anchor: feature-6
         text: 公開後にopcodeや引数名を変えたら、見た目が似ていても古い作品が動かなくなるかも。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-7
+        anchor: feature-7
         text: 互換性の変更を説明し、版と配布元を記録しよう。対応するエディタでの実動作も確かめるんだ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-8
+        anchor: feature-8
         text: ソース、使い方、ライセンス、試した環境を添えれば、使う人も判断しやすいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-9
+        anchor: feature-9
         text: 完成例を読んで、自分の小さな一個を考えてみよう。入力・結果・影響を説明できるブロックから始めよう！
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「試す・配る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -133,28 +133,28 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: 配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しよう。例は外部通信やファイル操作を行わない。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: モコ・空欄・123の期待値、カウンターのリセット、待ち時間0〜2秒の確認を実際の拡張で行うね。標準の比較例だけで済ませない。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認しよう。更新時は既存作品との互換性も確認する。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 配布物には出典・ライセンス・既知の制限・未確認の環境を記すね。公開する前に、秘密情報や不要なURLが入っていないかコードを見直す。
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
@@ -168,7 +168,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           単純なあいさつ拡張を試すなら？
           A：sandboxを外さず、練習作品で確認
@@ -177,23 +177,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。必要な権限から始めよう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: Guideや紙芝居runtimeの権限と、今作る拡張の権限は別々に確認する。教材で使っているから同じ権限が必要とは限らない。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: 拡張URLから後日違うコードが届く場合がある。共有する版と入手元を明確にし、変更内容を確認できるようにする。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           必要な権限を理解して選ぶ

@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 「モコさん」と返す自分のブロックを一つ作ってみたい。
+        anchor: want
+        text: "「モコさん」と返す自分のブロックを一つ作ってみたい。「モコさま」にしたい気持ちは、ぐっとこらえるよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: まず表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: うん。標準ブロックと同じ結果になることを確認したい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 関数が分かったから、次はブロックを百個増やすぞ！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "まず一個から。機能拡張は、エディタに"
           - span: {text: "新しいブロックとその処理", style: keyword}
@@ -79,47 +79,47 @@ scenes:
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-2
+        anchor: feature-2
         text: Scratchの「ブロック定義」を作るのと同じ？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-3
+        anchor: feature-3
         text: 作品内の手順をまとめる定義ブロックとは違う。ここではTurboWarp互換のJavaScript拡張を作るんだ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-4
+        anchor: feature-4
         text: じゃあ標準Scratchのサイトにも、そのまま読み込める？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-5
+        anchor: feature-5
         text: 任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではないよ。Plusや対応するTurboWarp環境を使おう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-6
+        anchor: feature-6
         text: 題材は「名前にさんをつける」丸いブロック。小さくて、結果が分かりやすいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-7
+        anchor: feature-7
         text: ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録する。この三つが入口だ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-8
+        anchor: feature-8
         text: 完成例は教材のリンクから読めるよ。講座の会話を読むために、その例を読み込む必要はないんだ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-9
+        anchor: feature-9
         text: 教材と開発例を分けてあるから、説明を読んでから、自分の練習用プロジェクトで試せるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「ブロックを増やす」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -132,29 +132,29 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         point: {block: key}
         text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: JavaScript例を開き、getInfoの宣言とgreetの処理を読むね。ネット通信やファイル操作をしない例だよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込もう。読み込み方法は利用しているEditorの機能ガイドで確認する。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。
         waitFor: advance
     - goto: more
@@ -167,7 +167,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           この講座で作るものは？
           A：標準Scratchへ必ず追加できるブロック
@@ -176,23 +176,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: B。TurboWarp互換のAPIを使った機能拡張だよ。標準Scratchサイトと、対応環境の違いを確認して使おう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: この教材を開いても、教材のJavaScript例を信用・実行したことにはならない。読み込むコードと権限は別に確認する。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: 標準の比較コードが動くことは、JavaScript拡張が読み込めた証拠ではない。追加カテゴリと実際の結果の両方を見る。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           定義ブロックと機能拡張は別の仕組み

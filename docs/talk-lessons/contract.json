@@ -6,12 +6,12 @@
   "actors": {
     "pura": {
       "name": "プラ",
-      "icon": "assets/pura-explain.png",
+      "icon": "assets/pura-explain.svg",
       "sprite": "assets/pura.sprite3"
     },
     "moko": {
       "name": "モコ",
-      "icon": "assets/moko-think.png",
+      "icon": "assets/moko-think.svg",
       "sprite": "assets/moko.sprite3"
     }
   },
@@ -25,7 +25,7 @@
         {
           "id": "want",
           "actor": "moko",
-          "text": "ブロックの見た目は出たのに、クリックしても期待した処理が動かない。",
+          "text": "ブロックの見た目は出たのに、クリックしても期待した処理が動かない。見た目は立派な自販機なのに、ボタンを押しても何も出てこないみたい。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -37,7 +37,7 @@
             }
           },
           "stamp": {
-            "src": "assets/moko-think.png",
+            "src": "assets/moko-think.svg",
             "alt": "やりたいことを考えるモコ"
           }
         },
@@ -444,7 +444,7 @@
             }
           },
           "stamp": {
-            "src": "assets/moko-celebrate.png",
+            "src": "assets/moko-celebrate.svg",
             "alt": "確認するポイントを整理したモコ"
           },
           "links": [
