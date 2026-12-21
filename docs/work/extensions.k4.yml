@@ -46,7 +46,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-first__want
-        text: 「モコさん」と返す自分のブロックを一つ作ってみたい。
+        text: 「モコさん」と返す自分のブロックを一つ作ってみたい。「モコさま」にしたい気持ちは、ぐっとこらえるよ。
         waitFor: advance
     - Pura.say:
         styles:
@@ -306,7 +306,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-contract__want
-        text: ブロックの見た目は出たのに、クリックしても期待した処理が動かない。
+        text: ブロックの見た目は出たのに、クリックしても期待した処理が動かない。見た目は立派な自販機なのに、ボタンを押しても何も出てこないみたい。
         waitFor: advance
     - Pura.say:
         styles:
@@ -566,7 +566,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-arguments__want
-        text: 入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。
+        text: 入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。空っぽの箱を渡されたら、ぼくだって困っちゃう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -830,7 +830,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__want
-        text: 実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。
+        text: 実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。数えるのは得意だけど、やめどきが分からない。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1094,7 +1094,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-async__want
-        text: 待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。
+        text: 待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。「ちょっと待ってて」って言われたまま、帰ってこない人を待つ気分。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1358,7 +1358,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-share__want
-        text: 自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。
+        text: 自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。「最新版はこれ」って言ったファイルが三つあったんだ。
         waitFor: advance
     - Pura.say:
         styles:

@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。
+        text: "待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。「ちょっと待ってて」って言われたまま、帰ってこない人を待つ気分。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
