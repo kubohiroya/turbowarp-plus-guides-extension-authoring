@@ -5,7 +5,7 @@
   "lessons": 6,
   "sources": {
     "story/assessment-checks.json": "1d7969a8e993137f0ba2b846ca3d845cc14c363292dc754c8aeb451c44243ee3",
-    "scripts/guide-navigation.mjs": "be2490102128d4be70ecb305ce4119b892103891ba6bad480d0a768472956080",
+    "scripts/guide-navigation.mjs": "fcab233236f265e2dacc75a3bf604dd04c3f6673007fc8da0e42963d36b10691",
     "story/diagrams.tsv": "0a1cfbed3a16b682043a48e7668c55b623f16d3b3dffe6476d11026101d60938",
     "story/diagram-frames.json": "aaddcc81cf708b89f0d030ddf3baeabe012b2722b650a4d5dc59f11f0c373b1f",
     "scripts/diagram-index.mjs": "8c8b0be1e9e989bee736240081349582e7a232e07ff08df4b9eada0803854b3a",
@@ -37,13 +37,13 @@
     "scripts/check-example.mjs": "9cc1c10a811c0df19a126bf2ecc372d8635a7779cf633ad70854d376006d10bc"
   },
   "files": {
-    "../practice-guide.html": "9c31760e91c43a596b8727872f1ed01c590fe49683f541e5047175014da29c55",
-    "../learning-path.html": "14bf4918b0e1361b2f5cb7c1d0975de86c6f19b0afd9cbc7c597de97a8ebdf95",
+    "../practice-guide.html": "5ed734b45a7d6547134570a64095d88e60cda6a03231926959faae88b0805d21",
+    "../learning-path.html": "f452fe9a11cbdd4e7ba4f80aad2d6b1120f44c4a5a79125ebc3ed3bbfd018cbd",
     "diagram-index.js": "06c07dd598753a8385b68a3a46481b107eb8803a4be1b78cd48224a05628d69f",
     "diagram-index.css": "b70f93352b013233fd21de2c9ddfe6066efdc779af08651eb22341364e723b0c",
     "index.json": "bef18929fb815faaa52987bb3cf398f6264cc3226053ea65fd60790067a7e177",
-    "index.html": "f3dda9fc884446410634ee468280538b77a604bc13282850e8d2eb67906a2439",
-    "../index.html": "d62a714ef2ac90583f36eb40730d54c7f3c7d7e077a68cca5229663f7ce5c401",
+    "index.html": "dfd6d111b80c907fb0958c1870b38cddb94212be932f43fca3eaa32f0b5bfb8f",
+    "../index.html": "2f36cc350615a9e041ebdac132bc94d08e09388708240e18c96cbe3d7dd1ad8e",
     "practice-checks.json": "799deaf2c66098b9c1fa13453ff062caf3d3900b98b699650a0ef132598cbcc0",
     "first.json": "0a087456d79e8c75c97b94cc0318f4cd77a1dbba537be6a568e61e9ae4392405",
     "contract.json": "bd02a139f544dbc6248bc65027835ff0aba242600bc7e2419da9fb007a5e78af",
