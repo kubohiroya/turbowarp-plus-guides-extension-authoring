@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。
+        text: "自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。「最新版はこれ」って言ったファイルが三つあったんだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

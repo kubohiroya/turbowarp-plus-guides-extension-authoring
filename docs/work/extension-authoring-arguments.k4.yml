@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。
+        text: "入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。空っぽの箱を渡されたら、ぼくだって困っちゃう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

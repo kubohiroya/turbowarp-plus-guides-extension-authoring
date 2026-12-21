@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 「モコさん」と返す自分のブロックを一つ作ってみたい。
+        text: "「モコさん」と返す自分のブロックを一つ作ってみたい。「モコさま」にしたい気持ちは、ぐっとこらえるよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
