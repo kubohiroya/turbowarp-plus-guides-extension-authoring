@@ -141,6 +141,10 @@ scenes:
         anchor: practice-0
         point: {block: key}
         text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
+        figure:
+          asset: blocks_first_g
+          alt: "「gキーが押されたとき」の台本。比較用の結果を、変数「入力」（はじめはモコ）と「さん」をつないだ値にして、それを言う。帽子と「つなぐ」ブロックが赤い枠で囲まれています。"
+          caption: "クリックするGのかたまり（赤い枠：帽子・「入力」と「さん」をつなぐブロック）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -207,6 +211,13 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_first_g:
+    kind: image
+    file: figures/blocks/first-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_extension_authoring_first:
     kind: image
     file: figures/first.svg

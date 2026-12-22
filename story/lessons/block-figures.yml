@@ -1,0 +1,38 @@
+# 会話に添えるブロック図の定義です。npm run figures:blocks で figures/blocks/*.svg を作ります
+# （Playwright が要ります。入っていなければ先に npm i --no-save playwright）。
+# 図は講座用スプライト（標準ブロックの比較例）を Plus Editor で描き、そのまま静的な SVG に写したものです。
+# PNG は使いません。JavaScript 例を読む行には付けず、比較用のブロックを操作する行にだけ付けます。
+#
+# anchors: 図を添えるセリフ。project: ブロックを読む作品。target: スプライト名。
+# parts: 上から並べる台本。script は帽子ブロックから下まで、block はそのブロックだけ。
+# highlight: 赤い枠で囲むブロック。opcode（カテゴリなしの名前でもよい）・hat（所属する台本の
+#            帽子ブロック）・label（値の一致）・has（値の一部）・nth（何番目か、0から）で選びます。
+output: figures/blocks
+figures:
+  first:
+    - anchors: [practice-0]
+      file: first-g.svg
+      project: docs/work/extension-authoring-first-4.0.sb3
+      target: 講座：ブロックを増やす
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: whenkeypressed, label: g}, {opcode: join, hat: {opcode: whenkeypressed, label: g}}]
+      caption: クリックするGのかたまり（赤い枠：帽子・「入力」と「さん」をつなぐブロック）
+      alt: 「gキーが押されたとき」の台本。比較用の結果を、変数「入力」（はじめはモコ）と「さん」をつないだ値にして、それを言う。帽子と「つなぐ」ブロックが赤い枠で囲まれています。
+  arguments:
+    - anchors: [practice-1]
+      file: arguments-input.svg
+      project: docs/work/extension-authoring-arguments-4.0.sb3
+      target: 講座：入力と結果
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: variable, label: 入力, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 「さん」とつながる変数「入力」（赤い枠）。この値をモコ・空欄・123に変える
+      alt: 「gキーが押されたとき」の台本。比較用の結果を、変数「入力」と「さん」をつないだ値にして言う。「つなぐ」ブロックの左にある変数「入力」が赤い枠で囲まれています。
+  state:
+    - anchors: [practice-0]
+      file: state-r-c.svg
+      project: docs/work/extension-authoring-state-4.0.sb3
+      target: 講座：状態を持つなら
+      parts: [{script: {opcode: whenkeypressed, label: r}}, {script: {opcode: whenkeypressed, label: c}}]
+      highlight: [{opcode: setvariableto, hat: {opcode: whenkeypressed, label: r}}, {opcode: changevariableby, hat: {opcode: whenkeypressed, label: c}}]
+      caption: 先にRで0に戻し、Cを二回（赤い枠：0にする・1ずつ変える）
+      alt: 上はrキーの台本で「試した回数を0にする」、下はcキーの台本で「試した回数を1ずつ変える」。この二つのブロックが赤い枠で囲まれています。

@@ -13,7 +13,8 @@
     "check:talk": "node scripts/check-talk-lessons.ts",
     "check:example": "node scripts/check-example.mjs",
     "build:dsl": "node scripts/build-dsl-lessons.ts",
-    "check:dsl": "node --test test/lesson-dsl.test.ts"
+    "check:dsl": "node --test test/lesson-dsl.test.ts",
+    "figures:blocks": "node scripts/render-block-figures.mjs"
   },
   "dependencies": {
     "@kubohiroya/turbowarp-kamishibai-app": "4.0.115",
