@@ -201,6 +201,10 @@ scenes:
         point:
           block: key
         text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
+        figure:
+          asset: blocks_first_g
+          alt: 「gキーが押されたとき」の台本。比較用の結果を、変数「入力」（はじめはモコ）と「さん」をつないだ値にして、それを言う。帽子と「つなぐ」ブロックが赤い枠で囲まれています。
+          caption: クリックするGのかたまり（赤い枠：帽子・「入力」と「さん」をつなぐブロック）
         waitFor: advance
     - Moko.say:
         styles:
@@ -735,6 +739,10 @@ scenes:
         point:
           block: key
         text: 比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。
+        figure:
+          asset: blocks_arguments_input
+          alt: 「gキーが押されたとき」の台本。比較用の結果を、変数「入力」と「さん」をつないだ値にして言う。「つなぐ」ブロックの左にある変数「入力」が赤い枠で囲まれています。
+          caption: 「さん」とつながる変数「入力」（赤い枠）。この値をモコ・空欄・123に変える
         waitFor: advance
     - Pura.say:
         styles:
@@ -996,6 +1004,10 @@ scenes:
         point:
           block: reset
         text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
+        figure:
+          asset: blocks_state_r_c
+          alt: 上はrキーの台本で「試した回数を0にする」、下はcキーの台本で「試した回数を1ずつ変える」。この二つのブロックが赤い枠で囲まれています。
+          caption: 先にRで0に戻し、Cを二回（赤い枠：0にする・1ずつ変える）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1638,6 +1650,12 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  blocks_first_g:
+    kind: image
+    file: lessons/figures/blocks/first-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_extension_authoring_first:
     kind: image
     file: lessons/figures/first.svg
@@ -1650,9 +1668,21 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  blocks_arguments_input:
+    kind: image
+    file: lessons/figures/blocks/arguments-input.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_extension_authoring_arguments:
     kind: image
     file: lessons/figures/arguments.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_state_r_c:
+    kind: image
+    file: lessons/figures/blocks/state-r-c.svg
     delivery: embedded
     loading: eager
     retention: story
