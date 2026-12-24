@@ -202,9 +202,9 @@ scenes:
           block: key
         text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
         figure:
-          asset: blocks_first_g
-          alt: 「gキーが押されたとき」の台本。比較用の結果を、変数「入力」（はじめはモコ）と「さん」をつないだ値にして、それを言う。帽子と「つなぐ」ブロックが赤い枠で囲まれています。
-          caption: クリックするGのかたまり（赤い枠：帽子・「入力」と「さん」をつなぐブロック）
+          asset: result_first_practice_0
+          alt: 「入力」と「さん」をつないで「比較用の結果」に入れるかたまりと、実行後の変数。入力はモコ、比較用の結果はモコさん。
+          caption: Gのかたまりを実行した後：比較用の結果は「モコさん」
         waitFor: advance
     - Moko.say:
         styles:
@@ -223,6 +223,10 @@ scenes:
           - moko
         anchor: extension-authoring-first__practice-3
         text: 追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。
+        figure:
+          asset: result_first_practice_3
+          alt: 「モコにあいさつ」ブロックが「言う」の中に入り、赤い枠で囲まれている。ステージの星が「モコさん」と言っている。
+          caption: 拡張のブロックを「言う」に入れた結果：標準の比較例と同じ「モコさん」
         waitFor: advance
     - goto: extension-authoring-first__more
   extension-authoring-first__more:
@@ -478,6 +482,10 @@ scenes:
           - pura
         anchor: extension-authoring-contract__practice-2
         text: 読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。
+        figure:
+          asset: result_contract_practice_2
+          alt: 「プラにあいさつ」ブロックが赤い枠で囲まれている。ステージの星が「プラさん」と言っている。
+          caption: 「プラ」を入れた結果：「プラさん」
         waitFor: advance
     - Moko.say:
         styles:
@@ -740,9 +748,9 @@ scenes:
           block: key
         text: 比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。
         figure:
-          asset: blocks_arguments_input
-          alt: 「gキーが押されたとき」の台本。比較用の結果を、変数「入力」と「さん」をつないだ値にして言う。「つなぐ」ブロックの左にある変数「入力」が赤い枠で囲まれています。
-          caption: 「さん」とつながる変数「入力」（赤い枠）。この値をモコ・空欄・123に変える
+          asset: result_arguments_practice_1
+          alt: 入力がモコのとき比較用の結果はモコさん。入力が空欄のとき、さん。入力が123のとき、123さん。
+          caption: 三つの入力の結果：モコさん・さん・123さん
         waitFor: advance
     - Pura.say:
         styles:
@@ -1005,9 +1013,9 @@ scenes:
           block: reset
         text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
         figure:
-          asset: blocks_state_r_c
-          alt: 上はrキーの台本で「試した回数を0にする」、下はcキーの台本で「試した回数を1ずつ変える」。この二つのブロックが赤い枠で囲まれています。
-          caption: 先にRで0に戻し、Cを二回（赤い枠：0にする・1ずつ変える）
+          asset: result_state_practice_0
+          alt: Rの直後は試した回数が0。Cを二回実行した後は2。
+          caption: Rを一回、Cを二回実行した後：試した回数は2
         waitFor: advance
     - Moko.say:
         styles:
@@ -1020,6 +1028,10 @@ scenes:
           - pura
         anchor: extension-authoring-state__practice-2
         text: 実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。
+        figure:
+          asset: result_state_practice_2
+          alt: Rに「あいさつの回数を0にする」、Cに「あいさつの回数を1増やして返す」、Gに「あいさつの回数」を入れた三つのかたまり。結果は、増やすたびに1、2となり、読んだときは2のまま。
+          caption: 拡張のブロックの結果：増やすと1、2。読むだけなら2のまま
         waitFor: advance
     - Moko.say:
         styles:
@@ -1279,12 +1291,20 @@ scenes:
           - moko
         anchor: extension-authoring-async__practice-1
         text: 拡張の待つブロックへ1秒とモコを入れ、結果を「言う」で表示するね。約1秒後にモコさんとなることを確認する。
+        figure:
+          asset: result_async_practice_1
+          alt: 「1秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。実行した直後の星は何も言わず、約1秒後に「モコさん」と言う。
+          caption: 1秒待つブロック：押した直後は何も出ず、約1秒後に「モコさん」
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__practice-2
         text: 0、負の値、2より大きな値も試そう。負の値は0秒、大きな値は2秒までに制限され、無制限に長く待たない。
+        figure:
+          asset: result_async_practice_2
+          alt: 「5秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。約1.5秒後はまだ何も言わず、2秒を過ぎると「モコさん」と言う。
+          caption: 5秒と入れても、待つのは2秒まで
         waitFor: advance
     - Moko.say:
         styles:
@@ -1650,48 +1670,62 @@ assets:
     kind: costume
     target: Heading
     name: Heading
-  blocks_first_g:
+  result_first_practice_3:
     kind: image
-    file: lessons/figures/blocks/first-g.svg
+    file: lessons/figures/results/first-practice-3.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  result_first_practice_0:
+    kind: image
+    file: lessons/figures/results/first-practice-0.svg
+    delivery: embedded
   figure_extension_authoring_first:
     kind: image
     file: lessons/figures/first.svg
     delivery: embedded
     loading: eager
     retention: story
+  result_contract_practice_2:
+    kind: image
+    file: lessons/figures/results/contract-practice-2.svg
+    delivery: embedded
   figure_extension_authoring_contract:
     kind: image
     file: lessons/figures/contract.svg
     delivery: embedded
     loading: eager
     retention: story
-  blocks_arguments_input:
+  result_arguments_practice_1:
     kind: image
-    file: lessons/figures/blocks/arguments-input.svg
+    file: lessons/figures/results/arguments-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
   figure_extension_authoring_arguments:
     kind: image
     file: lessons/figures/arguments.svg
     delivery: embedded
     loading: eager
     retention: story
-  blocks_state_r_c:
+  result_state_practice_2:
     kind: image
-    file: lessons/figures/blocks/state-r-c.svg
+    file: lessons/figures/results/state-practice-2.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  result_state_practice_0:
+    kind: image
+    file: lessons/figures/results/state-practice-0.svg
+    delivery: embedded
   figure_extension_authoring_state:
     kind: image
     file: lessons/figures/state.svg
     delivery: embedded
     loading: eager
     retention: story
+  result_async_practice_2:
+    kind: image
+    file: lessons/figures/results/async-practice-2.svg
+    delivery: embedded
+  result_async_practice_1:
+    kind: image
+    file: lessons/figures/results/async-practice-1.svg
+    delivery: embedded
   figure_extension_authoring_async:
     kind: image
     file: lessons/figures/async.svg

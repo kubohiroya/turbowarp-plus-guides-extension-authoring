@@ -150,81 +150,89 @@
 <span class="ln" id="L150">150</span>        styles: [pura]
 <span class="ln" id="L151">151</span>        anchor: practice-2
 <span class="ln" id="L152">152</span>        text: 読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。
-<span class="ln" id="L153">153</span>        waitFor: advance
-</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--practice-3">会話で読む</a><span class="ln" id="L154">154</span>    - Moko.say:
-<span class="ln" id="L155">155</span>        styles: [moko]
-<span class="ln" id="L156">156</span>        anchor: practice-3
-<span class="ln" id="L157">157</span>        text: 表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。
-<span class="ln" id="L158">158</span>        waitFor: advance
-</div><span class="ln" id="L159">159</span>    - goto: more
-<span class="ln" id="L160">160</span><span id="scene-more"></span>  more:
-<span class="ln" id="L161">161</span>    # 4 補足
-<span class="ln" id="L162">162</span>    - stage: board
-<span class="ln" id="L163">163</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L164">164</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L165">165</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L166">166</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--question">会話で読む</a><span class="ln" id="L167">167</span>    - Pura.say:
-<span class="ln" id="L168">168</span>        styles: [pura]
-<span class="ln" id="L169">169</span>        anchor: question
-<span class="ln" id="L170">170</span>        text: |-
-<span class="ln" id="L171">171</span>          opcodeがgreetのブロックの処理は？
-<span class="ln" id="L172">172</span>          A：対応するgreetメソッドに書く
-<span class="ln" id="L173">173</span>          B：表示名と同じ文章のファイルを作ればよい
-<span class="ln" id="L174">174</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L175">175</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--explanation">会話で読む</a><span class="ln" id="L176">176</span>    - Pura.say:
-<span class="ln" id="L177">177</span>        styles: [pura]
-<span class="ln" id="L178">178</span>        anchor: explanation
-<span class="ln" id="L179">179</span>        text: A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。
-<span class="ln" id="L180">180</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--caution-0">会話で読む</a><span class="ln" id="L181">181</span>    - Pura.say:
-<span class="ln" id="L182">182</span>        styles: [pura]
-<span class="ln" id="L183">183</span>        anchor: caution-0
-<span class="ln" id="L184">184</span>        text: 表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。
-<span class="ln" id="L185">185</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--caution-1">会話で読む</a><span class="ln" id="L186">186</span>    - Moko.say:
-<span class="ln" id="L187">187</span>        styles: [moko]
-<span class="ln" id="L188">188</span>        anchor: caution-1
-<span class="ln" id="L189">189</span>        text: ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。
-<span class="ln" id="L190">190</span>        waitFor: advance
-</div><span class="ln" id="L191">191</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--takeaway">会話で読む</a><span class="ln" id="L192">192</span>    - Moko.say:
-<span class="ln" id="L193">193</span>        styles: [moko]
-<span class="ln" id="L194">194</span>        anchor: takeaway
-<span class="ln" id="L195">195</span>        text: |-
-<span class="ln" id="L196">196</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L197">197</span>          getInfoはブロックの説明を返す
-<span class="ln" id="L198">198</span>          opcodeと処理メソッドを対応させる
-<span class="ln" id="L199">199</span>          表示文と内部の識別子を区別する
-<span class="ln" id="L200">200</span>        waitFor: advance
-</div><span class="ln" id="L201">201</span>bubbleStyles:
-<span class="ln" id="L202">202</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L203">203</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L204">204</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L205">205</span>textStyles:
-<span class="ln" id="L206">206</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L207">207</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L208">208</span>assets:
-<span class="ln" id="L209">209</span>  figure_extension_authoring_contract:
-<span class="ln" id="L210">210</span>    kind: image
-<span class="ln" id="L211">211</span>    file: figures/contract.svg
-<span class="ln" id="L212">212</span>    delivery: embedded
-<span class="ln" id="L213">213</span>    loading: eager
-<span class="ln" id="L214">214</span>    retention: story
-<span class="ln" id="L215">215</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L216">216</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L217">217</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L218">218</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L219">219</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L220">220</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L221">221</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L222">222</span>cover: { backdrop: board }
-<span class="ln" id="L223">223</span>controls:
-<span class="ln" id="L224">224</span>  keymaps:
-<span class="ln" id="L225">225</span>    tutorial:
-<span class="ln" id="L226">226</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L227">227</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L228">228</span>      ArrowUp: history.previousScene
-<span class="ln" id="L229">229</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L153">153</span>        figure:
+<span class="ln" id="L154">154</span>          asset: result_contract_practice_2
+<span class="ln" id="L155">155</span>          alt: &quot;「プラにあいさつ」ブロックが赤い枠で囲まれている。ステージの星が「プラさん」と言っている。&quot;
+<span class="ln" id="L156">156</span>          caption: &quot;「プラ」を入れた結果：「プラさん」&quot;
+<span class="ln" id="L157">157</span>        waitFor: advance
+</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--practice-3">会話で読む</a><span class="ln" id="L158">158</span>    - Moko.say:
+<span class="ln" id="L159">159</span>        styles: [moko]
+<span class="ln" id="L160">160</span>        anchor: practice-3
+<span class="ln" id="L161">161</span>        text: 表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。
+<span class="ln" id="L162">162</span>        waitFor: advance
+</div><span class="ln" id="L163">163</span>    - goto: more
+<span class="ln" id="L164">164</span><span id="scene-more"></span>  more:
+<span class="ln" id="L165">165</span>    # 4 補足
+<span class="ln" id="L166">166</span>    - stage: board
+<span class="ln" id="L167">167</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L168">168</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L169">169</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L170">170</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--question">会話で読む</a><span class="ln" id="L171">171</span>    - Pura.say:
+<span class="ln" id="L172">172</span>        styles: [pura]
+<span class="ln" id="L173">173</span>        anchor: question
+<span class="ln" id="L174">174</span>        text: |-
+<span class="ln" id="L175">175</span>          opcodeがgreetのブロックの処理は？
+<span class="ln" id="L176">176</span>          A：対応するgreetメソッドに書く
+<span class="ln" id="L177">177</span>          B：表示名と同じ文章のファイルを作ればよい
+<span class="ln" id="L178">178</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L179">179</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--explanation">会話で読む</a><span class="ln" id="L180">180</span>    - Pura.say:
+<span class="ln" id="L181">181</span>        styles: [pura]
+<span class="ln" id="L182">182</span>        anchor: explanation
+<span class="ln" id="L183">183</span>        text: A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。
+<span class="ln" id="L184">184</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--caution-0">会話で読む</a><span class="ln" id="L185">185</span>    - Pura.say:
+<span class="ln" id="L186">186</span>        styles: [pura]
+<span class="ln" id="L187">187</span>        anchor: caution-0
+<span class="ln" id="L188">188</span>        text: 表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。
+<span class="ln" id="L189">189</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--caution-1">会話で読む</a><span class="ln" id="L190">190</span>    - Moko.say:
+<span class="ln" id="L191">191</span>        styles: [moko]
+<span class="ln" id="L192">192</span>        anchor: caution-1
+<span class="ln" id="L193">193</span>        text: ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。
+<span class="ln" id="L194">194</span>        waitFor: advance
+</div><span class="ln" id="L195">195</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--takeaway">会話で読む</a><span class="ln" id="L196">196</span>    - Moko.say:
+<span class="ln" id="L197">197</span>        styles: [moko]
+<span class="ln" id="L198">198</span>        anchor: takeaway
+<span class="ln" id="L199">199</span>        text: |-
+<span class="ln" id="L200">200</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L201">201</span>          getInfoはブロックの説明を返す
+<span class="ln" id="L202">202</span>          opcodeと処理メソッドを対応させる
+<span class="ln" id="L203">203</span>          表示文と内部の識別子を区別する
+<span class="ln" id="L204">204</span>        waitFor: advance
+</div><span class="ln" id="L205">205</span>bubbleStyles:
+<span class="ln" id="L206">206</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L207">207</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L208">208</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L209">209</span>textStyles:
+<span class="ln" id="L210">210</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L211">211</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L212">212</span>assets:
+<span class="ln" id="L213">213</span>  result_contract_practice_2:
+<span class="ln" id="L214">214</span>    kind: image
+<span class="ln" id="L215">215</span>    file: figures/results/contract-practice-2.svg
+<span class="ln" id="L216">216</span>    delivery: embedded
+<span class="ln" id="L217">217</span>  figure_extension_authoring_contract:
+<span class="ln" id="L218">218</span>    kind: image
+<span class="ln" id="L219">219</span>    file: figures/contract.svg
+<span class="ln" id="L220">220</span>    delivery: embedded
+<span class="ln" id="L221">221</span>    loading: eager
+<span class="ln" id="L222">222</span>    retention: story
+<span class="ln" id="L223">223</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L224">224</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L225">225</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L226">226</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L227">227</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L228">228</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L229">229</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L230">230</span>cover: { backdrop: board }
+<span class="ln" id="L231">231</span>controls:
+<span class="ln" id="L232">232</span>  keymaps:
+<span class="ln" id="L233">233</span>    tutorial:
+<span class="ln" id="L234">234</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L235">235</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L236">236</span>      ArrowUp: history.previousScene
+<span class="ln" id="L237">237</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

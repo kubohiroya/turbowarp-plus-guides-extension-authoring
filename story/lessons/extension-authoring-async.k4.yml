@@ -147,11 +147,19 @@ scenes:
         styles: [moko]
         anchor: practice-1
         text: 拡張の待つブロックへ1秒とモコを入れ、結果を「言う」で表示するね。約1秒後にモコさんとなることを確認する。
+        figure:
+          asset: result_async_practice_1
+          alt: "「1秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。実行した直後の星は何も言わず、約1秒後に「モコさん」と言う。"
+          caption: "1秒待つブロック：押した直後は何も出ず、約1秒後に「モコさん」"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         text: 0、負の値、2より大きな値も試そう。負の値は0秒、大きな値は2秒までに制限され、無制限に長く待たない。
+        figure:
+          asset: result_async_practice_2
+          alt: "「5秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。約1.5秒後はまだ何も言わず、2秒を過ぎると「モコさん」と言う。"
+          caption: "5秒と入れても、待つのは2秒まで"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -208,6 +216,14 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_async_practice_2:
+    kind: image
+    file: figures/results/async-practice-2.svg
+    delivery: embedded
+  result_async_practice_1:
+    kind: image
+    file: figures/results/async-practice-1.svg
+    delivery: embedded
   figure_extension_authoring_async:
     kind: image
     file: figures/async.svg

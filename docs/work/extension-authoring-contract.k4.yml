@@ -150,6 +150,10 @@ scenes:
         styles: [pura]
         anchor: practice-2
         text: 読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。
+        figure:
+          asset: result_contract_practice_2
+          alt: "「プラにあいさつ」ブロックが赤い枠で囲まれている。ステージの星が「プラさん」と言っている。"
+          caption: "「プラ」を入れた結果：「プラさん」"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -206,6 +210,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_contract_practice_2:
+    kind: image
+    file: figures/results/contract-practice-2.svg
+    delivery: embedded
   figure_extension_authoring_contract:
     kind: image
     file: figures/contract.svg
