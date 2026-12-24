@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "title": "プラとモコの拡張づくり講座",
-  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "issue": "kubohiroya/turbowarp-plus-guides-editor#5",
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
@@ -27,7 +27,7 @@
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
     "scripts/kamishibai-loader.ts": "e4a9618a3547ea9e7807b8c9af78e6a586b10daa2cdf9378d313d67d126845eb",
-    "scripts/build-dsl-lessons.ts": "dd4be6ff85a97c3c7cd4a9dfbf8dcc26316beb80977ee1c7ebe0fa613ae73ba8",
+    "scripts/build-dsl-lessons.ts": "226031195bf594ba523b22c291dfa412886c5dd0539c7838bbcd52698991c749",
     "scripts/lesson-dsl.ts": "eed3485a8c594de0be75649d62546563db78c10e52b952b62d79287d0e87704c",
     "story/course.json": "7a9a687b3bc82586ac1257d3f8558f53ef2b7e98cba0a43d3e07d4e0815ffc8b",
     "story/lessons/extension-authoring-first.k4.yml": "fba209a431dc42a34cbc5e1672ca8b95447018c5f1b4b3534b9e573ff84e5fbf",
