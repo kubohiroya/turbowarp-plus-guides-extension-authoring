@@ -33,17 +33,17 @@
     "story/lessons/extension-authoring-first.k4.yml": "fba209a431dc42a34cbc5e1672ca8b95447018c5f1b4b3534b9e573ff84e5fbf",
     "story/lessons/extension-authoring-contract.k4.yml": "eb8c610de9d043b3e14e9c3dc653d829436dbe88fba1a3a6423f12a3e51d6e20",
     "story/lessons/extension-authoring-arguments.k4.yml": "e725db8e0c086f5225eefbcaa894bc66483125716935ad6372d387c4b18817f1",
-    "story/lessons/extension-authoring-state.k4.yml": "e002cbeb434148d3471435ec4ece7a978153acd48c64a81661eab4eb8bc9e588",
+    "story/lessons/extension-authoring-state.k4.yml": "14c4ce6905399a42de7cd7f8c446af2667e9f24047046a9e78b92e0b95f5aac2",
     "story/lessons/extension-authoring-async.k4.yml": "1f212716b0c82ed00199f725f4edc71af8cb8e140e7b857f6b98b546dd9c8645",
     "story/lessons/extension-authoring-share.k4.yml": "3689e6c677c738cd351217f1eb514e9897e504b22797fcea22e1da8cc53a37d9",
-    "story/extensions.k4.yml": "c79fee2b5cf7d45d60a4f1e2a9564d05fc3ef5b27537dd055599726a2c35016d"
+    "story/extensions.k4.yml": "b6fe4c352108c57640ac6c848e3f8770f52b1737f0c718d9dcb05af716d30793"
   },
   "artifact": {
     "filename": "extensions-4.0.sb3",
-    "bytes": 140495,
-    "sha256": "0cd9eb901546aca5593d71d15f1b2ff17c0c368edf954fcde954af0aeef5463f",
+    "bytes": 141324,
+    "sha256": "dac407c70dc2fcc7f7f4518b5b892ec1aa0dd28554060f9a42b6d86665756c42",
     "source": "story/extensions.k4.yml",
-    "sourceSha256": "c79fee2b5cf7d45d60a4f1e2a9564d05fc3ef5b27537dd055599726a2c35016d",
+    "sourceSha256": "b6fe4c352108c57640ac6c848e3f8770f52b1737f0c718d9dcb05af716d30793",
     "sections": 24,
     "speeches": 150,
     "targets": [
@@ -114,10 +114,10 @@
     },
     {
       "filename": "extension-authoring-state-4.0.sb3",
-      "bytes": 92117,
-      "sha256": "eec329caf1a7a68d93233afe7e92b4b092d5a8b40e8666f4bb3970dd2441b6ea",
+      "bytes": 92699,
+      "sha256": "3731b9bc209f449a08db9dd71980f75d7b0b6c227cd7cfc22f191d5a5573fb43",
       "source": "story/lessons/extension-authoring-state.k4.yml",
-      "sourceSha256": "e002cbeb434148d3471435ec4ece7a978153acd48c64a81661eab4eb8bc9e588",
+      "sourceSha256": "14c4ce6905399a42de7cd7f8c446af2667e9f24047046a9e78b92e0b95f5aac2",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -165,10 +165,10 @@
     },
     {
       "filename": "extensions-4.0.sb3",
-      "bytes": 140495,
-      "sha256": "0cd9eb901546aca5593d71d15f1b2ff17c0c368edf954fcde954af0aeef5463f",
+      "bytes": 141324,
+      "sha256": "dac407c70dc2fcc7f7f4518b5b892ec1aa0dd28554060f9a42b6d86665756c42",
       "source": "story/extensions.k4.yml",
-      "sourceSha256": "c79fee2b5cf7d45d60a4f1e2a9564d05fc3ef5b27537dd055599726a2c35016d",
+      "sourceSha256": "b6fe4c352108c57640ac6c848e3f8770f52b1737f0c718d9dcb05af716d30793",
       "sections": 24,
       "speeches": 150,
       "targets": [

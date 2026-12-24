@@ -76,8 +76,8 @@ scenes:
           - "され得るよ。"
         figure:
           asset: figure_extension_authoring_state
-          alt: "状態を持つならの説明図"
-          caption: "状態を持つなら"
+          alt: "拡張のフィールドthis.countの例。読み込むと0、呼ぶと1、緑の旗を押しても1のまま、もう一度呼ぶと2、作品を開き直すと0に戻る。リセットと保存は自分で設計する。"
+          caption: "this.count は、いつまで残る？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
