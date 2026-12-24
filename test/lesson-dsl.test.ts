@@ -240,5 +240,7 @@ test('block figures show the practice scripts as static SVG beside the lines tha
             assert.equal(svg.match(/stroke="#e5243b"/g)?.length ?? 0, figure.highlight.length, figure.file);
         }
     }
-    assert.deepEqual((await readdir(path.join(dir, spec.output))).sort(), [...listed].sort());
+    // Git does not keep an empty folder: no folder means no figures.
+    const files = await readdir(path.join(dir, spec.output)).catch(error => { if (error.code === 'ENOENT') return []; throw error; });
+    assert.deepEqual(files.sort(), [...listed].sort());
 });

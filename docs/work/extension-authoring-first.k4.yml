@@ -142,9 +142,9 @@ scenes:
         point: {block: key}
         text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
         figure:
-          asset: blocks_first_g
-          alt: "「gキーが押されたとき」の台本。比較用の結果を、変数「入力」（はじめはモコ）と「さん」をつないだ値にして、それを言う。帽子と「つなぐ」ブロックが赤い枠で囲まれています。"
-          caption: "クリックするGのかたまり（赤い枠：帽子・「入力」と「さん」をつなぐブロック）"
+          asset: result_first_practice_0
+          alt: "「入力」と「さん」をつないで「比較用の結果」に入れるかたまりと、実行後の変数。入力はモコ、比較用の結果はモコさん。"
+          caption: "Gのかたまりを実行した後：比較用の結果は「モコさん」"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -160,6 +160,10 @@ scenes:
         styles: [moko]
         anchor: practice-3
         text: 追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。
+        figure:
+          asset: result_first_practice_3
+          alt: "「モコにあいさつ」ブロックが「言う」の中に入り、赤い枠で囲まれている。ステージの星が「モコさん」と言っている。"
+          caption: "拡張のブロックを「言う」に入れた結果：標準の比較例と同じ「モコさん」"
         waitFor: advance
     - goto: more
   more:
@@ -211,13 +215,15 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
-  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_first_g:
+  result_first_practice_3:
     kind: image
-    file: figures/blocks/first-g.svg
+    file: figures/results/first-practice-3.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  result_first_practice_0:
+    kind: image
+    file: figures/results/first-practice-0.svg
+    delivery: embedded
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   figure_extension_authoring_first:
     kind: image
     file: figures/first.svg

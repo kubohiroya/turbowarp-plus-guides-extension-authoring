@@ -76,8 +76,8 @@
 <span class="ln" id="L76">76</span>          - &quot;され得るよ。&quot;
 <span class="ln" id="L77">77</span>        figure:
 <span class="ln" id="L78">78</span>          asset: figure_extension_authoring_state
-<span class="ln" id="L79">79</span>          alt: &quot;状態を持つならの説明図&quot;
-<span class="ln" id="L80">80</span>          caption: &quot;状態を持つなら&quot;
+<span class="ln" id="L79">79</span>          alt: &quot;拡張のフィールドthis.countの例。読み込むと0、呼ぶと1、緑の旗を押しても1のまま、もう一度呼ぶと2、作品を開き直すと0に戻る。リセットと保存は自分で設計する。&quot;
+<span class="ln" id="L80">80</span>          caption: &quot;this.count は、いつまで残る？&quot;
 <span class="ln" id="L81">81</span>        waitFor: advance
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-2">会話で読む</a><span class="ln" id="L82">82</span>    - Moko.say:
 <span class="ln" id="L83">83</span>        styles: [moko]
@@ -144,9 +144,9 @@
 <span class="ln" id="L144">144</span>        point: {block: reset}
 <span class="ln" id="L145">145</span>        text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
 <span class="ln" id="L146">146</span>        figure:
-<span class="ln" id="L147">147</span>          asset: blocks_state_r_c
-<span class="ln" id="L148">148</span>          alt: &quot;上はrキーの台本で「試した回数を0にする」、下はcキーの台本で「試した回数を1ずつ変える」。この二つのブロックが赤い枠で囲まれています。&quot;
-<span class="ln" id="L149">149</span>          caption: &quot;先にRで0に戻し、Cを二回（赤い枠：0にする・1ずつ変える）&quot;
+<span class="ln" id="L147">147</span>          asset: result_state_practice_0
+<span class="ln" id="L148">148</span>          alt: &quot;Rの直後は試した回数が0。Cを二回実行した後は2。&quot;
+<span class="ln" id="L149">149</span>          caption: &quot;Rを一回、Cを二回実行した後：試した回数は2&quot;
 <span class="ln" id="L150">150</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--practice-1">会話で読む</a><span class="ln" id="L151">151</span>    - Moko.say:
 <span class="ln" id="L152">152</span>        styles: [moko]
@@ -157,88 +157,94 @@
 <span class="ln" id="L157">157</span>        styles: [pura]
 <span class="ln" id="L158">158</span>        anchor: practice-2
 <span class="ln" id="L159">159</span>        text: 実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。
-<span class="ln" id="L160">160</span>        waitFor: advance
-</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--practice-3">会話で読む</a><span class="ln" id="L161">161</span>    - Moko.say:
-<span class="ln" id="L162">162</span>        styles: [moko]
-<span class="ln" id="L163">163</span>        anchor: practice-3
-<span class="ln" id="L164">164</span>        text: 最後にリセットして0を読むね。greetは同じ入力なら同じ文字列を返す処理で、カウンターを増やす処理とは別だと説明しよう。
-<span class="ln" id="L165">165</span>        waitFor: advance
-</div><span class="ln" id="L166">166</span>    - goto: more
-<span class="ln" id="L167">167</span><span id="scene-more"></span>  more:
-<span class="ln" id="L168">168</span>    # 4 補足
-<span class="ln" id="L169">169</span>    - stage: board
-<span class="ln" id="L170">170</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L171">171</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L172">172</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L173">173</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--question">会話で読む</a><span class="ln" id="L174">174</span>    - Pura.say:
-<span class="ln" id="L175">175</span>        styles: [pura]
-<span class="ln" id="L176">176</span>        anchor: question
-<span class="ln" id="L177">177</span>        text: |-
-<span class="ln" id="L178">178</span>          this.countのようなフィールドは？
-<span class="ln" id="L179">179</span>          A：所有範囲とリセット・保存を設計する
-<span class="ln" id="L180">180</span>          B：必ずスプライト別に保存される
-<span class="ln" id="L181">181</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L182">182</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--explanation">会話で読む</a><span class="ln" id="L183">183</span>    - Pura.say:
-<span class="ln" id="L184">184</span>        styles: [pura]
-<span class="ln" id="L185">185</span>        anchor: explanation
-<span class="ln" id="L186">186</span>        text: A。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しよう。自動で作品変数になるわけではないよ。
-<span class="ln" id="L187">187</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--caution-0">会話で読む</a><span class="ln" id="L188">188</span>    - Pura.say:
-<span class="ln" id="L189">189</span>        styles: [pura]
-<span class="ln" id="L190">190</span>        anchor: caution-0
-<span class="ln" id="L191">191</span>        text: この例はcountを作品の保存データへ書き出さない。SB3の保存や緑の旗で自動的に保存・初期化されるとは考えない。
-<span class="ln" id="L192">192</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--caution-1">会話で読む</a><span class="ln" id="L193">193</span>    - Moko.say:
-<span class="ln" id="L194">194</span>        styles: [moko]
-<span class="ln" id="L195">195</span>        anchor: caution-1
-<span class="ln" id="L196">196</span>        text: 同じ値を何度読むかが結果を変える処理は、モニター表示や繰り返し評価にも注意する。読むだけのreadCountと変更するnextCountを使い分ける。
-<span class="ln" id="L197">197</span>        waitFor: advance
-</div><span class="ln" id="L198">198</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--takeaway">会話で読む</a><span class="ln" id="L199">199</span>    - Moko.say:
-<span class="ln" id="L200">200</span>        styles: [moko]
-<span class="ln" id="L201">201</span>        anchor: takeaway
-<span class="ln" id="L202">202</span>        text: |-
-<span class="ln" id="L203">203</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L204">204</span>          状態の所有範囲を決める
-<span class="ln" id="L205">205</span>          初期化とリセットの動作を設計する
-<span class="ln" id="L206">206</span>          作品の保存とJSフィールドを混同しない
-<span class="ln" id="L207">207</span>        waitFor: advance
-</div><span class="ln" id="L208">208</span>bubbleStyles:
-<span class="ln" id="L209">209</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L210">210</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L211">211</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L212">212</span>textStyles:
-<span class="ln" id="L213">213</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L214">214</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L215">215</span>assets:
-<span class="ln" id="L216">216</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L217">217</span>  blocks_state_r_c:
-<span class="ln" id="L218">218</span>    kind: image
-<span class="ln" id="L219">219</span>    file: figures/blocks/state-r-c.svg
-<span class="ln" id="L220">220</span>    delivery: embedded
-<span class="ln" id="L221">221</span>    loading: eager
-<span class="ln" id="L222">222</span>    retention: story
-<span class="ln" id="L223">223</span>  figure_extension_authoring_state:
-<span class="ln" id="L224">224</span>    kind: image
-<span class="ln" id="L225">225</span>    file: figures/state.svg
-<span class="ln" id="L226">226</span>    delivery: embedded
-<span class="ln" id="L227">227</span>    loading: eager
-<span class="ln" id="L228">228</span>    retention: story
-<span class="ln" id="L229">229</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L230">230</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L231">231</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L232">232</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L233">233</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L234">234</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L235">235</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L236">236</span>cover: { backdrop: board }
-<span class="ln" id="L237">237</span>controls:
-<span class="ln" id="L238">238</span>  keymaps:
-<span class="ln" id="L239">239</span>    tutorial:
-<span class="ln" id="L240">240</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L241">241</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L242">242</span>      ArrowUp: history.previousScene
-<span class="ln" id="L243">243</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L160">160</span>        figure:
+<span class="ln" id="L161">161</span>          asset: result_state_practice_2
+<span class="ln" id="L162">162</span>          alt: &quot;Rに「あいさつの回数を0にする」、Cに「あいさつの回数を1増やして返す」、Gに「あいさつの回数」を入れた三つのかたまり。結果は、増やすたびに1、2となり、読んだときは2のまま。&quot;
+<span class="ln" id="L163">163</span>          caption: &quot;拡張のブロックの結果：増やすと1、2。読むだけなら2のまま&quot;
+<span class="ln" id="L164">164</span>        waitFor: advance
+</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--practice-3">会話で読む</a><span class="ln" id="L165">165</span>    - Moko.say:
+<span class="ln" id="L166">166</span>        styles: [moko]
+<span class="ln" id="L167">167</span>        anchor: practice-3
+<span class="ln" id="L168">168</span>        text: 最後にリセットして0を読むね。greetは同じ入力なら同じ文字列を返す処理で、カウンターを増やす処理とは別だと説明しよう。
+<span class="ln" id="L169">169</span>        waitFor: advance
+</div><span class="ln" id="L170">170</span>    - goto: more
+<span class="ln" id="L171">171</span><span id="scene-more"></span>  more:
+<span class="ln" id="L172">172</span>    # 4 補足
+<span class="ln" id="L173">173</span>    - stage: board
+<span class="ln" id="L174">174</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L175">175</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L176">176</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L177">177</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--question">会話で読む</a><span class="ln" id="L178">178</span>    - Pura.say:
+<span class="ln" id="L179">179</span>        styles: [pura]
+<span class="ln" id="L180">180</span>        anchor: question
+<span class="ln" id="L181">181</span>        text: |-
+<span class="ln" id="L182">182</span>          this.countのようなフィールドは？
+<span class="ln" id="L183">183</span>          A：所有範囲とリセット・保存を設計する
+<span class="ln" id="L184">184</span>          B：必ずスプライト別に保存される
+<span class="ln" id="L185">185</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L186">186</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--explanation">会話で読む</a><span class="ln" id="L187">187</span>    - Pura.say:
+<span class="ln" id="L188">188</span>        styles: [pura]
+<span class="ln" id="L189">189</span>        anchor: explanation
+<span class="ln" id="L190">190</span>        text: A。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しよう。自動で作品変数になるわけではないよ。
+<span class="ln" id="L191">191</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--caution-0">会話で読む</a><span class="ln" id="L192">192</span>    - Pura.say:
+<span class="ln" id="L193">193</span>        styles: [pura]
+<span class="ln" id="L194">194</span>        anchor: caution-0
+<span class="ln" id="L195">195</span>        text: この例はcountを作品の保存データへ書き出さない。SB3の保存や緑の旗で自動的に保存・初期化されるとは考えない。
+<span class="ln" id="L196">196</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--caution-1">会話で読む</a><span class="ln" id="L197">197</span>    - Moko.say:
+<span class="ln" id="L198">198</span>        styles: [moko]
+<span class="ln" id="L199">199</span>        anchor: caution-1
+<span class="ln" id="L200">200</span>        text: 同じ値を何度読むかが結果を変える処理は、モニター表示や繰り返し評価にも注意する。読むだけのreadCountと変更するnextCountを使い分ける。
+<span class="ln" id="L201">201</span>        waitFor: advance
+</div><span class="ln" id="L202">202</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--takeaway">会話で読む</a><span class="ln" id="L203">203</span>    - Moko.say:
+<span class="ln" id="L204">204</span>        styles: [moko]
+<span class="ln" id="L205">205</span>        anchor: takeaway
+<span class="ln" id="L206">206</span>        text: |-
+<span class="ln" id="L207">207</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L208">208</span>          状態の所有範囲を決める
+<span class="ln" id="L209">209</span>          初期化とリセットの動作を設計する
+<span class="ln" id="L210">210</span>          作品の保存とJSフィールドを混同しない
+<span class="ln" id="L211">211</span>        waitFor: advance
+</div><span class="ln" id="L212">212</span>bubbleStyles:
+<span class="ln" id="L213">213</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L214">214</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L215">215</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L216">216</span>textStyles:
+<span class="ln" id="L217">217</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L218">218</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L219">219</span>assets:
+<span class="ln" id="L220">220</span>  result_state_practice_2:
+<span class="ln" id="L221">221</span>    kind: image
+<span class="ln" id="L222">222</span>    file: figures/results/state-practice-2.svg
+<span class="ln" id="L223">223</span>    delivery: embedded
+<span class="ln" id="L224">224</span>  result_state_practice_0:
+<span class="ln" id="L225">225</span>    kind: image
+<span class="ln" id="L226">226</span>    file: figures/results/state-practice-0.svg
+<span class="ln" id="L227">227</span>    delivery: embedded
+<span class="ln" id="L228">228</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L229">229</span>  figure_extension_authoring_state:
+<span class="ln" id="L230">230</span>    kind: image
+<span class="ln" id="L231">231</span>    file: figures/state.svg
+<span class="ln" id="L232">232</span>    delivery: embedded
+<span class="ln" id="L233">233</span>    loading: eager
+<span class="ln" id="L234">234</span>    retention: story
+<span class="ln" id="L235">235</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L236">236</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L237">237</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L238">238</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L239">239</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L240">240</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L241">241</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L242">242</span>cover: { backdrop: board }
+<span class="ln" id="L243">243</span>controls:
+<span class="ln" id="L244">244</span>  keymaps:
+<span class="ln" id="L245">245</span>    tutorial:
+<span class="ln" id="L246">246</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L247">247</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L248">248</span>      ArrowUp: history.previousScene
+<span class="ln" id="L249">249</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

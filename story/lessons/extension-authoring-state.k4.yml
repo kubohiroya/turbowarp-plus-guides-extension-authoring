@@ -76,8 +76,8 @@ scenes:
           - "され得るよ。"
         figure:
           asset: figure_extension_authoring_state
-          alt: "状態を持つならの説明図"
-          caption: "状態を持つなら"
+          alt: "拡張のフィールドthis.countの例。読み込むと0、呼ぶと1、緑の旗を押しても1のまま、もう一度呼ぶと2、作品を開き直すと0に戻る。リセットと保存は自分で設計する。"
+          caption: "this.count は、いつまで残る？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -144,9 +144,9 @@ scenes:
         point: {block: reset}
         text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
         figure:
-          asset: blocks_state_r_c
-          alt: "上はrキーの台本で「試した回数を0にする」、下はcキーの台本で「試した回数を1ずつ変える」。この二つのブロックが赤い枠で囲まれています。"
-          caption: "先にRで0に戻し、Cを二回（赤い枠：0にする・1ずつ変える）"
+          asset: result_state_practice_0
+          alt: "Rの直後は試した回数が0。Cを二回実行した後は2。"
+          caption: "Rを一回、Cを二回実行した後：試した回数は2"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -157,6 +157,10 @@ scenes:
         styles: [pura]
         anchor: practice-2
         text: 実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。
+        figure:
+          asset: result_state_practice_2
+          alt: "Rに「あいさつの回数を0にする」、Cに「あいさつの回数を1増やして返す」、Gに「あいさつの回数」を入れた三つのかたまり。結果は、増やすたびに1、2となり、読んだときは2のまま。"
+          caption: "拡張のブロックの結果：増やすと1、2。読むだけなら2のまま"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -213,13 +217,15 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
-  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_state_r_c:
+  result_state_practice_2:
     kind: image
-    file: figures/blocks/state-r-c.svg
+    file: figures/results/state-practice-2.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  result_state_practice_0:
+    kind: image
+    file: figures/results/state-practice-0.svg
+    delivery: embedded
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   figure_extension_authoring_state:
     kind: image
     file: figures/state.svg

@@ -149,9 +149,9 @@ scenes:
         point: {block: key}
         text: 比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。
         figure:
-          asset: blocks_arguments_input
-          alt: "「gキーが押されたとき」の台本。比較用の結果を、変数「入力」と「さん」をつないだ値にして言う。「つなぐ」ブロックの左にある変数「入力」が赤い枠で囲まれています。"
-          caption: "「さん」とつながる変数「入力」（赤い枠）。この値をモコ・空欄・123に変える"
+          asset: result_arguments_practice_1
+          alt: "入力がモコのとき比較用の結果はモコさん。入力が空欄のとき、さん。入力が123のとき、123さん。"
+          caption: "三つの入力の結果：モコさん・さん・123さん"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -213,13 +213,11 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
-  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_arguments_input:
+  result_arguments_practice_1:
     kind: image
-    file: figures/blocks/arguments-input.svg
+    file: figures/results/arguments-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   figure_extension_authoring_arguments:
     kind: image
     file: figures/arguments.svg
