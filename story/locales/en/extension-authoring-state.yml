@@ -1,0 +1,163 @@
+# extension-authoring-state の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: 拡張づくり：状態を持つなら
+    en: "Making extensions: If your block remembers things"
+  - ja: 講座：状態を持つなら
+    en: "Lesson: If your block remembers things"
+  - ja: 状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。
+    en: "Compare code that keeps state with code that does not: how it is reset, and who shares it."
+lines:
+  want:
+    ja: 実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。数えるのは得意だけど、やめどきが分からない。
+    en: I made a block that remembers how many times it ran, but I've lost track of when it goes back to zero. I'm good at counting. I just don't know when to stop.
+  clarify:
+    ja: 拡張が持つ回数と、スプライトの変数を分けて理解したいのかな？
+    en: So you want to tell the count the extension keeps from a variable in a sprite?
+  answer:
+    ja: そう。読むだけの処理と、増やす処理と、初期化を分けたい。
+    en: Yes. I want to separate just reading, adding one, and resetting.
+  capability:
+    ja: 状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。
+    en: "You can compare code that keeps state with code that does not: how it is reset, and who shares it."
+  feature-0:
+    ja: 呼ぶたびに回数が増えるブロックを作ったよ。誰の回数かは、ひみつ！
+    en: I made a block whose count goes up every time you call it. Whose count is it? That's a secret!
+  feature-1:
+    ja: そこを決めよう。拡張インスタンスのフィールドは、同じ拡張を呼ぶ複数のスクリプトで共有され得るよ。
+    en:
+      - "Let's decide that. "
+      - span:
+          text: A field of the extension instance
+          style: keyword
+      - " can be "
+      - span:
+          text: shared
+          style: keyword
+      - " by several scripts that call the same extension."
+    figure:
+      alt:
+        ja: 拡張のフィールドthis.countの例。読み込むと0、呼ぶと1、緑の旗を押しても1のまま、もう一度呼ぶと2、作品を開き直すと0に戻る。リセットと保存は自分で設計する。
+        en: An example with this.count, a field of the extension. It is 0 when loaded, 1 after a call, still 1 after the green flag, 2 after another call, and back to 0 when the project is opened again. You design resetting and saving yourself.
+      caption:
+        ja: this.count は、いつまで残る？
+        en: How long does this.count last?
+  feature-2:
+    ja: スプライトごとの点数のつもりでthis.countを使うと、混ざってしまうかも。
+    en: If I used this.count as a score for each sprite, they might get mixed up.
+  feature-3:
+    ja: そう。作品全体、スプライト、呼び出し一回。誰に属するデータかを先に決めよう。
+    en: "Right. The whole project, one sprite, or a single call: decide first who the data belongs to."
+  feature-4:
+    ja: 緑の旗を押せば、JavaScriptのフィールドも必ずゼロに戻る？
+    en: If I click the green flag, does the JavaScript field always go back to zero too?
+  feature-5:
+    ja: 自動でそうなると決めつけない。初期化やリセットの動作を設計し、対応する環境で確かめる必要があるよ。
+    en: Don't assume that it happens by itself. You need to design how it's set up and reset, and check it in the environments you support.
+  feature-6:
+    ja: 保存して開き直したら、フィールドの値も全部残る？
+    en: If I save and open the project again, are the field's values all still there?
+  feature-7:
+    ja: ただのJavaScriptフィールドを、作品データの保存と同じだと思わないでね。永続化は別の約束になる。
+    en: Don't think of a plain JavaScript field as part of the saved project. Keeping it is a separate promise.
+  feature-8:
+    ja: 今回のあいさつブロックは、入力から結果を作るだけ。共有状態を持たなくて済むね。
+    en: The greeting block just makes a result from its input. It doesn't need any shared state.
+  feature-9:
+    ja: 必要になるまで増やさないのも設計だよ。状態を持つなら、所有者・初期値・寿命・保存を説明できるようにしよう。
+    en: Not adding state until you need it is good design too. If you do keep state, be ready to explain who owns it, its starting value, how long it lasts and whether it's saved.
+  how:
+    ja: 「状態を持つなら」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "If your block remembers things" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
+    en: In the standard comparison sprite, run R and then run C twice, and check that "times tried" becomes 2. This is a variable that belongs to that sprite only.
+    figure:
+      alt:
+        ja: Rの直後は試した回数が0。Cを二回実行した後は2。
+        en: Right after R, times tried is 0. After running C twice, it is 2.
+      caption:
+        ja: Rを一回、Cを二回実行した後：試した回数は2
+        en: "After running R once and C twice: times tried is 2"
+  practice-1:
+    ja: JavaScript例のconstructor、nextCount、readCount、resetCountを読むね。countはこの拡張インスタンスが持ち、同じインスタンスのブロックから共有される。
+    en: I'll read constructor, nextCount, readCount and resetCount in the JavaScript example. The extension instance owns count, and all blocks of the same instance share it.
+  practice-2:
+    ja: 実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。
+    en: Run the reset in the real extension, then try the block that adds one and returns the count, twice. Check that you get 1 and 2, and that the block that only reads doesn't add anything.
+    figure:
+      alt:
+        ja: Rに「あいさつの回数を0にする」、Cに「あいさつの回数を1増やして返す」、Gに「あいさつの回数」を入れた三つのかたまり。結果は、増やすたびに1、2となり、読んだときは2のまま。
+        en: 'Three scripts: R has "set greeting count to 0", C has "add 1 to greeting count and return it", and G has "greeting count". The result becomes 1, then 2 as it is added to, and stays at 2 when it is read.'
+      caption:
+        ja: 拡張のブロックの結果：増やすと1、2。読むだけなら2のまま
+        en: "Results from the extension's blocks: 1 and 2 when adding, still 2 when only reading"
+  practice-3:
+    ja: 最後にリセットして0を読むね。greetは同じ入力なら同じ文字列を返す処理で、カウンターを増やす処理とは別だと説明しよう。
+    en: Finally, I'll reset and read 0. I'll explain that greet returns the same string for the same input, which is different from the code that adds to the counter.
+  question:
+    ja: |-
+      this.countのようなフィールドは？
+      A：所有範囲とリセット・保存を設計する
+      B：必ずスプライト別に保存される
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      What is a field such as this.count?
+      A: Design who owns it, and how it is reset and saved
+      B: It is always saved separately for each sprite
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しよう。自動で作品変数になるわけではないよ。
+    en: A. Make it clear whose state the field is, when it's initialized and what is saved. It doesn't turn into a project variable by itself.
+  caution-0:
+    ja: この例はcountを作品の保存データへ書き出さない。SB3の保存や緑の旗で自動的に保存・初期化されるとは考えない。
+    en: This example doesn't write count into the project's saved data. Don't expect it to be saved with the SB3, or reset by the green flag, by itself.
+  caution-1:
+    ja: 同じ値を何度読むかが結果を変える処理は、モニター表示や繰り返し評価にも注意する。読むだけのreadCountと変更するnextCountを使い分ける。
+    en: If reading a value changes the result, watch out for monitors and repeated evaluation. I'll use readCount for just reading, and nextCount for changing.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      状態の所有範囲を決める
+      初期化とリセットの動作を設計する
+      作品の保存とJSフィールドを混同しない
+    en: |-
+      I'll check for myself what I used and what happened.
+      Decide who owns the state.
+      Design how it's initialized and reset.
+      A JS field isn't part of the saved project.
+figures:
+  figures/state.svg:
+    - ja: this.count は、いつまで残る？
+      en: How long does this.count last?
+    - ja: 読み込み
+      en: load
+    - ja: 呼ぶ
+      en: call
+    - ja: 緑の旗
+      en: green flag
+    - ja: 開き直す
+      en: reopen
+    - ja: リセットや保存の処理を、何も書かない場合の例
+      en: An example with no code for resetting or saving
+    - ja: 緑の旗では戻らない
+      en: The green flag doesn't reset it
+    - ja: 必要ならリセットを作る
+      en: Write a reset if you need one
+    - ja: 作品には保存されない
+      en: It isn't saved with the project
+    - ja: 必要なら保存方法を決める
+      en: Decide how to save it if needed
+    - ja: 同じ拡張を呼ぶスクリプトの間でも共有される
+      en: Scripts that call the same extension share it too
+resultLabels:
+  - ja: Rを実行した後
+    en: After running R
+  - ja: 続けてCを二回実行した後
+    en: After running C twice more
+  - ja: Rの後、Cを一回
+    en: After R, C once
+  - ja: Cをもう一回
+    en: C once more
+  - ja: G（読むだけ）
+    en: G (read only)

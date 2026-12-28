@@ -41,7 +41,7 @@
     "scripts/talk-star-practice.ts": "cb000e5867f5670d149b52d371958d368eb5675bbe64e63d6a2055fe2d9ceb05",
     "exercises/talk/practice.ts": "a34c11e55bd787c012a28a189e20ea29af4c4032ee1141a50e5d1a6114e8d7e4",
     "docs/examples/greeting-extension.js": "9077b14aa6c5a8b77e972df9be3d2e205fadcc321d0f2996f2ed82ca39042628",
-    "scripts/check-example.mjs": "9cc1c10a811c0df19a126bf2ecc372d8635a7779cf633ad70854d376006d10bc"
+    "scripts/check-example.mjs": "efe877d5a7cf55c8d373f5b8b41d794b8b2264d4b7c581fb16313982fd77e783"
   },
   "files": {
     "../glossary.html": "a022c88844139c165bebc94dd22121b94d0f0e7133f00822f990e5291adaad92",
@@ -57,7 +57,7 @@
     "diagram-index.css": "05cf99e73cb1ada577bb5961ec7a73ecc94088b1272e6dfd6f24481521b12714",
     "index.json": "bef18929fb815faaa52987bb3cf398f6264cc3226053ea65fd60790067a7e177",
     "index.html": "7fe4f1bfafd1e4838c1d9a8cd8f01948f6056ac60cba58aeb5d78d9acab59c5e",
-    "../index.html": "8066046372df8987c06fce228cd3b6798b1267c9b5fc642ee127fea62fdd9ae4",
+    "../index.html": "98efc3caa8d1430e2ef0789b0649ae28733694e7da7ce528343ecfdcc724101e",
     "practice-checks.json": "799deaf2c66098b9c1fa13453ff062caf3d3900b98b699650a0ef132598cbcc0",
     "first.json": "df8dcc7bee23174d76ae2fe51fffe926b274e168fa23801a1d0f10f65c401c39",
     "contract.json": "f69bb24a530871e541d7680c3d23a6d2abf497415cddf171e40bb93f2eca0d2c",

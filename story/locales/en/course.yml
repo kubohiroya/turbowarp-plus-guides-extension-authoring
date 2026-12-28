@@ -1,0 +1,226 @@
+# 目次と用語索引の英訳。ja を原文（story の各台本、story/terms.tsv）と照合します。
+title:
+  ja: プラとモコの拡張づくり講座
+  en: Making extensions with Pura and Moko
+summary:
+  ja: ブロックの宣言・入力・状態・待機を、比較用スプライトと実際のJavaScript例で確かめます。
+  en: Look at block declarations, inputs, state and waiting, using a comparison sprite and a real JavaScript example.
+units:
+  extension-authoring-first:
+    title:
+      ja: 拡張づくり：ブロックを増やす
+      en: "Making extensions: Add a block of your own"
+    summary:
+      ja: 標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。
+      en: Tell the comparison example made of standard blocks from the block you add with JavaScript.
+  extension-authoring-contract:
+    title:
+      ja: 拡張づくり：見た目と処理
+      en: "Making extensions: The look and the work"
+    summary:
+      ja: 宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。
+      en: Check that the opcode and argument names in the declaration match the method that does the work.
+  extension-authoring-arguments:
+    title:
+      ja: 拡張づくり：入力と結果
+      en: "Making extensions: Inputs and results"
+    summary:
+      ja: 文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。
+      en: Check exactly what comes out after conversion for a string, an empty slot and a number.
+  extension-authoring-state:
+    title:
+      ja: 拡張づくり：状態を持つなら
+      en: "Making extensions: If your block remembers things"
+    summary:
+      ja: 状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。
+      en: "Compare code that keeps state with code that does not: how it is reset, and who shares it."
+  extension-authoring-async:
+    title:
+      ja: 拡張づくり：待つ処理を作る
+      en: "Making extensions: Make a block that waits"
+    summary:
+      ja: Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。
+      en: Check a result that comes back later through a Promise, the limits on waiting time, and what happens if it is interrupted.
+  extension-authoring-share:
+    title:
+      ja: 拡張づくり：試す・配る
+      en: "Making extensions: Try it out and share it"
+    summary:
+      ja: 拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。
+      en: Sort out the version, permissions and checks of an extension, and share it so that others can check it again.
+terms:
+  extension:
+    term:
+      ja: 機能拡張
+      en: extension
+    definition:
+      ja: エディタに新しいブロックやその処理を追加する仕組み。
+      en: A way to add new blocks and the code behind them to the editor.
+  javascript:
+    term:
+      ja: JavaScript
+      en: JavaScript
+    definition:
+      ja: ブラウザーなどで実行できるプログラミング言語。ここではブロックの動きを書きます。
+      en: A programming language that runs in browsers and elsewhere. Here we use it to write what a block does.
+  custom:
+    term:
+      ja: ブロック定義
+      en: custom block
+    definition:
+      ja: 作品の中で複数の手順をひとまとめにし、名前を付けて呼び出せるようにする機能。
+      en: A feature that groups several steps in a project under a name, so that you can call them.
+  method:
+    term:
+      ja: メソッド
+      en: method
+    definition:
+      ja: ある物や仕組みに属する処理を、名前で呼び出せるようにしたもの。
+      en: A piece of code that belongs to some object and can be called by name.
+  api:
+    term:
+      ja: API
+      en: API
+    definition:
+      ja: ほかのプログラムの機能を呼び出したり、情報を受け取ったりするための取り決め。
+      en: An agreement on how to call the features of another program and get information from it.
+  info:
+    term:
+      ja: getInfo
+      en: getInfo
+    definition:
+      ja: 拡張の名前やブロック一覧など、エディタが表示に使う情報を返すメソッド。
+      en: The method that returns what the editor displays, such as the name of the extension and its list of blocks.
+  id:
+    term:
+      ja: id
+      en: id
+    definition:
+      ja: ほかの機能拡張と区別するための名前。表示名を変えても同じ拡張だと識別するために使います。
+      en: A name that tells an extension apart from others. It identifies the same extension even if the display name changes.
+  opcode:
+    term:
+      ja: opcode
+      en: opcode
+    definition:
+      ja: 拡張の中でブロックを区別し、実行するメソッドと結び付ける名前。
+      en: A name that tells blocks apart within an extension, and links each one to the method it runs.
+  command:
+    term:
+      ja: command
+      en: command
+    definition:
+      ja: ほかのブロックと縦につないで、処理を実行する命令ブロックの種類。
+      en: A kind of block that stacks with other blocks and does something.
+  reporter:
+    term:
+      ja: reporter
+      en: reporter
+    definition:
+      ja: 計算結果などの値を返し、ほかのブロックの入力欄にはめられるブロックの種類。
+      en: A kind of block that returns a value, such as the result of a calculation, and fits in the slots of other blocks.
+  boolean:
+    term:
+      ja: boolean
+      en: Boolean
+    definition:
+      ja: 条件が成り立つかどうかを真か偽で返すブロックの種類。
+      en: A kind of block that returns true or false, depending on whether a condition holds.
+  argument:
+    term:
+      ja: 引数
+      en: argument
+    definition:
+      ja: 処理を呼び出すときに渡す値。例えば、あいさつをする相手の名前です。
+      en: A value you pass when you call something. For example, the name of the person to greet.
+  arguments:
+    term:
+      ja: arguments
+      en: arguments
+    definition:
+      ja: ブロックの入力欄の名前や型、初期値を指定する項目。
+      en: The part where you set the name, type and default value of each slot in a block.
+  name:
+    term:
+      ja: args.NAME
+      en: args.NAME
+    definition:
+      ja: ブロックを実行するときに、NAMEという入力欄に渡された値を取り出す書き方。
+      en: How you get the value that was put in the slot called NAME when the block runs.
+  default:
+    term:
+      ja: 初期値
+      en: default value
+    definition:
+      ja: 使う人が変更する前に、あらかじめ設定されている値。
+      en: The value that is already there before the user changes it.
+  return:
+    term:
+      ja: return
+      en: return
+    definition:
+      ja: 関数の処理を終え、必要に応じて結果を呼び出し元に返す命令。
+      en: The instruction that ends a function and, if needed, hands a result back to the caller.
+  instance:
+    term:
+      ja: インスタンス
+      en: instance
+    definition:
+      ja: クラスという設計図から作られた、データや処理を持つ個々の実体。
+      en: One actual object with its own data and code, made from a blueprint called a class.
+  field:
+    term:
+      ja: フィールド
+      en: field
+    definition:
+      ja: インスタンスが回数などの値を覚えておくための、名前を付けた場所。
+      en: A named place where an instance remembers a value, such as a count.
+  count:
+    term:
+      ja: this.count
+      en: this.count
+    definition:
+      ja: 例の拡張で、今使っているインスタンスに属する回数の値を指す書き方。
+      en: In the example extension, how you refer to the count that belongs to the instance in use.
+  async:
+    term:
+      ja: 非同期
+      en: asynchronous
+    definition:
+      ja: 依頼した処理の完了を待つ間に、ほかの仕事を進められる仕組み。
+      en: A way of working where other things can go on while waiting for something to finish.
+  promise:
+    term:
+      ja: Promise
+      en: Promise
+    definition:
+      ja: 後で処理が成功したときの結果や、失敗したときの理由を受け取るための仕組み。
+      en: A way to receive the result later if something succeeds, or the reason if it fails.
+  timeout:
+    term:
+      ja: タイムアウト
+      en: timeout
+    definition:
+      ja: 決めた時間を過ぎても結果が届かないときに、待つのを打ち切ること。
+      en: To stop waiting when a result has not arrived after a set time.
+  sandbox:
+    term:
+      ja: sandbox
+      en: sandbox
+    definition:
+      ja: 拡張がエディタの内部などに直接触れられる範囲を制限して実行する仕組み。
+      en: A way of running an extension that limits how much of the editor itself it can touch.
+  permission:
+    term:
+      ja: 権限
+      en: permission
+    definition:
+      ja: プログラムなどに許されている操作や、使ってよい機能の範囲。
+      en: What a program is allowed to do, and which features it may use.
+  license:
+    term:
+      ja: ライセンス
+      en: license
+    definition:
+      ja: 作品やプログラムを利用、変更、配布するときの許可や条件。
+      en: The permission and conditions for using, changing or sharing a project or program.

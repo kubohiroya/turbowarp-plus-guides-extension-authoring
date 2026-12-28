@@ -1,0 +1,62 @@
+# 全単元に共通する英訳。ja は原文と一致しなければならず、違えばビルドが止まります。
+strings:
+  - ja: プラとモコ
+    en: Pura and Moko
+  - ja: プラ
+    en: Pura
+  - ja: モコ
+    en: Moko
+  - ja: 動機
+    en: Motivation
+  - ja: 機能
+    en: What it does
+  - ja: 使い方
+    en: Try it
+  - ja: 補足
+    en: More
+  - ja: ステージをクリックして進む　Space で一時停止・再生
+    en: Click the stage to continue. Press Space to pause or play.
+  - ja: 講座の操作結果
+    en: "lesson action result "
+  - ja: 講座の操作を確かめる
+    en: check lesson action
+  - ja: やりたいことを考えるモコ
+    en: Moko thinking about what to do
+  - ja: 確認するポイントを整理したモコ
+    en: Moko with the points to check worked out
+  - ja: この単元の詳しい操作と確認事項
+    en: Detailed steps for this unit (Japanese)
+  - ja: 機能ガイド：検索
+    en: "Feature guide: Search and replace"
+  - ja: 機能ガイド：ブレークポイント
+    en: "Feature guide: Blocks and breakpoints"
+  - ja: 機能ガイド：テスト
+    en: "Feature guide: Test projects"
+  - ja: 機能ガイド：拡張を読み込む
+    en: "Feature guide: Open projects and prepare extensions"
+  - ja: 機能ガイド：テストを開発に組み込む
+    en: "Feature guide: Test projects"
+  - ja: あいさつ拡張のJavaScript例
+    en: "JavaScript example: the greeting extension"
+  - ja: 星
+    en: star
+  - ja: 入力
+    en: input
+  - ja: 比較用の結果
+    en: comparison result
+  - ja: 試した回数
+    en: times tried
+  - ja: さん
+    en: "!"
+  - ja: モコさん
+    en: Moko!
+  - ja: プラさん
+    en: Pura!
+  - ja: 123さん
+    en: 123!
+  - ja: これは標準ブロックで期待値を確かめる比較用コードです。JavaScript拡張は自動で読み込みません。詳しい手順から greeting-extension.js の内容を確認して読み込み、追加されたreporterと比べてください。
+    en: This is comparison code that checks the expected values with standard blocks. It does not load the JavaScript extension by itself. Open greeting-extension.js from the links, read it, load it, and compare the reporter it adds.
+lines:
+  prepare:
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.

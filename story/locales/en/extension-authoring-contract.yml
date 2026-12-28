@@ -1,0 +1,132 @@
+# extension-authoring-contract の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: 拡張づくり：見た目と処理
+    en: "Making extensions: The look and the work"
+  - ja: 講座：見た目と処理
+    en: "Lesson: The look and the work"
+  - ja: 宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。
+    en: Check that the opcode and argument names in the declaration match the method that does the work.
+lines:
+  want:
+    ja: ブロックの見た目は出たのに、クリックしても期待した処理が動かない。見た目は立派な自販機なのに、ボタンを押しても何も出てこないみたい。
+    en: My block showed up, but clicking it doesn't do what I expected. It's like a fine-looking vending machine that gives you nothing when you press the button.
+  clarify:
+    ja: 表示用の文と、内部で呼ぶメソッド名の対応を調べたいのかな？
+    en: So you want to see how the text on the block matches the name of the method called inside?
+  answer:
+    ja: そう。どの名前が一致していなければいけないか知りたい。
+    en: Yes. I want to know which names have to match.
+  capability:
+    ja: 宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。
+    en: You can check that the opcode and argument names in the declaration match the method that does the work.
+  feature-0:
+    ja: getInfoって「情報ください！」と大声で言う関数？
+    en: Is getInfo a function that shouts "Give me information!"?
+  feature-1:
+    ja: エディタへブロックの説明を渡すメソッドだよ。拡張のid、表示名、ブロック一覧などを返すんだ。
+    en:
+      - "It's a method that hands the editor a description of the blocks. It returns things like "
+      - span:
+          text: the extension's id, its display name and the list of blocks
+          style: keyword
+      - .
+    figure:
+      alt:
+        ja: 見た目と処理の説明図
+        en: A diagram about how a block looks and what it does
+      caption:
+        ja: 見た目と処理
+        en: The look and the work
+  feature-2:
+    ja: 表示名は変えられるけど、idは作品の識別に使うんだね。
+    en: I can change the display name, but projects use the id to tell which extension it is.
+  feature-3:
+    ja: そう。英数字の適切なidを選び、他の拡張と衝突させない。公開後に変えると既存作品との関係が変わり得るよ。
+    en: Right. Choose a suitable id made of letters and numbers that won't clash with other extensions. If you change it after release, it may no longer match existing projects.
+  feature-4:
+    ja: opcodeがgreetなら、実装もgreet(args)。名前がつながっている！
+    en: If the opcode is greet, the method is greet(args). The names are connected!
+  feature-5:
+    ja: 見た目のtextと、内部の識別子opcodeは別。翻訳で表示文を変えても、内部の約束は保つとよいね。
+    en: The text you see and the opcode, the internal identifier, are separate. If you change the text for a translation, it's best to keep the internal promise the same.
+  feature-6:
+    ja: ブロックの形は全部丸にする？
+    en: Should I make every block round?
+  feature-7:
+    ja: 値を返すreporter、真偽を返すboolean、動作するcommandなど、使う側が期待する役割に合わせよう。
+    en: "Match the role the user expects: a reporter returns a value, a Boolean returns true or false, and a command does something."
+  feature-8:
+    ja: 最後にScratch.extensions.registerで登録すると、エディタに見つけてもらえるんだ。
+    en: Finally, we register it with Scratch.extensions.register, so the editor can find it.
+  feature-9:
+    ja: 宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さな状態で確認しよう。
+    en: While it's still small, check that the declaration matches the code, that it's registered just once, and that there are no loading errors.
+  how:
+    ja: 「見た目と処理」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "The look and the work" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 例のgetInfoでidがpuramokolesson、最初のopcodeがgreetであることを確認しよう。表示文のNAMEとargumentsのNAMEも照合する。
+    en: In the example's getInfo, check that the id is puramokolesson and the first opcode is greet. Also match NAME in the text with NAME in arguments.
+  practice-1:
+    ja: 同じクラスのgreet(args)を見つけるね。args.NAMEを文字列に変えて「さん」をつなぎ、returnしている。
+    en: I'll find greet(args) in the same class. It turns args.NAME into a string, adds "!" and returns it.
+  practice-2:
+    ja: 読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。
+    en: Put "Pura" in the greeting block you loaded, and check that the result is "Pura!".
+    figure:
+      alt:
+        ja: 「プラにあいさつ」ブロックが赤い枠で囲まれている。ステージの星が「プラさん」と言っている。
+        en: The "say hi to Pura" block is outlined in red. The star on the stage says "Pura!".
+      caption:
+        ja: 「プラ」を入れた結果：「プラさん」
+        en: 'The result with "Pura" as the input: "Pura!"'
+  practice-3:
+    ja: 表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。
+    en: If I change the text in my own working copy, I'll reload the extension in the right way to update it. I'll check separately whether I changed just the look, or the opcode and the promise about inputs too.
+  question:
+    ja: |-
+      opcodeがgreetのブロックの処理は？
+      A：対応するgreetメソッドに書く
+      B：表示名と同じ文章のファイルを作ればよい
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      What does a block with the opcode greet run?
+      A: Write it in the matching greet method
+      B: Just make a file with the same words as the display name
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。
+    en: A. The opcode has to match the method that does the work. Think of the text people see and the internal identifier as having different roles.
+  caution-0:
+    ja: 表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。
+    en: The text, the opcode and the extension id have different roles. If you change an id or opcode that existing projects use, their saved blocks may stop working.
+  caution-1:
+    ja: ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。
+    en: The browser may still be holding an old copy of the extension. I'll check the file I changed against the version that was actually loaded.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      getInfoはブロックの説明を返す
+      opcodeと処理メソッドを対応させる
+      表示文と内部の識別子を区別する
+    en: |-
+      I'll check for myself what I used and what happened.
+      getInfo returns a description of the blocks.
+      The opcode must match the method that does the work.
+      The text people see isn't the internal identifier.
+figures:
+  figures/contract.svg:
+    - ja: 見た目と処理
+      en: The look and the work
+    - ja: 表示と実行の対応
+      en: How the display matches the code
+    - ja: id は puramokolesson
+      en: id is puramokolesson
+    - ja: ブロックと処理をつなぐ
+      en: Links the block to the code
+    - ja: 呼び出されたとき動く
+      en: Runs when it is called
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G
