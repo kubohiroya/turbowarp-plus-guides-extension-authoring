@@ -1,0 +1,155 @@
+# extension-authoring-async の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: 拡張づくり：待つ処理を作る
+    en: "Making extensions: Make a block that waits"
+  - ja: 講座：待つ処理を作る
+    en: "Lesson: Make a block that waits"
+  - ja: Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。
+    en: Check a result that comes back later through a Promise, the limits on waiting time, and what happens if it is interrupted.
+lines:
+  want:
+    ja: 待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。「ちょっと待ってて」って言われたまま、帰ってこない人を待つ気分。
+    en: I wrote some code that waits, and started to wonder when the result comes back, and what's left behind if I stop it. It's like waiting for someone who said "just a moment" and never came back.
+  clarify:
+    ja: 待機中にほかの処理が動くことと、タイマーの後片付けを分けたいのかな？
+    en: So you want to look separately at other scripts running during the wait, and at cleaning up the timer?
+  answer:
+    ja: うん。この短い例が保証することと、まだ実装していないことを知りたい。
+    en: Yes. I want to know what this short example guarantees, and what it doesn't do yet.
+  capability:
+    ja: Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。
+    en: You can check a result that comes back later through a Promise, the limits on waiting time, and what happens if it is interrupted.
+  feature-0:
+    ja: 時間のかかる処理？ 完了するまで、whileでずっと待てばいい！
+    en: Something takes time? Just wait in a while loop until it's done!
+  feature-1:
+    ja: 忙しく回り続ける待ち方は、処理を占有してしまう。非同期の処理は、Promiseで完了や結果を知らせよう。
+    en:
+      - "Waiting by going round and round keeps everything else from running. For "
+      - span:
+          text: asynchronous work
+          style: keyword
+      - ", use a "
+      - span:
+          text: Promise
+          style: keyword
+      - " to report completion and the result."
+    figure:
+      alt:
+        ja: 待つ処理を作るの説明図
+        en: A diagram about making a block that waits
+      caption:
+        ja: 待つ処理を作る
+        en: Make a block that waits
+  feature-2:
+    ja: Promiseを返すと、そのブロックを呼んだスクリプトが結果を待てるんだね。
+    en: If I return a Promise, the script that called the block can wait for the result.
+  feature-3:
+    ja: そう。他のスクリプトまで全部止める待ち方とは違う。サンプルには、少し待ってあいさつを返すブロックもあるよ。
+    en: Right. It doesn't make every other script stop and wait. The sample also has a block that waits a little and then returns the greeting.
+  feature-4:
+    ja: 待ち時間の入力を、とんでもなく大きくしたら？
+    en: What if someone enters a ridiculously long waiting time?
+  feature-5:
+    ja: 扱う範囲を決めよう。今回の例は0〜2秒に収める。実際のアプリなら、要求や外部処理の性質に合わせて考える。
+    en: Decide the range you accept. This example keeps it between 0 and 2 seconds. In a real app, base it on what you need and on how the outside work behaves.
+  feature-6:
+    ja: 通信に失敗したら、ずっと黙って待たせるのは困るね。
+    en: If a network request fails, it's not nice to keep people waiting in silence forever.
+  feature-7:
+    ja: 失敗時に返す値や通知、タイムアウトなどを設計する。成功したふりをしないことが大切だよ。
+    en: Design what to return on failure, how to report it, and a timeout. What matters is not to pretend that it worked.
+  feature-8:
+    ja: 停止ボタンを押したら、外部で始めた仕事も必ず止まる？
+    en: If I press the stop button, does work that was started outside always stop too?
+  feature-9:
+    ja: Promise自体に一律の中止機能はない。止められる仕組みや後始末が必要か、利用するAPIと実行環境に合わせて設計しよう。
+    en: A Promise has no built-in way to cancel. Think about whether you need a way to stop or clean up, and design it for the API and environment you use.
+  how:
+    ja: 「待つ処理を作る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Make a block that waits" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: greetLaterは秒数を数値化し、0から2秒の範囲に収めてからPromiseを返す、とコードから確認しよう。
+    en: "Read the code of greetLater: it turns the seconds into a number, keeps it between 0 and 2, and then returns a Promise."
+  practice-1:
+    ja: 拡張の待つブロックへ1秒とモコを入れ、結果を「言う」で表示するね。約1秒後にモコさんとなることを確認する。
+    en: I'll put 1 second and Moko into the extension's waiting block, and show the result with "say". I'll check that it becomes Moko! after about 1 second.
+    figure:
+      alt:
+        ja: 「1秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。実行した直後の星は何も言わず、約1秒後に「モコさん」と言う。
+        en: The "after 1 seconds say hi to Moko" block is outlined in red. Right after it runs, the star says nothing. About 1 second later it says "Moko!".
+      caption:
+        ja: 1秒待つブロック：押した直後は何も出ず、約1秒後に「モコさん」
+        en: 'The 1-second block: nothing at first, then "Moko!" after about 1 second'
+  practice-2:
+    ja: 0、負の値、2より大きな値も試そう。負の値は0秒、大きな値は2秒までに制限され、無制限に長く待たない。
+    en: Also try 0, a negative number and a number greater than 2. Negative numbers become 0 seconds and big ones are limited to 2, so it never waits forever.
+    figure:
+      alt:
+        ja: 「5秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。約1.5秒後はまだ何も言わず、2秒を過ぎると「モコさん」と言う。
+        en: The "after 5 seconds say hi to Moko" block is outlined in red. After about 1.5 seconds the star still says nothing. After 2 seconds it says "Moko!".
+      caption:
+        ja: 5秒と入れても、待つのは2秒まで
+        en: Even with 5 seconds, it waits no more than 2
+  practice-3:
+    ja: 停止ボタンを押す場合と、結果まで待つ場合を分けて観察するね。この例のsetTimeout自体には取消処理がないので、中断できるネット通信の完成例とは扱わない。
+    en: I'll watch what happens when I press stop, and when I wait for the result. The setTimeout in this example can't be cancelled, so I won't treat it as a finished example of a network request you can interrupt.
+  question:
+    ja: |-
+      非同期処理の完了を知らせるには？
+      A：無限ループで処理を占有する
+      B：Promiseを返して結果や失敗を扱う
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      How do you let it know that asynchronous work is done?
+      A: Hold everything up in an endless loop
+      B: Return a Promise, and handle the result or failure
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。完了の通知と失敗時の方針を用意しよう。停止やタイムアウト、後始末は別に設計が必要になる場合があるよ。
+    en: B. Prepare a way to report completion, and a plan for failure. Stopping, timeouts and cleaning up may need a design of their own.
+  caution-0:
+    ja: 待ち時間は正確な時計の保証ではない。負荷などで結果が遅れる場合がある。
+    en: The waiting time isn't an exact clock. The result can come late when the computer is busy, for example.
+  caution-1:
+    ja: 外部通信を追加する場合は許可・失敗・タイムアウト・取消・古い結果の無視を別に設計する。教材の短いタイマーだけではそこまで扱っていない。
+    en: If I add network access, I need to design permission, failure, timeouts, cancelling and ignoring old results separately. The short timer in this lesson doesn't cover all that.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      Promiseで非同期処理の完了を伝える
+      失敗・入力範囲・時間の上限を考える
+      中止と後始末を別に検討する
+    en: |-
+      I'll check for myself what I used and what happened.
+      Report the end of asynchronous work with a Promise.
+      Think about failure, the input range and a time limit.
+      Consider cancelling and cleaning up separately.
+figures:
+  figures/async.svg:
+    - ja: 待つ処理を作る
+      en: Make a block that waits
+    - ja: 待機中の結果
+      en: The result while waiting
+    - ja: 処理を開始
+      en: Start the work
+    - ja: Promise を返す
+      en: Return a Promise
+    - ja: 成功したとき
+      en: If it succeeds
+    - ja: 結果を返す
+      en: Return the result
+    - ja: 失敗したとき
+      en: If it fails
+    - ja: エラーの扱いを決める
+      en: Handle the error
+resultLabels:
+  - ja: 実行した直後
+    en: Right after running
+  - ja: 1秒を過ぎた後
+    en: After 1 second
+  - ja: 約1.5秒後
+    en: After about 1.5 seconds
+  - ja: 2秒を過ぎた後
+    en: After 2 seconds

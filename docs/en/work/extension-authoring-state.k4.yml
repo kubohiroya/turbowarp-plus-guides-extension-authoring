@@ -1,0 +1,389 @@
+# Making extensions: If your block remembers things
+# Generated from the Japanese source story/lessons/extension-authoring-state.k4.yml and story/locales/en/extension-authoring-state.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Making extensions: If your block remembers things"
+  summary: "Compare code that keeps state with code that does not: how it is reset, and who shares it."
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I made a block that remembers how many times it ran, but I've lost track of when it goes back to zero. I'm good at counting. I just don't know when to stop.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So you want to tell the count the extension keeps from a variable in a sprite?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to separate just reading, adding one, and resetting.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: "You can compare code that keeps state with code that does not: how it is reset, and who shares it."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: I made a block whose count goes up every time you call it. Whose count is it? That's a secret!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "Let's decide that. "
+          - span:
+              text: A field of the extension instance
+              style: keyword
+          - " can be "
+          - span:
+              text: shared
+              style: keyword
+          - " by several scripts that call the same extension."
+        figure:
+          asset: figure_extension_authoring_state
+          alt: An example with this.count, a field of the extension. It is 0 when loaded, 1 after a call, still 1 after the green flag, 2 after another call, and back to 0 when the project is opened again. You design resetting and saving yourself.
+          caption: How long does this.count last?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: If I used this.count as a score for each sprite, they might get mixed up.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: "Right. The whole project, one sprite, or a single call: decide first who the data belongs to."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        text: If I click the green flag, does the JavaScript field always go back to zero too?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        text: Don't assume that it happens by itself. You need to design how it's set up and reset, and check it in the environments you support.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: If I save and open the project again, are the field's values all still there?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        text: Don't think of a plain JavaScript field as part of the saved project. Keeping it is a separate promise.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: The greeting block just makes a result from its input. It doesn't need any shared state.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-9
+        text: Not adding state until you need it is good design too. If you do keep state, be ready to explain who owns it, its starting value, how long it lasts and whether it's saved.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "If your block remembers things" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point:
+          block: reset
+        text: In the standard comparison sprite, run R and then run C twice, and check that "times tried" becomes 2. This is a variable that belongs to that sprite only.
+        figure:
+          asset: result_state_practice_0
+          alt: Right after R, times tried is 0. After running C twice, it is 2.
+          caption: "After running R once and C twice: times tried is 2"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: I'll read constructor, nextCount, readCount and resetCount in the JavaScript example. The extension instance owns count, and all blocks of the same instance share it.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        text: Run the reset in the real extension, then try the block that adds one and returns the count, twice. Check that you get 1 and 2, and that the block that only reads doesn't add anything.
+        figure:
+          asset: result_state_practice_2
+          alt: 'Three scripts: R has "set greeting count to 0", C has "add 1 to greeting count and return it", and G has "greeting count". The result becomes 1, then 2 as it is added to, and stays at 2 when it is read.'
+          caption: "Results from the extension's blocks: 1 and 2 when adding, still 2 when only reading"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: Finally, I'll reset and read 0. I'll explain that greet returns the same string for the same input, which is different from the code that adds to the counter.
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          What is a field such as this.count?
+          A: Design who owns it, and how it is reset and saved
+          B: It is always saved separately for each sprite
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: A. Make it clear whose state the field is, when it's initialized and what is saved. It doesn't turn into a project variable by itself.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: This example doesn't write count into the project's saved data. Don't expect it to be saved with the SB3, or reset by the green flag, by itself.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: If reading a value changes the result, watch out for monitors and repeated evaluation. I'll use readCount for just reading, and nextCount for changing.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Decide who owns the state.
+          Design how it's initialized and reset.
+          A JS field isn't part of the saved project.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_state_practice_2:
+    kind: image
+    file: figures/results/state-practice-2.svg
+    delivery: embedded
+  result_state_practice_0:
+    kind: image
+    file: figures/results/state-practice-0.svg
+    delivery: embedded
+  figure_extension_authoring_state:
+    kind: image
+    file: figures/state.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

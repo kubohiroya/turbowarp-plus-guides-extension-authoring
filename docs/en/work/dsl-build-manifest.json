@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "course": "extension-authoring",
+  "app": {
+    "version": "4.0.124",
+    "baseSha256": "b10bc849b7f7c385a184e1eebc3ce777e1de787803cd106f836cb05bb681f4f6",
+    "runtimeSha256": "9fbb0695c5d720e959317eaf4503e23dc340f892d2afb3e986679f59c334c3f3",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.124/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "artifacts": [
+    {
+      "filename": "extension-authoring-first-4.0.sb3",
+      "bytes": 92392,
+      "sha256": "e81d1e67a57ba3c9bad2fa3a5180c8b7616d07e92b9a18e4083035b2b53b21b1",
+      "source": "docs/en/work/extension-authoring-first.k4.yml",
+      "sourceSha256": "a11c980d996618cac955ce7f0e88cc3366269a6ffc1479690121b0e1c6cbff3d",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: Add a block of your own",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "extension-authoring-contract-4.0.sb3",
+      "bytes": 90070,
+      "sha256": "65dae4752ba35f338f1c2045e0a844dac75a78ba8ed86de888274e80bd6992b4",
+      "source": "docs/en/work/extension-authoring-contract.k4.yml",
+      "sourceSha256": "59735843a91ab2e587dc7771be4e11e1e2331ac00b8e160e32e9a24b60ffcb94",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: The look and the work",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "extension-authoring-arguments-4.0.sb3",
+      "bytes": 89120,
+      "sha256": "04c09f3a6587fb9b514e4b021c1dc6220c9ac2eec3455154a957383129b28508",
+      "source": "docs/en/work/extension-authoring-arguments.k4.yml",
+      "sourceSha256": "21ef869acce059f7b603d93260cf0535698afbd0338e6a935e56a926c8cc0d3b",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: Inputs and results",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "extension-authoring-state-4.0.sb3",
+      "bytes": 93647,
+      "sha256": "df1ee8e356bd9fc8cc2a55e7590b2b687a9cb5689ff60c08f44b47cfb8fb8371",
+      "source": "docs/en/work/extension-authoring-state.k4.yml",
+      "sourceSha256": "09c18d89eda905d19788e337ffc137008d7344ad2db2c585cba3aeee7e4c77a2",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: If your block remembers things",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "extension-authoring-async-4.0.sb3",
+      "bytes": 92076,
+      "sha256": "d667a2abc66c50117205dbdd3008a929b34c010870c308c62a97191250f3c609",
+      "source": "docs/en/work/extension-authoring-async.k4.yml",
+      "sourceSha256": "0bd8e4e9e1bea3e0373389ab77de79d2b100f68e7407e1280fc2402276c29345",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: Make a block that waits",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "extension-authoring-share-4.0.sb3",
+      "bytes": 88210,
+      "sha256": "3578eb6a78acd35cede32831662b4c49dd026a0c7808cca684421979950e2ae9",
+      "source": "docs/en/work/extension-authoring-share.k4.yml",
+      "sourceSha256": "5531a37465ff2b5e06bfc689a2010a29c74ba7af4a734f6d6005832a50ac1be5",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: Try it out and share it",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "extensions-4.0.sb3",
+      "bytes": 146946,
+      "sha256": "1072419205551257befe8ea980f15338ef788b27f8f0fc581d4498bb436e4a18",
+      "source": "docs/en/work/extensions.k4.yml",
+      "sourceSha256": "b035af98987c06ce150f5e31c1f329075a7d055df15123c24db23180f252fb64",
+      "sections": 24,
+      "speeches": 150,
+      "targets": [
+        "Stage",
+        "Lesson: Add a block of your own",
+        "Lesson: The look and the work",
+        "Lesson: Inputs and results",
+        "Lesson: If your block remembers things",
+        "Lesson: Make a block that waits",
+        "Lesson: Try it out and share it",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 1
+    }
+  ]
+}
