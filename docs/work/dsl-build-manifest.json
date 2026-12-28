@@ -2,17 +2,17 @@
   "version": 1,
   "course": "extension-authoring",
   "app": {
-    "version": "4.0.137",
-    "baseSha256": "9f23db7e1f7323c1c91d837589bc57620961bd0b829824352351b5fd2a7ea171",
-    "runtimeSha256": "1c30c634b2d7207c86a3fd9e950608a0dfb144e11626d089cb4aa010c6f5fcc4",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.137/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.138",
+    "baseSha256": "157e8c17c685a83bcb3416f335863f3403798d1fbec85538a2b85853f86a8bd0",
+    "runtimeSha256": "61addcfea22b96ecff2b40202ed679f014a422161335705afae6c6dbfb5377a8",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.138/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "extension-authoring-first-4.0.sb3",
-      "bytes": 93490,
-      "sha256": "4517286847cbc993b96573d904a4475c534899eaf5ff843e707eac7955a7c7ca",
+      "bytes": 93493,
+      "sha256": "1cea71991e46c3c05bd9864b8c7785c68a8b87eeb1c9ad424c3078f35c93036a",
       "source": "story/lessons/extension-authoring-first.k4.yml",
       "sourceSha256": "fc5b762ab6b84539b1f6933fa76cf750b4f90287675773dfad57a41538917549",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "extension-authoring-contract-4.0.sb3",
-      "bytes": 91485,
-      "sha256": "e59c33fad180c91e2ca381045cbdf982b9887e47ab8903516c2541ec88cc35d1",
+      "bytes": 91487,
+      "sha256": "2b6d5d067f72176bb7c9c4865f8295b137f4bb746564b4683b1eea8adbd51a41",
       "source": "story/lessons/extension-authoring-contract.k4.yml",
       "sourceSha256": "5d4700ebe2331b3f937700eec4e3691a5002fa3e681308ec62c7e7e548e628e3",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "extension-authoring-arguments-4.0.sb3",
-      "bytes": 90262,
-      "sha256": "be38001268142bbc90c9f49485c270726bf5f5a4df53a3cb7890af8185ea83ef",
+      "bytes": 90263,
+      "sha256": "2970a093844dc009c71e8430e30839612466e17837578c81eda891453f78cc08",
       "source": "story/lessons/extension-authoring-arguments.k4.yml",
       "sourceSha256": "bb3ec9cf1b20693f9e142d2ff18c056565f4dbe293974b3fe0bc91965deb8091",
       "sections": 4,
@@ -63,7 +63,7 @@
     {
       "filename": "extension-authoring-state-4.0.sb3",
       "bytes": 95682,
-      "sha256": "a0b853c4b5cc0e66bd50dc9983c64e1c4b2df24e95d4158b91e0d841469f0001",
+      "sha256": "4591229dc5d1f1c8a052667e7a21fd1565459310134f81f002e16537dd07a788",
       "source": "story/lessons/extension-authoring-state.k4.yml",
       "sourceSha256": "d01d4692db8e477d90bd37e3d13b158b7d5d2a64a92ef39dc356eca1af064abb",
       "sections": 4,
@@ -80,7 +80,7 @@
     {
       "filename": "extension-authoring-async-4.0.sb3",
       "bytes": 93120,
-      "sha256": "b5c6d5f86fa786f90c95fd4b9d595b29e77509022885f7c1aba58e89ec5d6a4c",
+      "sha256": "0c0aef466899d79b96d8bb5a46b9f2670d38b5bb72f8b57970a04a9b21810028",
       "source": "story/lessons/extension-authoring-async.k4.yml",
       "sourceSha256": "6fd289aefceef3958c609cad27a0bf0e0bf7c8730d52e0e89151dec534c5cca6",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "extension-authoring-share-4.0.sb3",
-      "bytes": 89524,
-      "sha256": "da486c1b6d03bf1927ad208b97678110eb8053dba43c16324b8681f733168740",
+      "bytes": 89526,
+      "sha256": "777707e33bb855834967b6a23f7da8da166f19db75681ec08abbb334e9586f6b",
       "source": "story/lessons/extension-authoring-share.k4.yml",
       "sourceSha256": "3689e6c677c738cd351217f1eb514e9897e504b22797fcea22e1da8cc53a37d9",
       "sections": 4,
@@ -113,8 +113,8 @@
     },
     {
       "filename": "extensions-4.0.sb3",
-      "bytes": 148967,
-      "sha256": "212c33aa48e2a6cc77dc9a8b3073f9b3885db56b75ad9c10cbc369831902cf03",
+      "bytes": 148969,
+      "sha256": "7577594fd4f7db20005c0d01a5ceefc9f1f751f84869e07d3df92686b22a218e",
       "source": "story/extensions.k4.yml",
       "sourceSha256": "738acdbd784f7ff92c2f2a430cf0a0323db92d7be260d60d3055bff69fda8bcc",
       "sections": 24,
