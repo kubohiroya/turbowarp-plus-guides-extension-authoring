@@ -2,17 +2,17 @@
   "version": 1,
   "course": "extension-authoring",
   "app": {
-    "version": "4.0.124",
-    "baseSha256": "b10bc849b7f7c385a184e1eebc3ce777e1de787803cd106f836cb05bb681f4f6",
-    "runtimeSha256": "9fbb0695c5d720e959317eaf4503e23dc340f892d2afb3e986679f59c334c3f3",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.124/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.136",
+    "baseSha256": "3eddf152b12519666bfb397d64b93551f81e5bdb7a8ca470cc959eb11f2408e0",
+    "runtimeSha256": "9eed1bbdeda5504243829b08aa932336416d3eb2fc852860861db048aa551017",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.136/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "extension-authoring-first-4.0.sb3",
-      "bytes": 92392,
-      "sha256": "e81d1e67a57ba3c9bad2fa3a5180c8b7616d07e92b9a18e4083035b2b53b21b1",
+      "bytes": 92390,
+      "sha256": "9b7ee42faf05727f8f2e899a9f4dafa70d516a2557a27a2410bc5ba8c26d227d",
       "source": "docs/en/work/extension-authoring-first.k4.yml",
       "sourceSha256": "a11c980d996618cac955ce7f0e88cc3366269a6ffc1479690121b0e1c6cbff3d",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "extension-authoring-contract-4.0.sb3",
-      "bytes": 90070,
-      "sha256": "65dae4752ba35f338f1c2045e0a844dac75a78ba8ed86de888274e80bd6992b4",
+      "bytes": 90069,
+      "sha256": "5f9c9b624f0b1b77c231638e9aff77937590fed3e9452fcd133cabd07d8d014e",
       "source": "docs/en/work/extension-authoring-contract.k4.yml",
       "sourceSha256": "59735843a91ab2e587dc7771be4e11e1e2331ac00b8e160e32e9a24b60ffcb94",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "extension-authoring-arguments-4.0.sb3",
-      "bytes": 89120,
-      "sha256": "04c09f3a6587fb9b514e4b021c1dc6220c9ac2eec3455154a957383129b28508",
+      "bytes": 89129,
+      "sha256": "7499fe311e79d740ba25794b3773687b2f4212bcd6221ca45fe177ee9f7c5d6d",
       "source": "docs/en/work/extension-authoring-arguments.k4.yml",
       "sourceSha256": "21ef869acce059f7b603d93260cf0535698afbd0338e6a935e56a926c8cc0d3b",
       "sections": 4,
@@ -62,8 +62,8 @@
     },
     {
       "filename": "extension-authoring-state-4.0.sb3",
-      "bytes": 93647,
-      "sha256": "df1ee8e356bd9fc8cc2a55e7590b2b687a9cb5689ff60c08f44b47cfb8fb8371",
+      "bytes": 93643,
+      "sha256": "d135afc6e32f7aa2294a3d658adc7187b571fcc9946c79d379229b34716e477b",
       "source": "docs/en/work/extension-authoring-state.k4.yml",
       "sourceSha256": "09c18d89eda905d19788e337ffc137008d7344ad2db2c585cba3aeee7e4c77a2",
       "sections": 4,
@@ -80,7 +80,7 @@
     {
       "filename": "extension-authoring-async-4.0.sb3",
       "bytes": 92076,
-      "sha256": "d667a2abc66c50117205dbdd3008a929b34c010870c308c62a97191250f3c609",
+      "sha256": "852f1aabb91b0f859047dd63553bb35239e8980dfe14deabbacc9ebda99829c8",
       "source": "docs/en/work/extension-authoring-async.k4.yml",
       "sourceSha256": "0bd8e4e9e1bea3e0373389ab77de79d2b100f68e7407e1280fc2402276c29345",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "extension-authoring-share-4.0.sb3",
-      "bytes": 88210,
-      "sha256": "3578eb6a78acd35cede32831662b4c49dd026a0c7808cca684421979950e2ae9",
+      "bytes": 88209,
+      "sha256": "184793d04250a319ccb0bafe34e5ed0324aa7a3ffe689b6e0858bea05c9f7b09",
       "source": "docs/en/work/extension-authoring-share.k4.yml",
       "sourceSha256": "5531a37465ff2b5e06bfc689a2010a29c74ba7af4a734f6d6005832a50ac1be5",
       "sections": 4,
@@ -113,8 +113,8 @@
     },
     {
       "filename": "extensions-4.0.sb3",
-      "bytes": 146946,
-      "sha256": "1072419205551257befe8ea980f15338ef788b27f8f0fc581d4498bb436e4a18",
+      "bytes": 146944,
+      "sha256": "5302c20f5c4a9f5e89b2d134b6dc105f166409dab40592ce007de460111950c3",
       "source": "docs/en/work/extensions.k4.yml",
       "sourceSha256": "b035af98987c06ce150f5e31c1f329075a7d055df15123c24db23180f252fb64",
       "sections": 24,
