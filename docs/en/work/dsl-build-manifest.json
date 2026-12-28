@@ -2,17 +2,17 @@
   "version": 1,
   "course": "extension-authoring",
   "app": {
-    "version": "4.0.136",
-    "baseSha256": "3eddf152b12519666bfb397d64b93551f81e5bdb7a8ca470cc959eb11f2408e0",
-    "runtimeSha256": "9eed1bbdeda5504243829b08aa932336416d3eb2fc852860861db048aa551017",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.136/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.137",
+    "baseSha256": "9f23db7e1f7323c1c91d837589bc57620961bd0b829824352351b5fd2a7ea171",
+    "runtimeSha256": "1c30c634b2d7207c86a3fd9e950608a0dfb144e11626d089cb4aa010c6f5fcc4",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.137/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "extension-authoring-first-4.0.sb3",
       "bytes": 92390,
-      "sha256": "9b7ee42faf05727f8f2e899a9f4dafa70d516a2557a27a2410bc5ba8c26d227d",
+      "sha256": "243e973ad5b40fa146041debdedcff1af48c2badbd056e8954939cb6dc05fc56",
       "source": "docs/en/work/extension-authoring-first.k4.yml",
       "sourceSha256": "a11c980d996618cac955ce7f0e88cc3366269a6ffc1479690121b0e1c6cbff3d",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "extension-authoring-contract-4.0.sb3",
-      "bytes": 90069,
-      "sha256": "5f9c9b624f0b1b77c231638e9aff77937590fed3e9452fcd133cabd07d8d014e",
+      "bytes": 90070,
+      "sha256": "99a2752b923f46f0a4f12371ca9d323f2fbc490885375dd47f1407752ffb80e3",
       "source": "docs/en/work/extension-authoring-contract.k4.yml",
       "sourceSha256": "59735843a91ab2e587dc7771be4e11e1e2331ac00b8e160e32e9a24b60ffcb94",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "extension-authoring-arguments-4.0.sb3",
-      "bytes": 89129,
-      "sha256": "7499fe311e79d740ba25794b3773687b2f4212bcd6221ca45fe177ee9f7c5d6d",
+      "bytes": 89126,
+      "sha256": "63dfff9cfa7766d00494d55b32407822aaf6ff68f7d914343ee3b44b0bb2298e",
       "source": "docs/en/work/extension-authoring-arguments.k4.yml",
       "sourceSha256": "21ef869acce059f7b603d93260cf0535698afbd0338e6a935e56a926c8cc0d3b",
       "sections": 4,
@@ -62,8 +62,8 @@
     },
     {
       "filename": "extension-authoring-state-4.0.sb3",
-      "bytes": 93643,
-      "sha256": "d135afc6e32f7aa2294a3d658adc7187b571fcc9946c79d379229b34716e477b",
+      "bytes": 93645,
+      "sha256": "2ca459bbf6eed95447cbab18cd7cc2698866c3ba8f6b8814c0fb81d1ca4bccaf",
       "source": "docs/en/work/extension-authoring-state.k4.yml",
       "sourceSha256": "09c18d89eda905d19788e337ffc137008d7344ad2db2c585cba3aeee7e4c77a2",
       "sections": 4,
@@ -80,7 +80,7 @@
     {
       "filename": "extension-authoring-async-4.0.sb3",
       "bytes": 92076,
-      "sha256": "852f1aabb91b0f859047dd63553bb35239e8980dfe14deabbacc9ebda99829c8",
+      "sha256": "b32bdcd6e722ce753011b0fcff5482ff270a8088d046f0f24fca85543a2b7388",
       "source": "docs/en/work/extension-authoring-async.k4.yml",
       "sourceSha256": "0bd8e4e9e1bea3e0373389ab77de79d2b100f68e7407e1280fc2402276c29345",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "extension-authoring-share-4.0.sb3",
-      "bytes": 88209,
-      "sha256": "184793d04250a319ccb0bafe34e5ed0324aa7a3ffe689b6e0858bea05c9f7b09",
+      "bytes": 88210,
+      "sha256": "fa13736fb8db807701abccec07b2e3b9417df23bd21358b8e04499125a919fc5",
       "source": "docs/en/work/extension-authoring-share.k4.yml",
       "sourceSha256": "5531a37465ff2b5e06bfc689a2010a29c74ba7af4a734f6d6005832a50ac1be5",
       "sections": 4,
@@ -114,7 +114,7 @@
     {
       "filename": "extensions-4.0.sb3",
       "bytes": 146944,
-      "sha256": "5302c20f5c4a9f5e89b2d134b6dc105f166409dab40592ce007de460111950c3",
+      "sha256": "1e2e7aae14595f348e93509988ac6ff1bc6da05eaa42287b405b093261449b87",
       "source": "docs/en/work/extensions.k4.yml",
       "sourceSha256": "b035af98987c06ce150f5e31c1f329075a7d055df15123c24db23180f252fb64",
       "sections": 24,
