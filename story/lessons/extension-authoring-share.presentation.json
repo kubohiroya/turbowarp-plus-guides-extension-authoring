@@ -99,6 +99,10 @@
           "url": "../examples/greeting-extension.js"
         },
         {
+          "label": "次の一歩：TypeScriptで作る拡張のひな型",
+          "url": "https://github.com/kubohiroya/turbowarp-extension-template/blob/main/README.ja.md"
+        },
+        {
           "label": "機能ガイド：拡張を読み込む",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/open/"
         },

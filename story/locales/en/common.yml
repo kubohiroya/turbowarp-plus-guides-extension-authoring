@@ -38,6 +38,8 @@ strings:
     en: "Feature guide: Test projects"
   - ja: あいさつ拡張のJavaScript例
     en: "JavaScript example: the greeting extension"
+  - ja: 次の一歩：TypeScriptで作る拡張のひな型
+    en: "Next step: the TypeScript extension template"
   - ja: 星
     en: star
   - ja: 入力

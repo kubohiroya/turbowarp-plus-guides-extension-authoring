@@ -9,4 +9,8 @@ const {readFile, writeFile} = await import('node:fs/promises');
 const page = new URL('../docs/en/index.html', import.meta.url), html = await readFile(page, 'utf8');
 const japanese = 'href="../examples/greeting-extension.js"';
 if (!html.includes(japanese)) throw new Error('The English page no longer links to the greeting extension');
-await writeFile(page, html.replaceAll(japanese, 'href="examples/greeting-extension.js"'));
+// The template's README has an English original beside the Japanese one that the lesson links to.
+const template = 'https://github.com/kubohiroya/turbowarp-extension-template/blob/main/README';
+if (!html.includes(`href="${template}.ja.md"`)) throw new Error('The English page no longer links to the extension template');
+await writeFile(page, html.replaceAll(japanese, 'href="examples/greeting-extension.js"')
+    .replaceAll(`href="${template}.ja.md"`, `href="${template}.md"`));
