@@ -168,6 +168,11 @@
 <li><a href="https://docs.turbowarp.org/development/extensions/inputs">TurboWarp公式の入力仕様</a></li>
 <li><a href="https://docs.turbowarp.org/development/extensions/async">TurboWarp公式の非同期処理</a></li>
 <li><a href="https://docs.turbowarp.org/development/extensions/sandbox">TurboWarp公式のサンドボックス解説</a></li></ul></section>
+<section id="next-step"><h2>次の一歩：TypeScriptで作る</h2>
+<p>この講座の例は、基礎に集中できるよう、そのまま読み込める1つのJavaScriptファイルです。自分の拡張を育てて公開するときは、TypeScriptのひな型から始められます。型の検査、テスト、読み込めるJavaScriptへのビルド、公開の手順がそろっています。Node.jsとpnpm、コマンドの操作が必要です。</p>
+<ol><li><a href="https://github.com/kubohiroya/turbowarp-extension-template/blob/main/README.ja.md">拡張のひな型</a>から自分のリポジトリを作り、「クイックスタート」に沿ってブロックを書き換えます。講座で学んだopcode・引数・戻り値の考え方は、そのまま使えます。</li>
+<li>ビルドした <code>dist/</code> のJavaScriptファイルを、この講座と同じく「カスタム拡張機能」から読み込んで試します。</li>
+<li>公開した拡張は、<a href="https://github.com/kubohiroya/turbowarp-plus-editor/blob/main/docs/extension-authoring-ui.md">Plus Editorの「TurboWarp Plus」画面</a>から、npmパッケージ名かGitHubのURLで作品に追加できます。</li></ol></section>
 <footer><p>Hiroya Kubo · Kamishibai App 4.0.138</p></footer>
 </main>
 <script data-tutorial-local-links>if(['localhost','127.0.0.1','[::1]'].includes(location.hostname)){for(const link of document.querySelectorAll('[data-tutorial-project]')){const url=new URL(new URL(location.href).searchParams.get('editor')||'/editor.html',location.href);if(!['http:','https:'].includes(url.protocol)||!['localhost','127.0.0.1','[::1]'].includes(url.hostname))continue;for(const [key,value] of new URL(link.href).searchParams)if(!url.searchParams.has(key))url.searchParams.set(key,value);url.searchParams.set('project_url',new URL(link.dataset.tutorialProject,location.href).href);link.href=url.href;}}</script>
