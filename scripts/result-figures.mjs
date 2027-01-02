@@ -1,10 +1,11 @@
 // SPDX-License-Identifier: MPL-2.0
-// 「操作した後」の図の定義。描くのは scripts/render-result-figures.mjs。
+// 「操作した後」の図の定義。描くのは `npm run figures:results`（共通テンプレート）。
 const extension={extension:'docs/examples/greeting-extension.js',extensionId:'puramokolesson'};
 const value=(t,k,input,b)=>{t.blocks[k].inputs[input]=[3,b,[10,'']];t.blocks[b].parent=k;return t.mark(b)};
 const greet=(t,name)=>t.make('puramokolesson_greet',{NAME:[1,[10,name]]});
 /** 拡張のブロックを「言う」に入れ、Gの帽子につなぐ。 */
 const say=(t,project,b)=>{project.targets[1].visible=true;t.remove(t.blocks.key.next);const k=t.blocks.key.next;value(t,k,'MESSAGE',b);return [{script:'key'}]};
+export const settings={sandbox:'iframe'};
 export const results={
  'extension-authoring-first':{'practice-0':{expect:{'比較用の結果':'モコさん'},caption:'Gのかたまりを実行した後：比較用の結果は「モコさん」',alt:'「入力」と「さん」をつないで「比較用の結果」に入れるかたまりと、実行後の変数。入力はモコ、比較用の結果はモコさん。',show:['入力','比較用の結果'],
   edit(t){t.mark(t.find('operator_join'));return [{script:'key'}]},do:[['key','g'],['wait',300],['snap','Gを実行した後']]},
