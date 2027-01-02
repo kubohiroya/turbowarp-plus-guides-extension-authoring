@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I hadn't decided what should happen when the slot is empty, or when someone types 123. If you handed me an empty box, I wouldn't know what to do either.
+        text: I hadn't decided what should happen when the slot is empty, or when someone types 123. It's like opening your lunch box and finding nothing. I'd cry.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to decide first that inputs are treated as strings, and which inputs you allow?
+        text: That would be a problem. So you want to decide first that inputs are treated as strings, and which inputs you allow?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to check that three inputs all follow the same rule.
+        text: Yeah. I want to try three inputs and check that they all follow the same rule.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can check exactly what comes out after conversion for a string, an empty slot and a number.
+        text: Certainly. Let us check exactly what comes out after conversion for a string, an empty slot and a number.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: If I write [NAME], will it know my name automatically?
+        text: If I write [NAME], will it fill in my name for me? I can't be bothered to type it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "That's just where the input goes. Declare the type and default value of NAME in "
+          - "That is just where the input goes. You declare the type and default value of NAME in "
           - span:
               text: arguments
               style: keyword
@@ -141,55 +141,55 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: The default is "Moko". If I put "Pura" there, it returns "Pura!".
+        text: Oh, the default is "Moko"! So if I change it to "Pura", I get "Pura!" back.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: A reporter hands back its result with return. That's different from writing to the console or showing words on the screen.
+        text: Yes. A reporter hands back its result with return. By the way, that is different from writing to the console or showing words on the screen.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: I set the input type to string, so only text can ever arrive, right?
+        text: I set the input type to string. So only text can ever arrive, right? Can I go to sleep now?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: The type is a guide to things like the shape of the slot. It doesn't guarantee the value at run time. Convert it to the type you need.
+        text: Please wait a little before you sleep. The type is a guide to things like the shape of the slot. It does not guarantee the value at run time. Please convert it to the type you need.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: This time we use Scratch.Cast.toString. Even if a number comes in, we can join it as text.
+        text: So I put it through this Scratch.Cast.toString thing. Even if a number comes in, it turns into text and joins up. Handy!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: For numbers, choose a conversion that fits what you mean, such as toNumber. How to handle an empty slot or an unexpected input is part of the spec too.
+        text: For numbers, choose a conversion that fits what you mean, such as toNumber. JavaScript uses the same + for adding and for joining text, so the type decides... excuse me. Please make the handling of empty slots and unexpected inputs part of the spec too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: "\"Moko\", an empty string, and 123. Let's compare each input with the result we expect."
+        text: "\"Moko\", an empty string, and 123. I'll put them in one by one and taste... I mean, compare each with the result we expect!"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-9
-        text: The inputs, results and contracts from the functions course are useful for designing extension blocks too.
+        text: That is a good way to compare. The inputs, results and contracts from the functions course are useful for designing extension blocks too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Inputs and results" for myself. What do I use, and what should I check?
+        text: I want to try "Inputs and results", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -225,13 +225,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Read this example's promise as "turn the input into a string, and put '!' after it". The expected values are Moko!, ! and 123!.
+        text: Please read this example's promise as "turn the input into a string, and put '!' after it". The expected values are Moko!, ! and 123!.
         waitFor: advance
     - Moko.say:
         styles:
@@ -239,7 +239,7 @@ scenes:
         anchor: practice-1
         point:
           block: key
-        text: In the comparison sprite, I'll change input to Moko, empty and 123 in turn, and run G. I'll write down comparison result each time.
+        text: In the comparison sprite, I change input to Moko, then empty, then 123, and run G each time. I wrote down comparison result for each one, too.
         figure:
           asset: result_arguments_practice_1
           alt: When input is Moko, comparison result is Moko!. When input is empty, it is !. When input is 123, it is 123!.
@@ -249,13 +249,13 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Try the same three inputs with the real extension block, and compare them with the expected values.
+        text: Thank you. Please try the same three inputs with the real extension block, and compare them with the expected values.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: If my extension did calculations, I'd design number conversion, ranges and invalid inputs separately. I won't assume that everything works like this string example.
+        text: If my extension did calculations, I'd work out number conversion, ranges and bad inputs separately. I won't assume numbers go the same way as this string example.
         waitFor: advance
     - goto: more
   more:
@@ -294,25 +294,25 @@ scenes:
           Which is true of an input type you declare?
           A: It always guarantees the type of the value at run time
           B: Convert the type in the code when you need to
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. A value of another type may arrive, so convert it to the type you need. Don't mix up the default value and the actual input either.
+        text: The answer is B. A value of another type may arrive, so please convert it to the type you need. Please do not mix up the default value and the actual input either.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Something that looks like a number may be meant as text. This example treats 123 as characters, and doesn't calculate with it.
+        text: Something that looks like a number may be meant as text. To be clear, this example treats 123 as characters, and does not calculate with it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: Declaring the input isn't enough to make the code correct. I'll read the conversion and range checks in the code.
+        text: So declaring the input isn't the end of it. I'll read the code too, and see where it converts the value and checks the range.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -320,10 +320,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Use the same argument name in the declaration, the text and the code.
+          I'll run it and check for myself.
+          Same argument name in the declaration, the text and the code.
           Hand the result back to the caller with return.
-          Convert inputs to the type you need.
+          Turn inputs into the type I need, then use them!
         waitFor: advance
 bubbleStyles:
   pura:

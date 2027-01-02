@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: My block showed up, but clicking it doesn't do what I expected. It's like a fine-looking vending machine that gives you nothing when you press the button.
+        text: My block showed up, but clicking it doesn't do what I expected. It's like a fine-looking vending machine that won't give me any juice.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to see how the text on the block matches the name of the method called inside?
+        text: How disappointing. So you would like to see how the text on the block matches the name of the method called inside?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to know which names have to match.
+        text: That's it. Which names have to match which?
         waitFor: advance
     - goto: feature
   feature:
@@ -110,7 +110,7 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can check that the opcode and argument names in the declaration match the method that does the work.
+        text: The opcode and argument names in the declaration have to match the method that does the work. I will show you how to check that they do.
         waitFor: advance
     - Moko.say:
         styles:
@@ -123,7 +123,7 @@ scenes:
           - pura
         anchor: feature-1
         text:
-          - "It's a method that hands the editor a description of the blocks. It returns things like "
+          - "It is the other way round: it is a method that hands the editor a description of the blocks. It returns things like "
           - span:
               text: the extension's id, its display name and the list of blocks
               style: keyword
@@ -137,55 +137,55 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: I can change the display name, but projects use the id to tell which extension it is.
+        text: What's the difference between the display name and the id? Can I change the display name later?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: Right. Choose a suitable id made of letters and numbers that won't clash with other extensions. If you change it after release, it may no longer match existing projects.
+        text: You can change the display name, but projects use the id to tell which extension it is. Please choose a suitable id made of letters and numbers that will not clash with other extensions. If you change it after release, it may no longer match existing projects.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: If the opcode is greet, the method is greet(args). The names are connected!
+        text: The opcode is greet, and the method is greet(args). Hey, same name! So that's where they connect.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: The text you see and the opcode, the internal identifier, are separate. If you change the text for a translation, it's best to keep the internal promise the same.
+        text: You found it well. The text you see and the opcode, the internal identifier, are separate. If you change the text for a translation, it is best to keep the internal promise the same.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: Should I make every block round?
+        text: Can I make every block round? They'd be cute, like dumplings.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: "Match the role the user expects: a reporter returns a value, a Boolean returns true or false, and a command does something."
+        text: They would be cute, but please match the role the user expects. A reporter returns a value, a Boolean returns true or false, and a command does something.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: Finally, we register it with Scratch.extensions.register, so the editor can find it.
+        text: Then last of all, register it with Scratch.extensions.register. Skip that, and the editor can't find it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-9
-        text: While it's still small, check that the declaration matches the code, that it's registered just once, and that there are no loading errors.
+        text: Yes. The editor builds the palette from what getInfo returns, and... ahem. While it is still small, please check that the declaration matches the code, that it is registered just once, and that there are no loading errors.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "The look and the work" for myself. What do I use, and what should I check?
+        text: I want to try "The look and the work", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -221,25 +221,25 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: In the example's getInfo, check that the id is puramokolesson and the first opcode is greet. Also match NAME in the text with NAME in arguments.
+        text: In the example's getInfo, please check that the id is puramokolesson and the first opcode is greet. Please also match NAME in the text with NAME in arguments.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: I'll find greet(args) in the same class. It turns args.NAME into a string, adds "!" and returns it.
+        text: greet(args) in the same class... found it! It turns args.NAME into a string, sticks "!" on the end and returns it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-2
-        text: Put "Pura" in the greeting block you loaded, and check that the result is "Pura!".
+        text: Now please put "Pura" in the greeting block you loaded, and check that the result is "Pura!". That is my name. I feel a little shy.
         figure:
           asset: result_contract_practice_2
           alt: The "say hi to Pura" block is outlined in red. The star on the stage says "Pura!".
@@ -249,7 +249,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: If I change the text in my own working copy, I'll reload the extension in the right way to update it. I'll check separately whether I changed just the look, or the opcode and the promise about inputs too.
+        text: "If I change the text in my own working copy, I'll reload the extension the right way to update it. And I'll check separately: did I change just the look, or the opcode and the promise about inputs too?"
         waitFor: advance
     - goto: more
   more:
@@ -288,25 +288,25 @@ scenes:
           What does a block with the opcode greet run?
           A: Write it in the matching greet method
           B: Just make a file with the same words as the display name
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. The opcode has to match the method that does the work. Think of the text people see and the internal identifier as having different roles.
+        text: The answer is A. The opcode has to match the method that does the work. Please think of the text people see and the internal identifier as having different roles.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: The text, the opcode and the extension id have different roles. If you change an id or opcode that existing projects use, their saved blocks may stop working.
+        text: This is important, so let me say it again. The text, the opcode and the extension id have different roles. If you change an id or opcode that existing projects use, their saved blocks may stop working.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: The browser may still be holding an old copy of the extension. I'll check the file I changed against the version that was actually loaded.
+        text: If I fix it and nothing changes, the browser may still be holding an old copy of the extension. I'll compare the file I changed with the version that was really loaded.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -314,10 +314,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          getInfo returns a description of the blocks.
-          The opcode must match the method that does the work.
-          The text people see isn't the internal identifier.
+          I'll run it and check for myself.
+          getInfo's job is to return a description of the blocks.
+          The opcode and the method are linked by name.
+          The text you see and the identifier inside are different things!
         waitFor: advance
 bubbleStyles:
   pura:

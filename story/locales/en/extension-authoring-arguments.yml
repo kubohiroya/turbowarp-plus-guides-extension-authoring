@@ -9,24 +9,24 @@ strings:
     en: Check exactly what comes out after conversion for a string, an empty slot and a number.
 lines:
   want:
-    ja: 入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。空っぽの箱を渡されたら、ぼくだって困っちゃう。
-    en: I hadn't decided what should happen when the slot is empty, or when someone types 123. If you handed me an empty box, I wouldn't know what to do either.
+    ja: 入力欄が空のときとか、123を入れたときとか、結果を決めてなかった。お弁当箱を開けたら空っぽ、みたいな。ぼくなら泣く。
+    en: I hadn't decided what should happen when the slot is empty, or when someone types 123. It's like opening your lunch box and finding nothing. I'd cry.
   clarify:
-    ja: 文字列として扱う約束と、許す入力の範囲を先に決めたいのかな？
-    en: So you want to decide first that inputs are treated as strings, and which inputs you allow?
+    ja: それは困りますね。文字列として扱う約束と、許す入力の範囲を、先に決めておきたいということでしょうか？
+    en: That would be a problem. So you want to decide first that inputs are treated as strings, and which inputs you allow?
   answer:
-    ja: うん。三つの入力で同じ規則を使えているか確かめたい。
-    en: Yes. I want to check that three inputs all follow the same rule.
+    ja: うん。三つ入れてみて、どれも同じ規則になってるか確かめたい。
+    en: Yeah. I want to try three inputs and check that they all follow the same rule.
   capability:
-    ja: 文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。
-    en: You can check exactly what comes out after conversion for a string, an empty slot and a number.
+    ja: 分かりました。文字列・空欄・数値を入れたとき、変換後にどんな結果になるのかを、具体的に確認していきましょう。
+    en: Certainly. Let us check exactly what comes out after conversion for a string, an empty slot and a number.
   feature-0:
-    ja: "[NAME]って書けば、ぼくの名前を自動で知ってくれる？"
-    en: If I write [NAME], will it know my name automatically?
+    ja: "[NAME]って書いとけば、ぼくの名前を勝手に入れてくれる？ 打つのめんどくさい。"
+    en: If I write [NAME], will it fill in my name for me? I can't be bothered to type it.
   feature-1:
-    ja: そこは入力の置き場所。argumentsにNAMEの型や初期値を宣言し、実行時はargs.NAMEで受け取るよ。
+    ja: そこは入力の置き場所なんです。argumentsにNAMEの型や初期値を宣言し、実行時はargs.NAMEで受け取りますよ。
     en:
-      - "That's just where the input goes. Declare the type and default value of NAME in "
+      - "That is just where the input goes. You declare the type and default value of NAME in "
       - span:
           text: arguments
           style: keyword
@@ -43,38 +43,38 @@ lines:
         ja: 入力と結果
         en: Inputs and results
   feature-2:
-    ja: 初期値は「モコ」。そこへ「プラ」を入れれば「プラさん」が返るね。
-    en: The default is "Moko". If I put "Pura" there, it returns "Pura!".
+    ja: あ、初期値が「モコ」になってる！ じゃあ「プラ」に変えたら、「プラさん」が返ってくるんだ。
+    en: Oh, the default is "Moko"! So if I change it to "Pura", I get "Pura!" back.
   feature-3:
-    ja: reporterの結果はreturnで返す。consoleへのログや、画面へセリフを出すこととは違う働きだよ。
-    en: A reporter hands back its result with return. That's different from writing to the console or showing words on the screen.
+    ja: はい。reporterの結果はreturnで返します。ちなみに、consoleへのログや、画面へセリフを出すこととは違う働きですよ。
+    en: Yes. A reporter hands back its result with return. By the way, that is different from writing to the console or showing words on the screen.
   feature-4:
-    ja: 入力型を文字列に指定したから、絶対に文字しか来ないよね？
-    en: I set the input type to string, so only text can ever arrive, right?
+    ja: 入力型は文字列にしたよ。もう絶対、文字しか来ないよね？ 安心して寝ていい？
+    en: I set the input type to string. So only text can ever arrive, right? Can I go to sleep now?
   feature-5:
-    ja: 型の指定は入力欄の形などの目安で、実行時の値を保証しない。必要な型へ変換して扱おう。
-    en: The type is a guide to things like the shape of the slot. It doesn't guarantee the value at run time. Convert it to the type you need.
+    ja: 寝るのは少し待ってください。型の指定は入力欄の形などの目安で、実行時の値は保証しません。必要な型へ変換して扱いましょう。
+    en: Please wait a little before you sleep. The type is a guide to things like the shape of the slot. It does not guarantee the value at run time. Please convert it to the type you need.
   feature-6:
-    ja: 今回はScratch.Cast.toStringを使う。数値が入っても、文字としてつなげられるね。
-    en: This time we use Scratch.Cast.toString. Even if a number comes in, we can join it as text.
+    ja: Scratch.Cast.toStringってやつに通すんだ。数値が来ても、文字になってつながる。便利！
+    en: So I put it through this Scratch.Cast.toString thing. Even if a number comes in, it turns into text and joins up. Handy!
   feature-7:
-    ja: 数値ならtoNumberなど、意図に合った変換を選ぼう。空欄や想定外の入力をどう扱うかも仕様にするんだ。
-    en: For numbers, choose a conversion that fits what you mean, such as toNumber. How to handle an empty slot or an unexpected input is part of the spec too.
+    ja: 数値ならtoNumberなど、意図に合った変換を選びます。JavaScriptは足し算と文字の連結が同じ+なので、型しだいで……失礼、空欄や想定外の入力をどう扱うかも仕様にしましょう。
+    en: For numbers, choose a conversion that fits what you mean, such as toNumber. JavaScript uses the same + for adding and for joining text, so the type decides... excuse me. Please make the handling of empty slots and unexpected inputs part of the spec too.
   feature-8:
-    ja: 「モコ」、空文字、123。別々の入力で、期待した結果と比べてみよう。
-    en: "\"Moko\", an empty string, and 123. Let's compare each input with the result we expect."
+    ja: 「モコ」と、空文字と、123。ひとつずつ入れて、思ったとおりになるか食べ比べ……じゃなくて、見比べる！
+    en: "\"Moko\", an empty string, and 123. I'll put them in one by one and taste... I mean, compare each with the result we expect!"
   feature-9:
-    ja: 一般の関数講座で扱った入力・結果・契約が、拡張ブロックの設計にもつながるね。
-    en: The inputs, results and contracts from the functions course are useful for designing extension blocks too.
+    ja: よい比べ方です。一般の関数講座で扱った入力・結果・契約が、拡張ブロックの設計にもつながるんですよ。
+    en: That is a good way to compare. The inputs, results and contracts from the functions course are useful for designing extension blocks too.
   how:
-    ja: 「入力と結果」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Inputs and results" for myself. What do I use, and what should I check?
+    ja: 「入力と結果」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Inputs and results", too. What do I touch, and what do I look at?
   practice-0:
-    ja: この例の約束を「入力を文字列にして、その後ろへ『さん』を付ける」と読む。期待値はモコさん、さん、123さんだよ。
-    en: Read this example's promise as "turn the input into a string, and put '!' after it". The expected values are Moko!, ! and 123!.
+    ja: この例の約束は「入力を文字列にして、その後ろへ『さん』を付ける」と読みます。期待値は、モコさん、さん、123さんです。
+    en: Please read this example's promise as "turn the input into a string, and put '!' after it". The expected values are Moko!, ! and 123!.
   practice-1:
-    ja: 比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。
-    en: In the comparison sprite, I'll change input to Moko, empty and 123 in turn, and run G. I'll write down comparison result each time.
+    ja: 比較用スプライトの入力を、モコ・空欄・123の順に変えて、毎回Gを実行。出てきた比較用の結果も、ちゃんとメモしたよ。
+    en: In the comparison sprite, I change input to Moko, then empty, then 123, and run G each time. I wrote down comparison result for each one, too.
     figure:
       alt:
         ja: 入力がモコのとき比較用の結果はモコさん。入力が空欄のとき、さん。入力が123のとき、123さん。
@@ -83,42 +83,42 @@ lines:
         ja: 三つの入力の結果：モコさん・さん・123さん
         en: "Results for three inputs: Moko!, ! and 123!"
   practice-2:
-    ja: 実際の拡張ブロックでも同じ三つの入力を試し、決めた期待値と照合しよう。
-    en: Try the same three inputs with the real extension block, and compare them with the expected values.
+    ja: ありがとうございます。実際の拡張ブロックでも同じ三つの入力を試し、決めた期待値と照合してください。
+    en: Thank you. Please try the same three inputs with the real extension block, and compare them with the expected values.
   practice-3:
-    ja: もし数値の計算をする拡張なら、数値変換・範囲・不正な入力を別に設計するね。文字列の例の動きをそのまま一般化しない。
-    en: If my extension did calculations, I'd design number conversion, ranges and invalid inputs separately. I won't assume that everything works like this string example.
+    ja: 数値を計算する拡張だったら、数値変換と範囲と、変な入力のときを別に考えるんだね。文字列の例がこうだから計算も同じ、とは思わないでおく。
+    en: If my extension did calculations, I'd work out number conversion, ranges and bad inputs separately. I won't assume numbers go the same way as this string example.
   question:
     ja: |-
-      宣言した入力型について正しいのは？
+      宣言した入力型について正しいのは、どちらでしょうか？
       A：実行時の値の型を常に保証する
       B：必要に応じて実装で型を変換する
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which is true of an input type you declare?
       A: It always guarantees the type of the value at run time
       B: Convert the type in the code when you need to
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。別の形の値が届くことも考え、処理に必要な型へ変換しよう。初期値と実際の入力も区別してね。
-    en: B. A value of another type may arrive, so convert it to the type you need. Don't mix up the default value and the actual input either.
+    ja: 答えはBです。別の形の値が届くことも考え、処理に必要な型へ変換しましょう。初期値と実際の入力も区別してくださいね。
+    en: The answer is B. A value of another type may arrive, so please convert it to the type you need. Please do not mix up the default value and the actual input either.
   caution-0:
-    ja: 見た目が数字でも文字列の用途がある。この例では123を計算せず、文字として扱う。
-    en: Something that looks like a number may be meant as text. This example treats 123 as characters, and doesn't calculate with it.
+    ja: 見た目が数字でも、文字列として使うことがあります。念のため、この例では123を計算せず、文字として扱います。
+    en: Something that looks like a number may be meant as text. To be clear, this example treats 123 as characters, and does not calculate with it.
   caution-1:
-    ja: 入力の宣言だけで処理が正しくなるわけではない。実装側の変換と範囲チェックを読む。
-    en: Declaring the input isn't enough to make the code correct. I'll read the conversion and range checks in the code.
+    ja: 入力を宣言したら終わり、じゃないんだ。中身のほうで変換してるか、範囲を見てるか、コードも読んどくね。
+    en: So declaring the input isn't the end of it. I'll read the code too, and see where it converts the value and checks the range.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      引数名を宣言・表示・実装で一致させる
-      結果はreturnで呼ぶ側へ返す
-      入力を必要な型へ変換して扱う
+      ぼくも動かして確かめるね。
+      引数名は、宣言・表示・実装でぜんぶ同じにする
+      結果はreturnで、呼んだほうへ返す
+      来た入力は、使いたい型に変えてから使う！
     en: |-
-      I'll check for myself what I used and what happened.
-      Use the same argument name in the declaration, the text and the code.
+      I'll run it and check for myself.
+      Same argument name in the declaration, the text and the code.
       Hand the result back to the caller with return.
-      Convert inputs to the type you need.
+      Turn inputs into the type I need, then use them!
 figures:
   figures/arguments.svg:
     - ja: 入力と結果

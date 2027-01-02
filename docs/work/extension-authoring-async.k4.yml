@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。「ちょっと待ってて」って言われたまま、帰ってこない人を待つ気分。"
+        text: "待つ処理を書いたけど、結果っていつ戻るの？ 止めたら何が残るの？ 「ちょっと待ってて」って言ったきり、おやつが出てこない気分。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 待機中にほかの処理が動くことと、タイマーの後片付けを分けたいのかな？
+        text: "それは落ち着きませんね。待機中にほかの処理が動くことと、タイマーの後片付けを、分けて考えたいのでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。この短い例が保証することと、まだ実装していないことを知りたい。
+        text: "うん。この短い例で、どこまで当てにしていいの？ まだ作ってないとこも知りたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,22 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。
+        text: "では、Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を、一つずつ確認していきましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 時間のかかる処理？ 完了するまで、whileでずっと待てばいい！
+        text: "時間のかかる処理？ 終わるまで、whileでぐるぐる待てばいいじゃん！ カップ麺の前でじーっと待つみたいに。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "忙しく回り続ける待ち方は、処理を占有してしまう。"
+          - "ぐるぐる回り続ける待ち方だと、処理を占有してしまうんです。"
           - span: {text: "非同期の処理", style: keyword}
           - "は、"
           - span: {text: "Promise", style: keyword}
-          - "で完了や結果を知らせよう。"
+          - "で完了や結果を知らせましょう。"
         figure:
           asset: figure_extension_authoring_async
           alt: "待つ処理を作るの説明図"
@@ -82,47 +82,47 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: Promiseを返すと、そのブロックを呼んだスクリプトが結果を待てるんだね。
+        text: "Promiseを返しとけば、ブロックを呼んだスクリプトが、結果が来るまで待っててくれるの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: そう。他のスクリプトまで全部止める待ち方とは違う。サンプルには、少し待ってあいさつを返すブロックもあるよ。
+        text: "はい。他のスクリプトまで全部止める待ち方とは違います。ちなみに、サンプルには少し待ってあいさつを返すブロックもありますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: 待ち時間の入力を、とんでもなく大きくしたら？
+        text: "じゃあさ、待ち時間にとんでもなく大きい数を入れたらどうなる？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: 扱う範囲を決めよう。今回の例は0〜2秒に収める。実際のアプリなら、要求や外部処理の性質に合わせて考える。
+        text: "扱う範囲を決めておきましょう。今回の例は0〜2秒に収めます。実際のアプリなら、要求や外部処理の性質に合わせて考えてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 通信に失敗したら、ずっと黙って待たせるのは困るね。
+        text: "通信に失敗したら、ずーっと黙って待たされるの？ それはやだなあ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 失敗時に返す値や通知、タイムアウトなどを設計する。成功したふりをしないことが大切だよ。
+        text: "ですから、失敗時に返す値や通知、タイムアウトなどを設計します。大切なのは、成功したふりをしないことです。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: 停止ボタンを押したら、外部で始めた仕事も必ず止まる？
+        text: "停止ボタンを押したら、外で始めた仕事もぜんぶ止まる？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: Promise自体に一律の中止機能はない。止められる仕組みや後始末が必要か、利用するAPIと実行環境に合わせて設計しよう。
+        text: "Promise自体に一律の中止機能はないんです。中止にはAbortControllerという別の道具があって……あ、止める仕組みや後始末が必要か、利用するAPIと実行環境に合わせて設計しましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「待つ処理を作る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "長くなるとこだった。「待つ処理を作る」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -136,17 +136,17 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: greetLaterは秒数を数値化し、0から2秒の範囲に収めてからPromiseを返す、とコードから確認しよう。
+        text: "コードのgreetLaterを見てください。秒数を数値化し、0から2秒の範囲に収めてからPromiseを返しています。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: 拡張の待つブロックへ1秒とモコを入れ、結果を「言う」で表示するね。約1秒後にモコさんとなることを確認する。
+        text: "拡張の待つブロックに1秒とモコを入れて、「言う」で出してみる。……1秒くらい待ったら、モコさんって出た！"
         figure:
           asset: result_async_practice_1
           alt: "「1秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。実行した直後の星は何も言わず、約1秒後に「モコさん」と言う。"
@@ -155,7 +155,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 0、負の値、2より大きな値も試そう。負の値は0秒、大きな値は2秒までに制限され、無制限に長く待たない。
+        text: "0、負の値、2より大きな値も試してみてください。負の値は0秒、大きな値は2秒までに制限されるので、無制限に長く待つことはありません。"
         figure:
           asset: result_async_practice_2
           alt: "「5秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。約1.5秒後はまだ何も言わず、2秒を過ぎると「モコさん」と言う。"
@@ -164,7 +164,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 停止ボタンを押す場合と、結果まで待つ場合を分けて観察するね。この例のsetTimeout自体には取消処理がないので、中断できるネット通信の完成例とは扱わない。
+        text: "停止を押したときと、最後まで待ったとき、別々に見るね。このsetTimeoutには取消処理がないんだ。じゃあ、途中でやめられるネット通信の完成例にはならないね。"
         waitFor: advance
     - goto: more
   more:
@@ -178,35 +178,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          非同期処理の完了を知らせるには？
+          非同期処理の完了を知らせるには、どちらがよいでしょうか？
           A：無限ループで処理を占有する
           B：Promiseを返して結果や失敗を扱う
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。完了の通知と失敗時の方針を用意しよう。停止やタイムアウト、後始末は別に設計が必要になる場合があるよ。
+        text: "答えはBです。完了の通知と、失敗時の方針を用意しましょう。停止やタイムアウト、後始末は、別に設計が必要になる場合がありますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 待ち時間は正確な時計の保証ではない。負荷などで結果が遅れる場合がある。
+        text: "念のため、待ち時間は正確な時計の保証ではありません。負荷などで結果が遅れる場合があります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 外部通信を追加する場合は許可・失敗・タイムアウト・取消・古い結果の無視を別に設計する。教材の短いタイマーだけではそこまで扱っていない。
+        text: "外部通信をつけるなら、許可、失敗、タイムアウト、取消、古い結果の無視を別に設計するんだね。この短いタイマーだけじゃ、そこまでやってないもんね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          Promiseで非同期処理の完了を伝える
-          失敗・入力範囲・時間の上限を考える
-          中止と後始末を別に検討する
+          ぼくも動かして確かめるね。
+          非同期処理が終わったら、Promiseでお知らせ
+          失敗したとき、入力範囲、時間の上限も考えとく
+          中止と後始末は、また別の話！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

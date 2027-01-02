@@ -60,5 +60,5 @@ strings:
     en: This is comparison code that checks the expected values with standard blocks. It does not load the JavaScript extension by itself. Open greeting-extension.js from the links, read it, load it, and compare the reporter it adds.
 lines:
   prepare:
-    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
-    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。
+    en: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.

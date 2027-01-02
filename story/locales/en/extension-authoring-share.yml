@@ -11,28 +11,28 @@ strings:
     en: Use the search box to look for existing blocks. It's a good habit to check whether something already does the job before you make a new extension.
 lines:
   want:
-    ja: 自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。「最新版はこれ」って言ったファイルが三つあったんだ。
-    en: I gave someone an example that worked on my PC, and they didn't know which version to open. I had three files, and I'd called every one of them "the latest".
+    ja: ぼくのPCで動いた例を渡したら、どの版を開けばいいのって聞かれた。「最新版はこれ」ってファイル、三つあったんだよね。
+    en: I gave someone an example that worked on my PC, and they asked which version to open. I had three files, all called "the latest".
   clarify:
-    ja: 使うEditor、拡張ファイル、試す入力と結果を一緒に案内したいのかな？
-    en: So you want to tell them which editor to use, which extension file, and which inputs and results to try, all together?
+    ja: よくあることです。使うEditor、拡張ファイル、試す入力と結果を、一緒に案内したいということでしょうか？
+    en: That happens a lot. So you want to tell them which editor to use, which extension file, and which inputs and results to try, all together?
   answer:
-    ja: そう。必要のない権限まで要求しないことも確認したい。
-    en: Yes. I also want to be sure that I'm not asking for permissions it doesn't need.
+    ja: そう。あと、いらない権限までくださいって言ってないかも見たい。
+    en: Yeah. And I want to see that I'm not asking for permissions it doesn't need.
   capability:
-    ja: 拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。
-    en: You can sort out the version, permissions and checks of an extension, and share it so that others can check it again.
+    ja: すばらしい心がけです。拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せるようになりましょう。
+    en: That is a wonderful attitude. Let us learn to sort out the version, permissions and checks of an extension, and share it so that others can check it again.
   feature-0:
-    ja: 動いた！ じゃあ、よく分からない設定も全部オンで配ろう！
-    en: It works! I'll hand it out with all the settings on, even the ones I don't understand!
+    ja: 動いた！ よく分かんない設定もあるけど、調べるのめんどくさいから全部オンで配ろう！
+    en: It works! There are settings I don't get, but looking them up is a pain. I'll just turn them all on and hand it out!
   feature-1:
-    ja: 必要な権限と対応環境を説明してからだよ。単純な文字列処理の例では、sandboxを外す必要はない。
+    ja: その前に、必要な権限と対応環境を説明しましょう。単純な文字列処理の例では、sandboxを外す必要はありませんよ。
     en:
-      - "Only after explaining "
+      - "Before that, please explain "
       - span:
           text: the permissions it needs and where it works
           style: keyword
-      - ". An example that just handles text doesn't need to leave the "
+      - ". An example that just handles text does not need to leave the "
       - span:
           text: sandbox
           style: keyword
@@ -45,75 +45,75 @@ lines:
         ja: 試す・配る
         en: Try it out and share it
   feature-2:
-    ja: sandboxなしなら、なんでも速くなるから正義？
-    en: Everything gets faster without the sandbox, so isn't that always better?
+    ja: でも、sandboxなしなら、なんでも速くなるんでしょ？ なら外したほうがよくない？
+    en: But everything gets faster without the sandbox, right? So isn't it better to take it off?
   feature-3:
-    ja: できることと影響範囲が広がる。必要なAPIのためかを判断し、信頼するコードだけで使おう。
-    en: It widens what the code can do, and what it can affect. Decide whether you need it for a certain API, and use it only with code you trust.
+    ja: 外すと、できることと影響範囲が広がります。必要なAPIのためかを判断し、信頼するコードだけで使ってください。
+    en: Without it, the code can do more and also affect more. Please decide whether you need it for a certain API, and use it only with code you trust.
   feature-4:
-    ja: この教材のGuideや紙芝居runtimeの権限と、ぼくの練習拡張の権限も、別の話だね。
-    en: The permissions for this lesson's guide and kamishibai runtime are a different matter from those of my practice extension.
+    ja: この教材のGuideとか紙芝居runtimeも、権限を使ってるよね。ぼくの練習拡張のとは、別の話？
+    en: This lesson's guide and kamishibai runtime use permissions too, right? Is that a different matter from my practice extension?
   feature-5:
-    ja: そう。例はネット通信もファイル操作も行わない。まず「モコ」「空欄」「123」で結果を確認してみよう。
-    en: Right. The example doesn't use the network or files. Start by checking the results for "Moko", an empty slot and "123".
+    ja: はい、別の話です。例はネット通信もファイル操作も行いません。まず「モコ」「空欄」「123」で結果を確認してみましょう。
+    en: Yes, it is a different matter. The example does not use the network or files. Please start by checking the results for "Moko", an empty slot and "123".
   feature-6:
-    ja: 公開後にopcodeや引数名を変えたら、見た目が似ていても古い作品が動かなくなるかも。
-    en: If I change an opcode or argument name after release, old projects might stop working, even if the block looks the same.
+    ja: 配ったあとでopcodeとか引数名を変えたら、どうなる？ 見た目は同じでも、古い作品が動かなくなっちゃう？
+    en: What if I change an opcode or argument name after release? Could old projects stop working, even if the block looks the same?
   feature-7:
-    ja: 互換性の変更を説明し、版と配布元を記録しよう。対応するエディタでの実動作も確かめるんだ。
-    en: Explain changes that affect compatibility, and record the version and where it came from. Check that it really runs in the editors you support, too.
+    ja: その心配があります。互換性の変更を説明し、版と配布元を記録しましょう。対応するエディタでの実動作も確かめてくださいね。
+    en: That can happen. Please explain changes that affect compatibility, and record the version and where it came from. Please also check that it really runs in the editors you support.
   feature-8:
-    ja: ソース、使い方、ライセンス、試した環境を添えれば、使う人も判断しやすいね。
-    en: If I include the source, how to use it, the license and where I tried it, it's easier for people to decide.
+    ja: ソースと、使い方と、ライセンスと、試した環境をつけとく。お菓子の袋の裏みたいなやつだ！ あれがあると、安心して選べるもんね。
+    en: I'll add the source, how to use it, the license and where I tried it. Like the back of a snack bag! It helps people decide.
   feature-9:
-    ja: 完成例を読んで、自分の小さな一個を考えてみよう。入力・結果・影響を説明できるブロックから始めよう！
-    en: Read the finished example and think of one small block of your own. Start with a block whose input, result and effects you can explain!
+    ja: よいたとえですね。では、完成例を読んで、ご自分の小さな一個を考えてみましょう。入力・結果・影響を説明できるブロックから始めてください。
+    en: That is a good example. Now please read the finished example and think of one small block of your own. Please start with a block whose input, result and effects you can explain.
   how:
-    ja: 「試す・配る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Try it out and share it" for myself. What do I use, and what should I check?
+    ja: 「試す・配る」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Try it out and share it", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しよう。例は外部通信やファイル操作を行わない。
-    en: Decide which version of the JavaScript to share, and explain the id, the opcodes, the environment it needs and how to load it. The example doesn't use the network or files.
+    ja: 配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しましょう。念のため、例は外部通信やファイル操作を行わないことも書き添えてください。
+    en: Please decide which version of the JavaScript to share, and explain the id, the opcodes, the environment it needs and how to load it. To be safe, please also mention that the example does not use the network or files.
   practice-1:
-    ja: モコ・空欄・123の期待値、カウンターのリセット、待ち時間0〜2秒の確認を実際の拡張で行うね。標準の比較例だけで済ませない。
-    en: I'll check the expected values for Moko, empty and 123, the counter reset, and waiting times from 0 to 2 seconds with the real extension. I won't stop at the standard comparison example.
+    ja: モコ・空欄・123の期待値と、カウンターのリセットと、待ち時間0〜2秒。標準の比較例だけで済ませたいけど……本物の拡張でやるね。
+    en: The expected values for Moko, empty and 123, the counter reset, and waiting times from 0 to 2 seconds. I'd love to stop at the standard comparison example, but... I'll do it with the real extension.
   practice-2:
-    ja: 新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認しよう。更新時は既存作品との互換性も確認する。
-    en: Load the same file into a newly opened practice project, and check the blocks and results again. When you update it, check that existing projects still work too.
+    ja: ありがとうございます。新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認してください。更新時は、既存作品との互換性も確認しましょう。
+    en: Thank you. Please load the same file into a newly opened practice project, and check the blocks and results again. When you update it, please check that existing projects still work too.
   practice-3:
-    ja: 配布物には出典・ライセンス・既知の制限・未確認の環境を記すね。公開する前に、秘密情報や不要なURLが入っていないかコードを見直す。
-    en: In what I share, I'll write the source, license, known limits and environments I haven't checked. Before publishing, I'll go through the code to make sure there's no secret information or unneeded URL in it.
+    ja: 出典、ライセンス、分かってる制限、まだ試してない環境も書いとくね。公開する前に、秘密情報やいらないURLが入ってないか、コードも見直す。
+    en: I'll write down the source, license, known limits and environments I haven't checked. And before publishing, I'll go through the code to make sure there's no secret information or unneeded URL in it.
   question:
     ja: |-
-      単純なあいさつ拡張を試すなら？
+      単純なあいさつ拡張を試すなら、どちらでしょうか？
       A：sandboxを外さず、練習作品で確認
       B：理由を調べず、すべての権限を許可
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       How should you try a simple greeting extension?
       A: Keep the sandbox on, and check it in a practice project
       B: Allow every permission without looking into why
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。必要な権限から始めよう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすいね。
-    en: A. Start with just the permissions you need. If you also record where you tried it, how to use it, the version and where it came from, it's easier for users to decide.
+    ja: 答えはAです。必要な権限から始めましょう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすくなりますよ。
+    en: The answer is A. Please start with just the permissions you need. If you also record where you tried it, how to use it, the version and where it came from, it is easier for users to decide.
   caution-0:
-    ja: Guideや紙芝居runtimeの権限と、今作る拡張の権限は別々に確認する。教材で使っているから同じ権限が必要とは限らない。
-    en: Check the permissions of the guide and the kamishibai runtime separately from those of the extension you're making. Yours doesn't need the same ones just because the lesson uses them.
+    ja: Guideや紙芝居runtimeの権限と、今作る拡張の権限は、別々に確認してください。教材で使っているから同じ権限が必要、とは限りません。
+    en: Please check the permissions of the guide and the kamishibai runtime separately from those of the extension you are making. Yours does not need the same ones just because the lesson uses them.
   caution-1:
-    ja: 拡張URLから後日違うコードが届く場合がある。共有する版と入手元を明確にし、変更内容を確認できるようにする。
-    en: An extension URL may give you different code at a later date. I'll make it clear which version I share and where to get it, so that people can check what changed.
+    ja: 拡張URLって、あとで違うコードが届くこともあるの？ じゃあ、どの版をどこからもらうか、はっきり書く。何が変わったかも見られるようにしとく。
+    en: An extension URL can give you different code later? Then I'll say clearly which version it is and where to get it, and make it possible to check what changed.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      必要な権限を理解して選ぶ
-      入力と境界、対応環境をテストする
-      互換性・版・使い方・ライセンスを伝える
+      ぼくも動かして確かめるね。
+      権限は、なんのためか分かってから、いるものだけ選ぶ
+      入力と境界と対応環境をテスト
+      互換性・版・使い方・ライセンスも一緒に伝える！
     en: |-
-      I'll check for myself what I used and what happened.
-      Choose the permissions you need, knowing what they do.
+      I'll run it and check for myself.
+      Know what each permission is for, and choose only the ones I need.
       Test inputs, boundaries and supported environments.
-      Tell people about compatibility, version, usage and license.
+      Tell people about compatibility, version, usage and license, too!
 figures:
   figures/share.svg:
     - ja: 試す・配る

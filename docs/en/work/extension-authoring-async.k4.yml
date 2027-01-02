@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I wrote some code that waits, and started to wonder when the result comes back, and what's left behind if I stop it. It's like waiting for someone who said "just a moment" and never came back.
+        text: I wrote some code that waits. But when does the result come back? And what's left behind if I stop it? It's like being told "just a moment", and then the snack never comes.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to look separately at other scripts running during the wait, and at cleaning up the timer?
+        text: That would make anyone restless. So you want to look separately at other scripts running during the wait, and at cleaning up the timer?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to know what this short example guarantees, and what it doesn't do yet.
+        text: Yeah. How far can I count on this short example? And which parts aren't done yet?
         waitFor: advance
     - goto: feature
   feature:
@@ -110,13 +110,13 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can check a result that comes back later through a Promise, the limits on waiting time, and what happens if it is interrupted.
+        text: "Then let us check these one by one: a result that comes back later through a Promise, the limits on waiting time, and what happens if it is interrupted."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: Something takes time? Just wait in a while loop until it's done!
+        text: Something takes time? Just go round and round in a while loop until it's done! Like staring at instant noodles.
         waitFor: advance
     - Pura.say:
         styles:
@@ -127,7 +127,7 @@ scenes:
           - span:
               text: asynchronous work
               style: keyword
-          - ", use a "
+          - ", please use a "
           - span:
               text: Promise
               style: keyword
@@ -141,37 +141,37 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: If I return a Promise, the script that called the block can wait for the result.
+        text: If I return a Promise, the script that called the block waits for the result for me?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: Right. It doesn't make every other script stop and wait. The sample also has a block that waits a little and then returns the greeting.
+        text: Yes. It does not make every other script stop and wait. By the way, the sample also has a block that waits a little and then returns the greeting.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: What if someone enters a ridiculously long waiting time?
+        text: Then what if someone enters a ridiculously long waiting time?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: Decide the range you accept. This example keeps it between 0 and 2 seconds. In a real app, base it on what you need and on how the outside work behaves.
+        text: Please decide the range you accept. This example keeps it between 0 and 2 seconds. In a real app, please base it on what you need and on how the outside work behaves.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: If a network request fails, it's not nice to keep people waiting in silence forever.
+        text: If a network request fails, do I just get left waiting in silence forever? I'd hate that.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: Design what to return on failure, how to report it, and a timeout. What matters is not to pretend that it worked.
+        text: That is why you design what to return on failure, how to report it, and a timeout. What matters is not to pretend that it worked.
         waitFor: advance
     - Moko.say:
         styles:
@@ -183,13 +183,13 @@ scenes:
         styles:
           - pura
         anchor: feature-9
-        text: A Promise has no built-in way to cancel. Think about whether you need a way to stop or clean up, and design it for the API and environment you use.
+        text: A Promise has no built-in way to cancel. There is a separate tool for that, called AbortController, and... oh, please think about whether you need a way to stop or clean up, and design it for the API and environment you use.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Make a block that waits" for myself. What do I use, and what should I check?
+        text: That was about to get long. I want to try "Make a block that waits", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -225,19 +225,19 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: "Read the code of greetLater: it turns the seconds into a number, keeps it between 0 and 2, and then returns a Promise."
+        text: Please read the code of greetLater. It turns the seconds into a number, keeps it between 0 and 2, and then returns a Promise.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: I'll put 1 second and Moko into the extension's waiting block, and show the result with "say". I'll check that it becomes Moko! after about 1 second.
+        text: I put 1 second and Moko into the extension's waiting block, and show the result with "say". ...After about 1 second, it said Moko!
         figure:
           asset: result_async_practice_1
           alt: The "after 1 seconds say hi to Moko" block is outlined in red. Right after it runs, the star says nothing. About 1 second later it says "Moko!".
@@ -247,7 +247,7 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Also try 0, a negative number and a number greater than 2. Negative numbers become 0 seconds and big ones are limited to 2, so it never waits forever.
+        text: Please also try 0, a negative number and a number greater than 2. Negative numbers become 0 seconds and big ones are limited to 2, so it never waits forever.
         figure:
           asset: result_async_practice_2
           alt: The "after 5 seconds say hi to Moko" block is outlined in red. After about 1.5 seconds the star still says nothing. After 2 seconds it says "Moko!".
@@ -257,7 +257,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll watch what happens when I press stop, and when I wait for the result. The setTimeout in this example can't be cancelled, so I won't treat it as a finished example of a network request you can interrupt.
+        text: I'll watch pressing stop and waiting to the end separately. This setTimeout can't be cancelled, huh? Then it's not a finished example of a network request you can interrupt.
         waitFor: advance
     - goto: more
   more:
@@ -296,25 +296,25 @@ scenes:
           How do you let it know that asynchronous work is done?
           A: Hold everything up in an endless loop
           B: Return a Promise, and handle the result or failure
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. Prepare a way to report completion, and a plan for failure. Stopping, timeouts and cleaning up may need a design of their own.
+        text: The answer is B. Please prepare a way to report completion, and a plan for failure. Stopping, timeouts and cleaning up may need a design of their own.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: The waiting time isn't an exact clock. The result can come late when the computer is busy, for example.
+        text: Please note that the waiting time is not an exact clock. The result can come late when the computer is busy, for example.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: If I add network access, I need to design permission, failure, timeouts, cancelling and ignoring old results separately. The short timer in this lesson doesn't cover all that.
+        text: If I add network access, I have to design permission, failure, timeouts, cancelling and ignoring old results separately. This short timer doesn't do all that.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -322,10 +322,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Report the end of asynchronous work with a Promise.
-          Think about failure, the input range and a time limit.
-          Consider cancelling and cleaning up separately.
+          I'll run it and check for myself.
+          When asynchronous work is done, a Promise tells you.
+          Think about failure, the input range and a time limit too.
+          Cancelling and cleaning up are separate matters!
         waitFor: advance
 bubbleStyles:
   pura:

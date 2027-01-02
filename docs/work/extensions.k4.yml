@@ -46,19 +46,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-first__want
-        text: 「モコさん」と返す自分のブロックを一つ作ってみたい。「モコさま」にしたい気持ちは、ぐっとこらえるよ。
+        text: 「モコさん」って返すブロックを、自分で一つ作ってみたい。ほんとは「モコさま」がいいけど、ぐっとこらえる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__clarify
-        text: まず表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたいのかな？
+        text: よくこらえました。表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたい、ということですね？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__answer
-        text: うん。標準ブロックと同じ結果になることを確認したい。
+        text: うん。標準ブロックで作ったのと、同じ結果になるか見たい。
         waitFor: advance
     - goto: extension-authoring-first__feature
   extension-authoring-first__feature:
@@ -87,24 +87,24 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-first__capability
-        text: 標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。
+        text: では、標準ブロックでの比較例と、JavaScriptで追加するブロックを、区別できるようになりましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__feature-0
-        text: 関数が分かったから、次はブロックを百個増やすぞ！
+        text: 関数はもう分かった！ 次はブロックを百個増やして、あとは全部やってもらうぞ！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__feature-1
         text:
-          - まず一個から。機能拡張は、エディタに
+          - 頼もしいですが、まず一個からにしましょう。機能拡張は、エディタに
           - span:
               text: 新しいブロックとその処理
               style: keyword
-          - を提供する仕組みだよ。
+          - を提供する仕組みです。
         figure:
           asset: figure_extension_authoring_first
           alt: ブロックを増やすの説明図
@@ -114,13 +114,13 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-first__feature-2
-        text: Scratchの「ブロック定義」を作るのと同じ？
+        text: Scratchの「ブロック定義」を作るのと同じ？ それなら楽ちんなんだけど。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__feature-3
-        text: 作品内の手順をまとめる定義ブロックとは違う。ここではTurboWarp互換のJavaScript拡張を作るんだ。
+        text: いいえ、別のものなんです。ブロック定義は、作品内の手順をまとめるものです。ここではTurboWarp互換のJavaScript拡張を作ります。
         waitFor: advance
     - Moko.say:
         styles:
@@ -132,37 +132,37 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-first__feature-5
-        text: 任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではないよ。Plusや対応するTurboWarp環境を使おう。
+        text: 残念ながら、任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではありません。Plusや、対応するTurboWarp環境を使ってください。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__feature-6
-        text: 題材は「名前にさんをつける」丸いブロック。小さくて、結果が分かりやすいね。
+        text: 作るのは「名前にさんをつける」丸いブロック。小さい！ これなら、うまくいったかすぐ分かるね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__feature-7
-        text: ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録する。この三つが入口だ。
+        text: ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録します。この三つが入口です。クラスが一つあれば足りるのが実に美しくて……はい、先へ進みますね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__feature-8
-        text: 完成例は教材のリンクから読めるよ。講座の会話を読むために、その例を読み込む必要はないんだ。
+        text: 完成例、教材のリンクから読めるじゃん。会話を読むだけなら、読み込まなくていいの？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__feature-9
-        text: 教材と開発例を分けてあるから、説明を読んでから、自分の練習用プロジェクトで試せるよ。
+        text: はい、必要ありません。教材と開発例は分けてあります。説明を読んでから、ご自分の練習用プロジェクトで試してくださいね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__how
-        text: 「ブロックを増やす」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: 「ブロックを増やす」、ぼくもやってみたい。どこを触って、何を見ればいいの？
         waitFor: advance
     - goto: extension-authoring-first__practice
   extension-authoring-first__practice:
@@ -192,7 +192,7 @@ scenes:
           - pura
         anchor: extension-authoring-first__prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。
         waitFor: advance
     - Pura.say:
         styles:
@@ -200,7 +200,7 @@ scenes:
         anchor: extension-authoring-first__practice-0
         point:
           block: key
-        text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
+        text: 講座用スプライトのGのかたまりをクリックしてください。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になります。
         figure:
           asset: result_first_practice_0
           alt: 「入力」と「さん」をつないで「比較用の結果」に入れるかたまりと、実行後の変数。入力はモコ、比較用の結果はモコさん。
@@ -210,19 +210,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-first__practice-1
-        text: JavaScript例を開き、getInfoの宣言とgreetの処理を読むね。ネット通信やファイル操作をしない例だよ。
+        text: 次はJavaScript例を開いて、getInfoの宣言とgreetの処理を読むね。ネット通信もファイル操作もしてない。よし！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__practice-2
-        text: 練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込もう。読み込み方法は利用しているEditorの機能ガイドで確認する。
+        text: 練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込んでください。読み込み方法は、利用しているEditorの機能ガイドで確認できます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__practice-3
-        text: 追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。
+        text: 「モコにあいさつ」ってブロックが増えた！ 「言う」に入れたら……「モコさん」。標準の比較例と同じだ！
         figure:
           asset: result_first_practice_3
           alt: 「モコにあいさつ」ブロックが「言う」の中に入り、赤い枠で囲まれている。ステージの星が「モコさん」と言っている。
@@ -256,28 +256,28 @@ scenes:
           - pura
         anchor: extension-authoring-first__question
         text: |-
-          この講座で作るものは？
+          この講座で作るものは、どちらでしょうか？
           A：標準Scratchへ必ず追加できるブロック
           B：対応環境向けのJavaScript機能拡張
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__explanation
-        text: B。TurboWarp互換のAPIを使った機能拡張だよ。標準Scratchサイトと、対応環境の違いを確認して使おう。
+        text: 答えはBです。TurboWarp互換のAPIを使った機能拡張です。標準Scratchサイトと、対応環境の違いを確認して使いましょう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__caution-0
-        text: この教材を開いても、教材のJavaScript例を信用・実行したことにはならない。読み込むコードと権限は別に確認する。
+        text: 念のため、この教材を開いても、教材のJavaScript例を信用・実行したことにはなりません。読み込むコードと権限は、別に確認してください。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__caution-1
-        text: 標準の比較コードが動くことは、JavaScript拡張が読み込めた証拠ではない。追加カテゴリと実際の結果の両方を見る。
+        text: 標準の比較コードが動いても、JavaScript拡張が読み込めた証拠にはならないんだ。追加カテゴリと、ほんとの結果、両方見とくね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -285,10 +285,10 @@ scenes:
           - moko
         anchor: extension-authoring-first__takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          定義ブロックと機能拡張は別の仕組み
-          対応するエディタとAPIを確認する
-          小さな一個から作り、動きを確かめる
+          ぼくも動かして確かめるね。
+          ブロック定義と機能拡張は、にてるけど別の仕組み
+          使えるエディタとAPIを見とく
+          百個はやめて、小さいのを一個。動かして確かめる！
         waitFor: advance
     - goto: extension-authoring-contract__motivation
   extension-authoring-contract__motivation:
@@ -317,19 +317,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-contract__want
-        text: ブロックの見た目は出たのに、クリックしても期待した処理が動かない。見た目は立派な自販機なのに、ボタンを押しても何も出てこないみたい。
+        text: ブロックの見た目は出たのに、クリックしても思ったように動かない。立派な自販機なのに、押してもジュースが出てこないみたい。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__clarify
-        text: 表示用の文と、内部で呼ぶメソッド名の対応を調べたいのかな？
+        text: それはがっかりしますね。表示用の文と、内部で呼ぶメソッド名がどう対応しているかを、調べてみたいのでしょうか？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__answer
-        text: そう。どの名前が一致していなければいけないか知りたい。
+        text: それ。どことどこの名前が同じじゃないとダメなの？
         waitFor: advance
     - goto: extension-authoring-contract__feature
   extension-authoring-contract__feature:
@@ -358,24 +358,24 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-contract__capability
-        text: 宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。
+        text: 宣言のopcode・引数名と、実装メソッドです。この二つが対応しているか、確かめ方をご案内しますね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-0
-        text: getInfoって「情報ください！」と大声で言う関数？
+        text: getInfoって、「情報ください！」って大声で言う関数？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-1
         text:
-          - エディタへブロックの説明を渡すメソッドだよ。
+          - 逆に、エディタへブロックの説明を渡すメソッドなんです。
           - span:
               text: 拡張のid、表示名、ブロック一覧
               style: keyword
-          - などを返すんだ。
+          - などを返しますよ。
         figure:
           asset: figure_extension_authoring_contract
           alt: 見た目と処理の説明図
@@ -385,55 +385,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-2
-        text: 表示名は変えられるけど、idは作品の識別に使うんだね。
+        text: 表示名とidって、どう違うの？ 表示名なら、あとで変えてもいい？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-3
-        text: そう。英数字の適切なidを選び、他の拡張と衝突させない。公開後に変えると既存作品との関係が変わり得るよ。
+        text: 表示名は変えられますが、idは作品の識別に使います。英数字の適切なidを選び、他の拡張と衝突させないでください。公開後に変えると、既存作品との関係が変わり得ますよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-4
-        text: opcodeがgreetなら、実装もgreet(args)。名前がつながっている！
+        text: opcodeがgreetで、実装もgreet(args)。あ、同じ名前！ ここでつながってるんだ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-5
-        text: 見た目のtextと、内部の識別子opcodeは別。翻訳で表示文を変えても、内部の約束は保つとよいね。
+        text: よく見つけました。見た目のtextと、内部の識別子opcodeは別のものです。翻訳で表示文を変えても、内部の約束は保つとよいですよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-6
-        text: ブロックの形は全部丸にする？
+        text: ブロックの形は、ぜんぶ丸でいい？ おだんごみたいでかわいいし。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-7
-        text: 値を返すreporter、真偽を返すboolean、動作するcommandなど、使う側が期待する役割に合わせよう。
+        text: かわいいのですが、使う側が期待する役割に合わせましょう。値を返すのはreporter、真偽を返すのはboolean、動作するのはcommandです。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-8
-        text: 最後にScratch.extensions.registerで登録すると、エディタに見つけてもらえるんだ。
+        text: で、最後にScratch.extensions.registerで登録。これをやらないと、エディタに見つけてもらえないんだね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-9
-        text: 宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さな状態で確認しよう。
+        text: はい。エディタはgetInfoの返り値からパレットを組み立てていて……こほん。宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さいうちに確認しましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__how
-        text: 「見た目と処理」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: 「見た目と処理」、ぼくもやってみたい。どこを触って、何を見ればいいの？
         waitFor: advance
     - goto: extension-authoring-contract__practice
   extension-authoring-contract__practice:
@@ -463,25 +463,25 @@ scenes:
           - pura
         anchor: extension-authoring-contract__prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__practice-0
-        text: 例のgetInfoでidがpuramokolesson、最初のopcodeがgreetであることを確認しよう。表示文のNAMEとargumentsのNAMEも照合する。
+        text: 例のgetInfoで、idがpuramokolesson、最初のopcodeがgreetであることを確認してください。表示文のNAMEと、argumentsのNAMEも照合しましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__practice-1
-        text: 同じクラスのgreet(args)を見つけるね。args.NAMEを文字列に変えて「さん」をつなぎ、returnしている。
+        text: 同じクラスのgreet(args)は……あった！ args.NAMEを文字列に変えて、「さん」をくっつけて、returnしてる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__practice-2
-        text: 読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。
+        text: では、読み込んだあいさつブロックに「プラ」を入れて、結果が「プラさん」になることを確認してください。わたしの名前です、少し照れますね。
         figure:
           asset: result_contract_practice_2
           alt: 「プラにあいさつ」ブロックが赤い枠で囲まれている。ステージの星が「プラさん」と言っている。
@@ -491,7 +491,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-contract__practice-3
-        text: 表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。
+        text: 自分の作業コピーで表示文を変えたら、決まった手順で読み直して更新するね。見た目だけ変えたのか、opcodeや入力の契約まで変えたのか、分けて見とく。
         waitFor: advance
     - goto: extension-authoring-contract__more
   extension-authoring-contract__more:
@@ -521,28 +521,28 @@ scenes:
           - pura
         anchor: extension-authoring-contract__question
         text: |-
-          opcodeがgreetのブロックの処理は？
+          opcodeがgreetのブロックの処理について、正しいのはどちらでしょうか？
           A：対応するgreetメソッドに書く
           B：表示名と同じ文章のファイルを作ればよい
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__explanation
-        text: A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。
+        text: 答えはAです。opcodeと処理メソッドを対応させます。表示する文と内部の識別子は、役割を分けて考えましょう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__caution-0
-        text: 表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。
+        text: 大事なことなので、もう一度。表示文、opcode、拡張idは役割が違います。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がありますよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__caution-1
-        text: ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。
+        text: 直したのに変わらない！ ってときは、ブラウザーが古い拡張を持ったままかも。変えたファイルと、ほんとに読み込んだ版を見比べるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -550,10 +550,10 @@ scenes:
           - moko
         anchor: extension-authoring-contract__takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          getInfoはブロックの説明を返す
-          opcodeと処理メソッドを対応させる
-          表示文と内部の識別子を区別する
+          ぼくも動かして確かめるね。
+          getInfoは、ブロックの説明を返す係
+          opcodeと処理メソッドは、名前でつながってる
+          見える文と、中の識別子は別もの！
         waitFor: advance
     - goto: extension-authoring-arguments__motivation
   extension-authoring-arguments__motivation:
@@ -582,19 +582,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-arguments__want
-        text: 入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。空っぽの箱を渡されたら、ぼくだって困っちゃう。
+        text: 入力欄が空のときとか、123を入れたときとか、結果を決めてなかった。お弁当箱を開けたら空っぽ、みたいな。ぼくなら泣く。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__clarify
-        text: 文字列として扱う約束と、許す入力の範囲を先に決めたいのかな？
+        text: それは困りますね。文字列として扱う約束と、許す入力の範囲を、先に決めておきたいということでしょうか？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__answer
-        text: うん。三つの入力で同じ規則を使えているか確かめたい。
+        text: うん。三つ入れてみて、どれも同じ規則になってるか確かめたい。
         waitFor: advance
     - goto: extension-authoring-arguments__feature
   extension-authoring-arguments__feature:
@@ -623,20 +623,20 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-arguments__capability
-        text: 文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。
+        text: 分かりました。文字列・空欄・数値を入れたとき、変換後にどんな結果になるのかを、具体的に確認していきましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-0
-        text: "[NAME]って書けば、ぼくの名前を自動で知ってくれる？"
+        text: "[NAME]って書いとけば、ぼくの名前を勝手に入れてくれる？ 打つのめんどくさい。"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-1
         text:
-          - そこは入力の置き場所。
+          - そこは入力の置き場所なんです。
           - span:
               text: arguments
               style: keyword
@@ -644,7 +644,7 @@ scenes:
           - span:
               text: args.NAME
               style: keyword
-          - で受け取るよ。
+          - で受け取りますよ。
         figure:
           asset: figure_extension_authoring_arguments
           alt: 入力と結果の説明図
@@ -654,55 +654,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-2
-        text: 初期値は「モコ」。そこへ「プラ」を入れれば「プラさん」が返るね。
+        text: あ、初期値が「モコ」になってる！ じゃあ「プラ」に変えたら、「プラさん」が返ってくるんだ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-3
-        text: reporterの結果はreturnで返す。consoleへのログや、画面へセリフを出すこととは違う働きだよ。
+        text: はい。reporterの結果はreturnで返します。ちなみに、consoleへのログや、画面へセリフを出すこととは違う働きですよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-4
-        text: 入力型を文字列に指定したから、絶対に文字しか来ないよね？
+        text: 入力型は文字列にしたよ。もう絶対、文字しか来ないよね？ 安心して寝ていい？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-5
-        text: 型の指定は入力欄の形などの目安で、実行時の値を保証しない。必要な型へ変換して扱おう。
+        text: 寝るのは少し待ってください。型の指定は入力欄の形などの目安で、実行時の値は保証しません。必要な型へ変換して扱いましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-6
-        text: 今回はScratch.Cast.toStringを使う。数値が入っても、文字としてつなげられるね。
+        text: Scratch.Cast.toStringってやつに通すんだ。数値が来ても、文字になってつながる。便利！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-7
-        text: 数値ならtoNumberなど、意図に合った変換を選ぼう。空欄や想定外の入力をどう扱うかも仕様にするんだ。
+        text: 数値ならtoNumberなど、意図に合った変換を選びます。JavaScriptは足し算と文字の連結が同じ+なので、型しだいで……失礼、空欄や想定外の入力をどう扱うかも仕様にしましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-8
-        text: 「モコ」、空文字、123。別々の入力で、期待した結果と比べてみよう。
+        text: 「モコ」と、空文字と、123。ひとつずつ入れて、思ったとおりになるか食べ比べ……じゃなくて、見比べる！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-9
-        text: 一般の関数講座で扱った入力・結果・契約が、拡張ブロックの設計にもつながるね。
+        text: よい比べ方です。一般の関数講座で扱った入力・結果・契約が、拡張ブロックの設計にもつながるんですよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__how
-        text: 「入力と結果」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: 「入力と結果」、ぼくもやってみたい。どこを触って、何を見ればいいの？
         waitFor: advance
     - goto: extension-authoring-arguments__practice
   extension-authoring-arguments__practice:
@@ -732,13 +732,13 @@ scenes:
           - pura
         anchor: extension-authoring-arguments__prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__practice-0
-        text: この例の約束を「入力を文字列にして、その後ろへ『さん』を付ける」と読む。期待値はモコさん、さん、123さんだよ。
+        text: この例の約束は「入力を文字列にして、その後ろへ『さん』を付ける」と読みます。期待値は、モコさん、さん、123さんです。
         waitFor: advance
     - Moko.say:
         styles:
@@ -746,7 +746,7 @@ scenes:
         anchor: extension-authoring-arguments__practice-1
         point:
           block: key
-        text: 比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。
+        text: 比較用スプライトの入力を、モコ・空欄・123の順に変えて、毎回Gを実行。出てきた比較用の結果も、ちゃんとメモしたよ。
         figure:
           asset: result_arguments_practice_1
           alt: 入力がモコのとき比較用の結果はモコさん。入力が空欄のとき、さん。入力が123のとき、123さん。
@@ -756,13 +756,13 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-arguments__practice-2
-        text: 実際の拡張ブロックでも同じ三つの入力を試し、決めた期待値と照合しよう。
+        text: ありがとうございます。実際の拡張ブロックでも同じ三つの入力を試し、決めた期待値と照合してください。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__practice-3
-        text: もし数値の計算をする拡張なら、数値変換・範囲・不正な入力を別に設計するね。文字列の例の動きをそのまま一般化しない。
+        text: 数値を計算する拡張だったら、数値変換と範囲と、変な入力のときを別に考えるんだね。文字列の例がこうだから計算も同じ、とは思わないでおく。
         waitFor: advance
     - goto: extension-authoring-arguments__more
   extension-authoring-arguments__more:
@@ -792,28 +792,28 @@ scenes:
           - pura
         anchor: extension-authoring-arguments__question
         text: |-
-          宣言した入力型について正しいのは？
+          宣言した入力型について正しいのは、どちらでしょうか？
           A：実行時の値の型を常に保証する
           B：必要に応じて実装で型を変換する
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__explanation
-        text: B。別の形の値が届くことも考え、処理に必要な型へ変換しよう。初期値と実際の入力も区別してね。
+        text: 答えはBです。別の形の値が届くことも考え、処理に必要な型へ変換しましょう。初期値と実際の入力も区別してくださいね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__caution-0
-        text: 見た目が数字でも文字列の用途がある。この例では123を計算せず、文字として扱う。
+        text: 見た目が数字でも、文字列として使うことがあります。念のため、この例では123を計算せず、文字として扱います。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__caution-1
-        text: 入力の宣言だけで処理が正しくなるわけではない。実装側の変換と範囲チェックを読む。
+        text: 入力を宣言したら終わり、じゃないんだ。中身のほうで変換してるか、範囲を見てるか、コードも読んどくね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -821,10 +821,10 @@ scenes:
           - moko
         anchor: extension-authoring-arguments__takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          引数名を宣言・表示・実装で一致させる
-          結果はreturnで呼ぶ側へ返す
-          入力を必要な型へ変換して扱う
+          ぼくも動かして確かめるね。
+          引数名は、宣言・表示・実装でぜんぶ同じにする
+          結果はreturnで、呼んだほうへ返す
+          来た入力は、使いたい型に変えてから使う！
         waitFor: advance
     - goto: extension-authoring-state__motivation
   extension-authoring-state__motivation:
@@ -853,19 +853,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__want
-        text: 実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。数えるのは得意だけど、やめどきが分からない。
+        text: 実行した回数を覚えるブロックを作ったんだけど、いつゼロに戻るのか分かんなくなった。おかわりの回数なら、ちゃんと覚えてるのに。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__clarify
-        text: 拡張が持つ回数と、スプライトの変数を分けて理解したいのかな？
+        text: おかわりはさておき、拡張が持つ回数と、スプライトの変数を、分けて理解したいということでしょうか？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__answer
-        text: そう。読むだけの処理と、増やす処理と、初期化を分けたい。
+        text: そう。読むだけのと、増やすのと、最初に戻すの。ごちゃごちゃだから分けたい。
         waitFor: advance
     - goto: extension-authoring-state__feature
   extension-authoring-state__feature:
@@ -894,20 +894,20 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-state__capability
-        text: 状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。
+        text: 分かりました。状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比べながら見ていきましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__feature-0
-        text: 呼ぶたびに回数が増えるブロックを作ったよ。誰の回数かは、ひみつ！
+        text: 呼ぶたびに回数が増えるブロックを作ったよ。誰の回数かは……決めるのめんどくさいから、ひみつ！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-1
         text:
-          - そこを決めよう。
+          - ひみつにせず、決めておきましょう。
           - span:
               text: 拡張インスタンスのフィールド
               style: keyword
@@ -915,7 +915,7 @@ scenes:
           - span:
               text: 共有
               style: keyword
-          - され得るよ。
+          - され得ますよ。
         figure:
           asset: figure_extension_authoring_state
           alt: 拡張のフィールドthis.countの例。読み込むと0、呼ぶと1、緑の旗を押しても1のまま、もう一度呼ぶと2、作品を開き直すと0に戻る。リセットと保存は自分で設計する。
@@ -925,55 +925,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__feature-2
-        text: スプライトごとの点数のつもりでthis.countを使うと、混ざってしまうかも。
+        text: え、スプライトごとの点数のつもりでthis.countを使ったら、混ざっちゃうの？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-3
-        text: そう。作品全体、スプライト、呼び出し一回。誰に属するデータかを先に決めよう。
+        text: はい、その心配があります。作品全体、スプライト、呼び出し一回。誰に属するデータかを、先に決めましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__feature-4
-        text: 緑の旗を押せば、JavaScriptのフィールドも必ずゼロに戻る？
+        text: でも緑の旗を押せば、JavaScriptのフィールドも必ずゼロに戻るよね？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-5
-        text: 自動でそうなると決めつけない。初期化やリセットの動作を設計し、対応する環境で確かめる必要があるよ。
+        text: 自動でそうなるとは、決めつけないでください。初期化やリセットの動作を設計し、対応する環境で確かめる必要がありますよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__feature-6
-        text: 保存して開き直したら、フィールドの値も全部残る？
+        text: じゃあ、保存して開き直したら、フィールドの値も全部残る？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-7
-        text: ただのJavaScriptフィールドを、作品データの保存と同じだと思わないでね。永続化は別の約束になる。
+        text: ただのJavaScriptフィールドと、作品データの保存は別のものです。フィールドはメモリー上の値にすぎず……つまり、残すこと（永続化）は別の約束になります。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__feature-8
-        text: 今回のあいさつブロックは、入力から結果を作るだけ。共有状態を持たなくて済むね。
+        text: あいさつブロックは、入れたものから結果を作るだけだよね。共有状態、いらないじゃん。楽ちん！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-9
-        text: 必要になるまで増やさないのも設計だよ。状態を持つなら、所有者・初期値・寿命・保存を説明できるようにしよう。
+        text: はい、必要になるまで増やさないのも設計です。状態を持つなら、所有者・初期値・寿命・保存を説明できるようにしましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__how
-        text: 「状態を持つなら」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: 「状態を持つなら」、ぼくもやってみたい。どこを触って、何を見ればいいの？
         waitFor: advance
     - goto: extension-authoring-state__practice
   extension-authoring-state__practice:
@@ -1003,7 +1003,7 @@ scenes:
           - pura
         anchor: extension-authoring-state__prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1011,7 +1011,7 @@ scenes:
         anchor: extension-authoring-state__practice-0
         point:
           block: reset
-        text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
+        text: 標準の比較用スプライトで、Rを実行してからCを二回実行し、「試した回数」が2になることを確認してください。ちなみに、これはそのスプライト専用の変数です。
         figure:
           asset: result_state_practice_0
           alt: Rの直後は試した回数が0。Cを二回実行した後は2。
@@ -1021,13 +1021,13 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__practice-1
-        text: JavaScript例のconstructor、nextCount、readCount、resetCountを読むね。countはこの拡張インスタンスが持ち、同じインスタンスのブロックから共有される。
+        text: JavaScript例のconstructor、nextCount、readCount、resetCountを読んだよ。countはこの拡張インスタンスのもので、同じインスタンスのブロックみんなで使ってる。大皿料理だ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__practice-2
-        text: 実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。
+        text: はい、みんなで一皿です。では実際の拡張のリセットを実行し、増やして返すブロックを二回試してください。結果が1、2となり、読むだけのブロックでは増えないことを確かめましょう。
         figure:
           asset: result_state_practice_2
           alt: Rに「あいさつの回数を0にする」、Cに「あいさつの回数を1増やして返す」、Gに「あいさつの回数」を入れた三つのかたまり。結果は、増やすたびに1、2となり、読んだときは2のまま。
@@ -1037,7 +1037,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__practice-3
-        text: 最後にリセットして0を読むね。greetは同じ入力なら同じ文字列を返す処理で、カウンターを増やす処理とは別だと説明しよう。
+        text: 最後にリセットして読んだら、0！ greetは同じものを入れたら、いつも同じ文字列。カウンターを増やすやつとは違うんだね。
         waitFor: advance
     - goto: extension-authoring-state__more
   extension-authoring-state__more:
@@ -1067,28 +1067,28 @@ scenes:
           - pura
         anchor: extension-authoring-state__question
         text: |-
-          this.countのようなフィールドは？
+          this.countのようなフィールドについて、正しいのはどちらでしょうか？
           A：所有範囲とリセット・保存を設計する
           B：必ずスプライト別に保存される
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__explanation
-        text: A。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しよう。自動で作品変数になるわけではないよ。
+        text: 答えはAです。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しましょう。自動で作品変数になるわけではありませんよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__caution-0
-        text: この例はcountを作品の保存データへ書き出さない。SB3の保存や緑の旗で自動的に保存・初期化されるとは考えない。
+        text: この例は、countを作品の保存データへ書き出しません。念のため、SB3の保存や緑の旗で自動的に保存・初期化されるとは考えないでください。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__caution-1
-        text: 同じ値を何度読むかが結果を変える処理は、モニター表示や繰り返し評価にも注意する。読むだけのreadCountと変更するnextCountを使い分ける。
+        text: 読むだけで数が変わったら、モニター表示や繰り返し評価のたびに増えちゃうかも。だから見るだけならreadCount、変えるならnextCountだね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1096,10 +1096,10 @@ scenes:
           - moko
         anchor: extension-authoring-state__takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          状態の所有範囲を決める
-          初期化とリセットの動作を設計する
-          作品の保存とJSフィールドを混同しない
+          ぼくも動かして確かめるね。
+          この状態は誰のもの？ を先に決める
+          初期化とリセットで何が起きるかも決めとく
+          作品を保存しても、JSフィールドは別もの！
         waitFor: advance
     - goto: extension-authoring-async__motivation
   extension-authoring-async__motivation:
@@ -1128,19 +1128,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-async__want
-        text: 待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。「ちょっと待ってて」って言われたまま、帰ってこない人を待つ気分。
+        text: 待つ処理を書いたけど、結果っていつ戻るの？ 止めたら何が残るの？ 「ちょっと待ってて」って言ったきり、おやつが出てこない気分。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__clarify
-        text: 待機中にほかの処理が動くことと、タイマーの後片付けを分けたいのかな？
+        text: それは落ち着きませんね。待機中にほかの処理が動くことと、タイマーの後片付けを、分けて考えたいのでしょうか？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__answer
-        text: うん。この短い例が保証することと、まだ実装していないことを知りたい。
+        text: うん。この短い例で、どこまで当てにしていいの？ まだ作ってないとこも知りたい。
         waitFor: advance
     - goto: extension-authoring-async__feature
   extension-authoring-async__feature:
@@ -1169,20 +1169,20 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-async__capability
-        text: Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。
+        text: では、Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を、一つずつ確認していきましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__feature-0
-        text: 時間のかかる処理？ 完了するまで、whileでずっと待てばいい！
+        text: 時間のかかる処理？ 終わるまで、whileでぐるぐる待てばいいじゃん！ カップ麺の前でじーっと待つみたいに。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__feature-1
         text:
-          - 忙しく回り続ける待ち方は、処理を占有してしまう。
+          - ぐるぐる回り続ける待ち方だと、処理を占有してしまうんです。
           - span:
               text: 非同期の処理
               style: keyword
@@ -1190,7 +1190,7 @@ scenes:
           - span:
               text: Promise
               style: keyword
-          - で完了や結果を知らせよう。
+          - で完了や結果を知らせましょう。
         figure:
           asset: figure_extension_authoring_async
           alt: 待つ処理を作るの説明図
@@ -1200,55 +1200,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-async__feature-2
-        text: Promiseを返すと、そのブロックを呼んだスクリプトが結果を待てるんだね。
+        text: Promiseを返しとけば、ブロックを呼んだスクリプトが、結果が来るまで待っててくれるの？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__feature-3
-        text: そう。他のスクリプトまで全部止める待ち方とは違う。サンプルには、少し待ってあいさつを返すブロックもあるよ。
+        text: はい。他のスクリプトまで全部止める待ち方とは違います。ちなみに、サンプルには少し待ってあいさつを返すブロックもありますよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__feature-4
-        text: 待ち時間の入力を、とんでもなく大きくしたら？
+        text: じゃあさ、待ち時間にとんでもなく大きい数を入れたらどうなる？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__feature-5
-        text: 扱う範囲を決めよう。今回の例は0〜2秒に収める。実際のアプリなら、要求や外部処理の性質に合わせて考える。
+        text: 扱う範囲を決めておきましょう。今回の例は0〜2秒に収めます。実際のアプリなら、要求や外部処理の性質に合わせて考えてください。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__feature-6
-        text: 通信に失敗したら、ずっと黙って待たせるのは困るね。
+        text: 通信に失敗したら、ずーっと黙って待たされるの？ それはやだなあ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__feature-7
-        text: 失敗時に返す値や通知、タイムアウトなどを設計する。成功したふりをしないことが大切だよ。
+        text: ですから、失敗時に返す値や通知、タイムアウトなどを設計します。大切なのは、成功したふりをしないことです。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__feature-8
-        text: 停止ボタンを押したら、外部で始めた仕事も必ず止まる？
+        text: 停止ボタンを押したら、外で始めた仕事もぜんぶ止まる？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__feature-9
-        text: Promise自体に一律の中止機能はない。止められる仕組みや後始末が必要か、利用するAPIと実行環境に合わせて設計しよう。
+        text: Promise自体に一律の中止機能はないんです。中止にはAbortControllerという別の道具があって……あ、止める仕組みや後始末が必要か、利用するAPIと実行環境に合わせて設計しましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__how
-        text: 「待つ処理を作る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: 長くなるとこだった。「待つ処理を作る」、ぼくもやってみたい。どこを触って、何を見ればいいの？
         waitFor: advance
     - goto: extension-authoring-async__practice
   extension-authoring-async__practice:
@@ -1278,19 +1278,19 @@ scenes:
           - pura
         anchor: extension-authoring-async__prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__practice-0
-        text: greetLaterは秒数を数値化し、0から2秒の範囲に収めてからPromiseを返す、とコードから確認しよう。
+        text: コードのgreetLaterを見てください。秒数を数値化し、0から2秒の範囲に収めてからPromiseを返しています。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__practice-1
-        text: 拡張の待つブロックへ1秒とモコを入れ、結果を「言う」で表示するね。約1秒後にモコさんとなることを確認する。
+        text: 拡張の待つブロックに1秒とモコを入れて、「言う」で出してみる。……1秒くらい待ったら、モコさんって出た！
         figure:
           asset: result_async_practice_1
           alt: 「1秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。実行した直後の星は何も言わず、約1秒後に「モコさん」と言う。
@@ -1300,7 +1300,7 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-async__practice-2
-        text: 0、負の値、2より大きな値も試そう。負の値は0秒、大きな値は2秒までに制限され、無制限に長く待たない。
+        text: 0、負の値、2より大きな値も試してみてください。負の値は0秒、大きな値は2秒までに制限されるので、無制限に長く待つことはありません。
         figure:
           asset: result_async_practice_2
           alt: 「5秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。約1.5秒後はまだ何も言わず、2秒を過ぎると「モコさん」と言う。
@@ -1310,7 +1310,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-async__practice-3
-        text: 停止ボタンを押す場合と、結果まで待つ場合を分けて観察するね。この例のsetTimeout自体には取消処理がないので、中断できるネット通信の完成例とは扱わない。
+        text: 停止を押したときと、最後まで待ったとき、別々に見るね。このsetTimeoutには取消処理がないんだ。じゃあ、途中でやめられるネット通信の完成例にはならないね。
         waitFor: advance
     - goto: extension-authoring-async__more
   extension-authoring-async__more:
@@ -1340,28 +1340,28 @@ scenes:
           - pura
         anchor: extension-authoring-async__question
         text: |-
-          非同期処理の完了を知らせるには？
+          非同期処理の完了を知らせるには、どちらがよいでしょうか？
           A：無限ループで処理を占有する
           B：Promiseを返して結果や失敗を扱う
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__explanation
-        text: B。完了の通知と失敗時の方針を用意しよう。停止やタイムアウト、後始末は別に設計が必要になる場合があるよ。
+        text: 答えはBです。完了の通知と、失敗時の方針を用意しましょう。停止やタイムアウト、後始末は、別に設計が必要になる場合がありますよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__caution-0
-        text: 待ち時間は正確な時計の保証ではない。負荷などで結果が遅れる場合がある。
+        text: 念のため、待ち時間は正確な時計の保証ではありません。負荷などで結果が遅れる場合があります。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__caution-1
-        text: 外部通信を追加する場合は許可・失敗・タイムアウト・取消・古い結果の無視を別に設計する。教材の短いタイマーだけではそこまで扱っていない。
+        text: 外部通信をつけるなら、許可、失敗、タイムアウト、取消、古い結果の無視を別に設計するんだね。この短いタイマーだけじゃ、そこまでやってないもんね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1369,10 +1369,10 @@ scenes:
           - moko
         anchor: extension-authoring-async__takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          Promiseで非同期処理の完了を伝える
-          失敗・入力範囲・時間の上限を考える
-          中止と後始末を別に検討する
+          ぼくも動かして確かめるね。
+          非同期処理が終わったら、Promiseでお知らせ
+          失敗したとき、入力範囲、時間の上限も考えとく
+          中止と後始末は、また別の話！
         waitFor: advance
     - goto: extension-authoring-share__motivation
   extension-authoring-share__motivation:
@@ -1401,19 +1401,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-share__want
-        text: 自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。「最新版はこれ」って言ったファイルが三つあったんだ。
+        text: ぼくのPCで動いた例を渡したら、どの版を開けばいいのって聞かれた。「最新版はこれ」ってファイル、三つあったんだよね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__clarify
-        text: 使うEditor、拡張ファイル、試す入力と結果を一緒に案内したいのかな？
+        text: よくあることです。使うEditor、拡張ファイル、試す入力と結果を、一緒に案内したいということでしょうか？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__answer
-        text: そう。必要のない権限まで要求しないことも確認したい。
+        text: そう。あと、いらない権限までくださいって言ってないかも見たい。
         waitFor: advance
     - goto: extension-authoring-share__feature
   extension-authoring-share__feature:
@@ -1442,27 +1442,28 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-share__capability
-        text: 拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。
+        text: すばらしい心がけです。拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せるようになりましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__feature-0
-        text: 動いた！ じゃあ、よく分からない設定も全部オンで配ろう！
+        text: 動いた！ よく分かんない設定もあるけど、調べるのめんどくさいから全部オンで配ろう！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-1
         text:
+          - その前に、
           - span:
               text: 必要な権限と対応環境
               style: keyword
-          - を説明してからだよ。単純な文字列処理の例では、
+          - を説明しましょう。単純な文字列処理の例では、
           - span:
               text: sandbox
               style: keyword
-          - を外す必要はない。
+          - を外す必要はありませんよ。
         figure:
           asset: figure_extension_authoring_share
           alt: 試す・配るの説明図
@@ -1472,55 +1473,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-share__feature-2
-        text: sandboxなしなら、なんでも速くなるから正義？
+        text: でも、sandboxなしなら、なんでも速くなるんでしょ？ なら外したほうがよくない？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-3
-        text: できることと影響範囲が広がる。必要なAPIのためかを判断し、信頼するコードだけで使おう。
+        text: 外すと、できることと影響範囲が広がります。必要なAPIのためかを判断し、信頼するコードだけで使ってください。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__feature-4
-        text: この教材のGuideや紙芝居runtimeの権限と、ぼくの練習拡張の権限も、別の話だね。
+        text: この教材のGuideとか紙芝居runtimeも、権限を使ってるよね。ぼくの練習拡張のとは、別の話？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-5
-        text: そう。例はネット通信もファイル操作も行わない。まず「モコ」「空欄」「123」で結果を確認してみよう。
+        text: はい、別の話です。例はネット通信もファイル操作も行いません。まず「モコ」「空欄」「123」で結果を確認してみましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__feature-6
-        text: 公開後にopcodeや引数名を変えたら、見た目が似ていても古い作品が動かなくなるかも。
+        text: 配ったあとでopcodeとか引数名を変えたら、どうなる？ 見た目は同じでも、古い作品が動かなくなっちゃう？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-7
-        text: 互換性の変更を説明し、版と配布元を記録しよう。対応するエディタでの実動作も確かめるんだ。
+        text: その心配があります。互換性の変更を説明し、版と配布元を記録しましょう。対応するエディタでの実動作も確かめてくださいね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__feature-8
-        text: ソース、使い方、ライセンス、試した環境を添えれば、使う人も判断しやすいね。
+        text: ソースと、使い方と、ライセンスと、試した環境をつけとく。お菓子の袋の裏みたいなやつだ！ あれがあると、安心して選べるもんね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-9
-        text: 完成例を読んで、自分の小さな一個を考えてみよう。入力・結果・影響を説明できるブロックから始めよう！
+        text: よいたとえですね。では、完成例を読んで、ご自分の小さな一個を考えてみましょう。入力・結果・影響を説明できるブロックから始めてください。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__how
-        text: 「試す・配る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: 「試す・配る」、ぼくもやってみたい。どこを触って、何を見ればいいの？
         waitFor: advance
     - goto: extension-authoring-share__practice
   extension-authoring-share__practice:
@@ -1550,31 +1551,31 @@ scenes:
           - pura
         anchor: extension-authoring-share__prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__practice-0
-        text: 配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しよう。例は外部通信やファイル操作を行わない。
+        text: 配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しましょう。念のため、例は外部通信やファイル操作を行わないことも書き添えてください。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__practice-1
-        text: モコ・空欄・123の期待値、カウンターのリセット、待ち時間0〜2秒の確認を実際の拡張で行うね。標準の比較例だけで済ませない。
+        text: モコ・空欄・123の期待値と、カウンターのリセットと、待ち時間0〜2秒。標準の比較例だけで済ませたいけど……本物の拡張でやるね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__practice-2
-        text: 新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認しよう。更新時は既存作品との互換性も確認する。
+        text: ありがとうございます。新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認してください。更新時は、既存作品との互換性も確認しましょう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__practice-3
-        text: 配布物には出典・ライセンス・既知の制限・未確認の環境を記すね。公開する前に、秘密情報や不要なURLが入っていないかコードを見直す。
+        text: 出典、ライセンス、分かってる制限、まだ試してない環境も書いとくね。公開する前に、秘密情報やいらないURLが入ってないか、コードも見直す。
         waitFor: advance
     - broadcastMessageAndWait: extension-authoring-share__講座の操作を確かめる
     - goto: extension-authoring-share__more
@@ -1605,28 +1606,28 @@ scenes:
           - pura
         anchor: extension-authoring-share__question
         text: |-
-          単純なあいさつ拡張を試すなら？
+          単純なあいさつ拡張を試すなら、どちらでしょうか？
           A：sandboxを外さず、練習作品で確認
           B：理由を調べず、すべての権限を許可
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__explanation
-        text: A。必要な権限から始めよう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすいね。
+        text: 答えはAです。必要な権限から始めましょう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすくなりますよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__caution-0
-        text: Guideや紙芝居runtimeの権限と、今作る拡張の権限は別々に確認する。教材で使っているから同じ権限が必要とは限らない。
+        text: Guideや紙芝居runtimeの権限と、今作る拡張の権限は、別々に確認してください。教材で使っているから同じ権限が必要、とは限りません。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__caution-1
-        text: 拡張URLから後日違うコードが届く場合がある。共有する版と入手元を明確にし、変更内容を確認できるようにする。
+        text: 拡張URLって、あとで違うコードが届くこともあるの？ じゃあ、どの版をどこからもらうか、はっきり書く。何が変わったかも見られるようにしとく。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1634,10 +1635,10 @@ scenes:
           - moko
         anchor: extension-authoring-share__takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          必要な権限を理解して選ぶ
-          入力と境界、対応環境をテストする
-          互換性・版・使い方・ライセンスを伝える
+          ぼくも動かして確かめるね。
+          権限は、なんのためか分かってから、いるものだけ選ぶ
+          入力と境界と対応環境をテスト
+          互換性・版・使い方・ライセンスも一緒に伝える！
         waitFor: advance
 bubbleStyles:
   pura:

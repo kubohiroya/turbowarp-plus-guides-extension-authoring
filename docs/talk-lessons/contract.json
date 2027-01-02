@@ -25,7 +25,7 @@
         {
           "id": "want",
           "actor": "moko",
-          "text": "ブロックの見た目は出たのに、クリックしても期待した処理が動かない。見た目は立派な自販機なのに、ボタンを押しても何も出てこないみたい。",
+          "text": "ブロックの見た目は出たのに、クリックしても思ったように動かない。立派な自販機なのに、押してもジュースが出てこないみたい。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -44,7 +44,7 @@
         {
           "id": "clarify",
           "actor": "pura",
-          "text": "表示用の文と、内部で呼ぶメソッド名の対応を調べたいのかな？",
+          "text": "それはがっかりしますね。表示用の文と、内部で呼ぶメソッド名がどう対応しているかを、調べてみたいのでしょうか？",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -59,7 +59,7 @@
         {
           "id": "answer",
           "actor": "moko",
-          "text": "そう。どの名前が一致していなければいけないか知りたい。",
+          "text": "それ。どことどこの名前が同じじゃないとダメなの？",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -80,7 +80,7 @@
         {
           "id": "capability",
           "actor": "pura",
-          "text": "宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。",
+          "text": "宣言のopcode・引数名と、実装メソッドです。この二つが対応しているか、確かめ方をご案内しますね。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -95,7 +95,7 @@
         {
           "id": "feature-0",
           "actor": "moko",
-          "text": "getInfoって「情報ください！」と大声で言う関数？",
+          "text": "getInfoって、「情報ください！」って大声で言う関数？",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -110,7 +110,7 @@
         {
           "id": "feature-1",
           "actor": "pura",
-          "text": "エディタへブロックの説明を渡すメソッドだよ。拡張のid、表示名、ブロック一覧などを返すんだ。",
+          "text": "逆に、エディタへブロックの説明を渡すメソッドなんです。拡張のid、表示名、ブロック一覧などを返しますよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -125,7 +125,7 @@
         {
           "id": "feature-2",
           "actor": "moko",
-          "text": "表示名は変えられるけど、idは作品の識別に使うんだね。",
+          "text": "表示名とidって、どう違うの？ 表示名なら、あとで変えてもいい？",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -140,7 +140,7 @@
         {
           "id": "feature-3",
           "actor": "pura",
-          "text": "そう。英数字の適切なidを選び、他の拡張と衝突させない。公開後に変えると既存作品との関係が変わり得るよ。",
+          "text": "表示名は変えられますが、idは作品の識別に使います。英数字の適切なidを選び、他の拡張と衝突させないでください。公開後に変えると、既存作品との関係が変わり得ますよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -155,7 +155,7 @@
         {
           "id": "feature-4",
           "actor": "moko",
-          "text": "opcodeがgreetなら、実装もgreet(args)。名前がつながっている！",
+          "text": "opcodeがgreetで、実装もgreet(args)。あ、同じ名前！ ここでつながってるんだ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -170,7 +170,7 @@
         {
           "id": "feature-5",
           "actor": "pura",
-          "text": "見た目のtextと、内部の識別子opcodeは別。翻訳で表示文を変えても、内部の約束は保つとよいね。",
+          "text": "よく見つけました。見た目のtextと、内部の識別子opcodeは別のものです。翻訳で表示文を変えても、内部の約束は保つとよいですよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -185,7 +185,7 @@
         {
           "id": "feature-6",
           "actor": "moko",
-          "text": "ブロックの形は全部丸にする？",
+          "text": "ブロックの形は、ぜんぶ丸でいい？ おだんごみたいでかわいいし。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -200,7 +200,7 @@
         {
           "id": "feature-7",
           "actor": "pura",
-          "text": "値を返すreporter、真偽を返すboolean、動作するcommandなど、使う側が期待する役割に合わせよう。",
+          "text": "かわいいのですが、使う側が期待する役割に合わせましょう。値を返すのはreporter、真偽を返すのはboolean、動作するのはcommandです。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -215,7 +215,7 @@
         {
           "id": "feature-8",
           "actor": "moko",
-          "text": "最後にScratch.extensions.registerで登録すると、エディタに見つけてもらえるんだ。",
+          "text": "で、最後にScratch.extensions.registerで登録。これをやらないと、エディタに見つけてもらえないんだね。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -230,7 +230,7 @@
         {
           "id": "feature-9",
           "actor": "pura",
-          "text": "宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さな状態で確認しよう。",
+          "text": "はい。エディタはgetInfoの返り値からパレットを組み立てていて……こほん。宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さいうちに確認しましょう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -245,7 +245,7 @@
         {
           "id": "how",
           "actor": "moko",
-          "text": "「見た目と処理」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "text": "「見た目と処理」、ぼくもやってみたい。どこを触って、何を見ればいいの？",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -266,7 +266,7 @@
         {
           "id": "prepare",
           "actor": "pura",
-          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。",
           "point": "code.workspace",
           "placement": {
             "pura": {
@@ -300,7 +300,7 @@
         {
           "id": "practice-0",
           "actor": "pura",
-          "text": "例のgetInfoでidがpuramokolesson、最初のopcodeがgreetであることを確認しよう。表示文のNAMEとargumentsのNAMEも照合する。",
+          "text": "例のgetInfoで、idがpuramokolesson、最初のopcodeがgreetであることを確認してください。表示文のNAMEと、argumentsのNAMEも照合しましょう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -321,7 +321,7 @@
         {
           "id": "practice-1",
           "actor": "moko",
-          "text": "同じクラスのgreet(args)を見つけるね。args.NAMEを文字列に変えて「さん」をつなぎ、returnしている。",
+          "text": "同じクラスのgreet(args)は……あった！ args.NAMEを文字列に変えて、「さん」をくっつけて、returnしてる。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -336,7 +336,7 @@
         {
           "id": "practice-2",
           "actor": "pura",
-          "text": "読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。",
+          "text": "では、読み込んだあいさつブロックに「プラ」を入れて、結果が「プラさん」になることを確認してください。わたしの名前です、少し照れますね。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -351,7 +351,7 @@
         {
           "id": "practice-3",
           "actor": "moko",
-          "text": "表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。",
+          "text": "自分の作業コピーで表示文を変えたら、決まった手順で読み直して更新するね。見た目だけ変えたのか、opcodeや入力の契約まで変えたのか、分けて見とく。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -372,7 +372,7 @@
         {
           "id": "question",
           "actor": "pura",
-          "text": "opcodeがgreetのブロックの処理は？\nA：対応するgreetメソッドに書く\nB：表示名と同じ文章のファイルを作ればよい\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
+          "text": "opcodeがgreetのブロックの処理について、正しいのはどちらでしょうか？\nA：対応するgreetメソッドに書く\nB：表示名と同じ文章のファイルを作ればよい\n自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -387,7 +387,7 @@
         {
           "id": "explanation",
           "actor": "pura",
-          "text": "A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。",
+          "text": "答えはAです。opcodeと処理メソッドを対応させます。表示する文と内部の識別子は、役割を分けて考えましょう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -402,7 +402,7 @@
         {
           "id": "caution-0",
           "actor": "pura",
-          "text": "表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。",
+          "text": "大事なことなので、もう一度。表示文、opcode、拡張idは役割が違います。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がありますよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -417,7 +417,7 @@
         {
           "id": "caution-1",
           "actor": "moko",
-          "text": "ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。",
+          "text": "直したのに変わらない！ ってときは、ブラウザーが古い拡張を持ったままかも。変えたファイルと、ほんとに読み込んだ版を見比べるね。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -432,7 +432,7 @@
         {
           "id": "takeaway",
           "actor": "moko",
-          "text": "操作した場所と結果を自分で確かめるね。\ngetInfoはブロックの説明を返す\nopcodeと処理メソッドを対応させる\n表示文と内部の識別子を区別する",
+          "text": "ぼくも動かして確かめるね。\ngetInfoは、ブロックの説明を返す係\nopcodeと処理メソッドは、名前でつながってる\n見える文と、中の識別子は別もの！",
           "placement": {
             "pura": {
               "target": "code.workspace",

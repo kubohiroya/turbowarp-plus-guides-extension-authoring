@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;「モコさん」と返す自分のブロックを一つ作ってみたい。「モコさま」にしたい気持ちは、ぐっとこらえるよ。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;「モコさん」って返すブロックを、自分で一つ作ってみたい。ほんとは「モコさま」がいいけど、ぐっとこらえる。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: まず表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;よくこらえました。表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたい、ということですね？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: うん。標準ブロックと同じ結果になることを確認したい。
+<span class="ln" id="L48">48</span>        text: &quot;うん。標準ブロックで作ったのと、同じ結果になるか見たい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,20 +58,20 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。
+<span class="ln" id="L61">61</span>        text: &quot;では、標準ブロックでの比較例と、JavaScriptで追加するブロックを、区別できるようになりましょう。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 関数が分かったから、次はブロックを百個増やすぞ！
+<span class="ln" id="L66">66</span>        text: &quot;関数はもう分かった！ 次はブロックを百個増やして、あとは全部やってもらうぞ！&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;まず一個から。機能拡張は、エディタに&quot;
+<span class="ln" id="L72">72</span>          - &quot;頼もしいですが、まず一個からにしましょう。機能拡張は、エディタに&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;新しいブロックとその処理&quot;, style: keyword}
-<span class="ln" id="L74">74</span>          - &quot;を提供する仕組みだよ。&quot;
+<span class="ln" id="L74">74</span>          - &quot;を提供する仕組みです。&quot;
 <span class="ln" id="L75">75</span>        figure:
 <span class="ln" id="L76">76</span>          asset: figure_extension_authoring_first
 <span class="ln" id="L77">77</span>          alt: &quot;ブロックを増やすの説明図&quot;
@@ -80,47 +80,47 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-2">会話で読む</a><span class="ln" id="L80">80</span>    - Moko.say:
 <span class="ln" id="L81">81</span>        styles: [moko]
 <span class="ln" id="L82">82</span>        anchor: feature-2
-<span class="ln" id="L83">83</span>        text: Scratchの「ブロック定義」を作るのと同じ？
+<span class="ln" id="L83">83</span>        text: &quot;Scratchの「ブロック定義」を作るのと同じ？ それなら楽ちんなんだけど。&quot;
 <span class="ln" id="L84">84</span>        waitFor: advance
 </div><div class="action" id="feature-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-3">会話で読む</a><span class="ln" id="L85">85</span>    - Pura.say:
 <span class="ln" id="L86">86</span>        styles: [pura]
 <span class="ln" id="L87">87</span>        anchor: feature-3
-<span class="ln" id="L88">88</span>        text: 作品内の手順をまとめる定義ブロックとは違う。ここではTurboWarp互換のJavaScript拡張を作るんだ。
+<span class="ln" id="L88">88</span>        text: &quot;いいえ、別のものなんです。ブロック定義は、作品内の手順をまとめるものです。ここではTurboWarp互換のJavaScript拡張を作ります。&quot;
 <span class="ln" id="L89">89</span>        waitFor: advance
 </div><div class="action" id="feature-4"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-4">会話で読む</a><span class="ln" id="L90">90</span>    - Moko.say:
 <span class="ln" id="L91">91</span>        styles: [moko]
 <span class="ln" id="L92">92</span>        anchor: feature-4
-<span class="ln" id="L93">93</span>        text: じゃあ標準Scratchのサイトにも、そのまま読み込める？
+<span class="ln" id="L93">93</span>        text: &quot;じゃあ標準Scratchのサイトにも、そのまま読み込める？&quot;
 <span class="ln" id="L94">94</span>        waitFor: advance
 </div><div class="action" id="feature-5"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-5">会話で読む</a><span class="ln" id="L95">95</span>    - Pura.say:
 <span class="ln" id="L96">96</span>        styles: [pura]
 <span class="ln" id="L97">97</span>        anchor: feature-5
-<span class="ln" id="L98">98</span>        text: 任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではないよ。Plusや対応するTurboWarp環境を使おう。
+<span class="ln" id="L98">98</span>        text: &quot;残念ながら、任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではありません。Plusや、対応するTurboWarp環境を使ってください。&quot;
 <span class="ln" id="L99">99</span>        waitFor: advance
 </div><div class="action" id="feature-6"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-6">会話で読む</a><span class="ln" id="L100">100</span>    - Moko.say:
 <span class="ln" id="L101">101</span>        styles: [moko]
 <span class="ln" id="L102">102</span>        anchor: feature-6
-<span class="ln" id="L103">103</span>        text: 題材は「名前にさんをつける」丸いブロック。小さくて、結果が分かりやすいね。
+<span class="ln" id="L103">103</span>        text: &quot;作るのは「名前にさんをつける」丸いブロック。小さい！ これなら、うまくいったかすぐ分かるね。&quot;
 <span class="ln" id="L104">104</span>        waitFor: advance
 </div><div class="action" id="feature-7"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-7">会話で読む</a><span class="ln" id="L105">105</span>    - Pura.say:
 <span class="ln" id="L106">106</span>        styles: [pura]
 <span class="ln" id="L107">107</span>        anchor: feature-7
-<span class="ln" id="L108">108</span>        text: ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録する。この三つが入口だ。
+<span class="ln" id="L108">108</span>        text: &quot;ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録します。この三つが入口です。クラスが一つあれば足りるのが実に美しくて……はい、先へ進みますね。&quot;
 <span class="ln" id="L109">109</span>        waitFor: advance
 </div><div class="action" id="feature-8"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-8">会話で読む</a><span class="ln" id="L110">110</span>    - Moko.say:
 <span class="ln" id="L111">111</span>        styles: [moko]
 <span class="ln" id="L112">112</span>        anchor: feature-8
-<span class="ln" id="L113">113</span>        text: 完成例は教材のリンクから読めるよ。講座の会話を読むために、その例を読み込む必要はないんだ。
+<span class="ln" id="L113">113</span>        text: &quot;完成例、教材のリンクから読めるじゃん。会話を読むだけなら、読み込まなくていいの？&quot;
 <span class="ln" id="L114">114</span>        waitFor: advance
 </div><div class="action" id="feature-9"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--feature-9">会話で読む</a><span class="ln" id="L115">115</span>    - Pura.say:
 <span class="ln" id="L116">116</span>        styles: [pura]
 <span class="ln" id="L117">117</span>        anchor: feature-9
-<span class="ln" id="L118">118</span>        text: 教材と開発例を分けてあるから、説明を読んでから、自分の練習用プロジェクトで試せるよ。
+<span class="ln" id="L118">118</span>        text: &quot;はい、必要ありません。教材と開発例は分けてあります。説明を読んでから、ご自分の練習用プロジェクトで試してくださいね。&quot;
 <span class="ln" id="L119">119</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--how">会話で読む</a><span class="ln" id="L120">120</span>    - Moko.say:
 <span class="ln" id="L121">121</span>        styles: [moko]
 <span class="ln" id="L122">122</span>        anchor: how
-<span class="ln" id="L123">123</span>        text: 「ブロックを増やす」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L123">123</span>        text: &quot;「ブロックを増やす」、ぼくもやってみたい。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L124">124</span>        waitFor: advance
 </div><span class="ln" id="L125">125</span>    - goto: practice
 <span class="ln" id="L126">126</span><span id="scene-practice"></span>  practice:
@@ -134,13 +134,13 @@
 <span class="ln" id="L134">134</span>        styles: [pura]
 <span class="ln" id="L135">135</span>        anchor: prepare
 <span class="ln" id="L136">136</span>        point: code.workspace
-<span class="ln" id="L137">137</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+<span class="ln" id="L137">137</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。&quot;
 <span class="ln" id="L138">138</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--practice-0">会話で読む</a><span class="ln" id="L139">139</span>    - Pura.say:
 <span class="ln" id="L140">140</span>        styles: [pura]
 <span class="ln" id="L141">141</span>        anchor: practice-0
 <span class="ln" id="L142">142</span>        point: {block: key}
-<span class="ln" id="L143">143</span>        text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
+<span class="ln" id="L143">143</span>        text: &quot;講座用スプライトのGのかたまりをクリックしてください。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になります。&quot;
 <span class="ln" id="L144">144</span>        figure:
 <span class="ln" id="L145">145</span>          asset: result_first_practice_0
 <span class="ln" id="L146">146</span>          alt: &quot;「入力」と「さん」をつないで「比較用の結果」に入れるかたまりと、実行後の変数。入力はモコ、比較用の結果はモコさん。&quot;
@@ -149,17 +149,17 @@
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--practice-1">会話で読む</a><span class="ln" id="L149">149</span>    - Moko.say:
 <span class="ln" id="L150">150</span>        styles: [moko]
 <span class="ln" id="L151">151</span>        anchor: practice-1
-<span class="ln" id="L152">152</span>        text: JavaScript例を開き、getInfoの宣言とgreetの処理を読むね。ネット通信やファイル操作をしない例だよ。
+<span class="ln" id="L152">152</span>        text: &quot;次はJavaScript例を開いて、getInfoの宣言とgreetの処理を読むね。ネット通信もファイル操作もしてない。よし！&quot;
 <span class="ln" id="L153">153</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--practice-2">会話で読む</a><span class="ln" id="L154">154</span>    - Pura.say:
 <span class="ln" id="L155">155</span>        styles: [pura]
 <span class="ln" id="L156">156</span>        anchor: practice-2
-<span class="ln" id="L157">157</span>        text: 練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込もう。読み込み方法は利用しているEditorの機能ガイドで確認する。
+<span class="ln" id="L157">157</span>        text: &quot;練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込んでください。読み込み方法は、利用しているEditorの機能ガイドで確認できます。&quot;
 <span class="ln" id="L158">158</span>        waitFor: advance
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--practice-3">会話で読む</a><span class="ln" id="L159">159</span>    - Moko.say:
 <span class="ln" id="L160">160</span>        styles: [moko]
 <span class="ln" id="L161">161</span>        anchor: practice-3
-<span class="ln" id="L162">162</span>        text: 追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。
+<span class="ln" id="L162">162</span>        text: &quot;「モコにあいさつ」ってブロックが増えた！ 「言う」に入れたら……「モコさん」。標準の比較例と同じだ！&quot;
 <span class="ln" id="L163">163</span>        figure:
 <span class="ln" id="L164">164</span>          asset: result_first_practice_3
 <span class="ln" id="L165">165</span>          alt: &quot;「モコにあいさつ」ブロックが「言う」の中に入り、赤い枠で囲まれている。ステージの星が「モコさん」と言っている。&quot;
@@ -177,35 +177,35 @@
 <span class="ln" id="L177">177</span>        styles: [pura]
 <span class="ln" id="L178">178</span>        anchor: question
 <span class="ln" id="L179">179</span>        text: |-
-<span class="ln" id="L180">180</span>          この講座で作るものは？
+<span class="ln" id="L180">180</span>          この講座で作るものは、どちらでしょうか？
 <span class="ln" id="L181">181</span>          A：標準Scratchへ必ず追加できるブロック
 <span class="ln" id="L182">182</span>          B：対応環境向けのJavaScript機能拡張
-<span class="ln" id="L183">183</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L183">183</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L184">184</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--explanation">会話で読む</a><span class="ln" id="L185">185</span>    - Pura.say:
 <span class="ln" id="L186">186</span>        styles: [pura]
 <span class="ln" id="L187">187</span>        anchor: explanation
-<span class="ln" id="L188">188</span>        text: B。TurboWarp互換のAPIを使った機能拡張だよ。標準Scratchサイトと、対応環境の違いを確認して使おう。
+<span class="ln" id="L188">188</span>        text: &quot;答えはBです。TurboWarp互換のAPIを使った機能拡張です。標準Scratchサイトと、対応環境の違いを確認して使いましょう。&quot;
 <span class="ln" id="L189">189</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--caution-0">会話で読む</a><span class="ln" id="L190">190</span>    - Pura.say:
 <span class="ln" id="L191">191</span>        styles: [pura]
 <span class="ln" id="L192">192</span>        anchor: caution-0
-<span class="ln" id="L193">193</span>        text: この教材を開いても、教材のJavaScript例を信用・実行したことにはならない。読み込むコードと権限は別に確認する。
+<span class="ln" id="L193">193</span>        text: &quot;念のため、この教材を開いても、教材のJavaScript例を信用・実行したことにはなりません。読み込むコードと権限は、別に確認してください。&quot;
 <span class="ln" id="L194">194</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--caution-1">会話で読む</a><span class="ln" id="L195">195</span>    - Moko.say:
 <span class="ln" id="L196">196</span>        styles: [moko]
 <span class="ln" id="L197">197</span>        anchor: caution-1
-<span class="ln" id="L198">198</span>        text: 標準の比較コードが動くことは、JavaScript拡張が読み込めた証拠ではない。追加カテゴリと実際の結果の両方を見る。
+<span class="ln" id="L198">198</span>        text: &quot;標準の比較コードが動いても、JavaScript拡張が読み込めた証拠にはならないんだ。追加カテゴリと、ほんとの結果、両方見とくね。&quot;
 <span class="ln" id="L199">199</span>        waitFor: advance
 </div><span class="ln" id="L200">200</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#extension-authoring-first--takeaway">会話で読む</a><span class="ln" id="L201">201</span>    - Moko.say:
 <span class="ln" id="L202">202</span>        styles: [moko]
 <span class="ln" id="L203">203</span>        anchor: takeaway
 <span class="ln" id="L204">204</span>        text: |-
-<span class="ln" id="L205">205</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L206">206</span>          定義ブロックと機能拡張は別の仕組み
-<span class="ln" id="L207">207</span>          対応するエディタとAPIを確認する
-<span class="ln" id="L208">208</span>          小さな一個から作り、動きを確かめる
+<span class="ln" id="L205">205</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L206">206</span>          ブロック定義と機能拡張は、にてるけど別の仕組み
+<span class="ln" id="L207">207</span>          使えるエディタとAPIを見とく
+<span class="ln" id="L208">208</span>          百個はやめて、小さいのを一個。動かして確かめる！
 <span class="ln" id="L209">209</span>        waitFor: advance
 </div><span class="ln" id="L210">210</span>bubbleStyles:
 <span class="ln" id="L211">211</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
