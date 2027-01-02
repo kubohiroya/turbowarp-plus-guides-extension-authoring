@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;ブロックの見た目は出たのに、クリックしても期待した処理が動かない。見た目は立派な自販機なのに、ボタンを押しても何も出てこないみたい。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;ブロックの見た目は出たのに、クリックしても思ったように動かない。立派な自販機なのに、押してもジュースが出てこないみたい。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 表示用の文と、内部で呼ぶメソッド名の対応を調べたいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;それはがっかりしますね。表示用の文と、内部で呼ぶメソッド名がどう対応しているかを、調べてみたいのでしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: そう。どの名前が一致していなければいけないか知りたい。
+<span class="ln" id="L48">48</span>        text: &quot;それ。どことどこの名前が同じじゃないとダメなの？&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,20 +58,20 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。
+<span class="ln" id="L61">61</span>        text: &quot;宣言のopcode・引数名と、実装メソッドです。この二つが対応しているか、確かめ方をご案内しますね。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: getInfoって「情報ください！」と大声で言う関数？
+<span class="ln" id="L66">66</span>        text: &quot;getInfoって、「情報ください！」って大声で言う関数？&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;エディタへブロックの説明を渡すメソッドだよ。&quot;
+<span class="ln" id="L72">72</span>          - &quot;逆に、エディタへブロックの説明を渡すメソッドなんです。&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;拡張のid、表示名、ブロック一覧&quot;, style: keyword}
-<span class="ln" id="L74">74</span>          - &quot;などを返すんだ。&quot;
+<span class="ln" id="L74">74</span>          - &quot;などを返しますよ。&quot;
 <span class="ln" id="L75">75</span>        figure:
 <span class="ln" id="L76">76</span>          asset: figure_extension_authoring_contract
 <span class="ln" id="L77">77</span>          alt: &quot;見た目と処理の説明図&quot;
@@ -80,47 +80,47 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-2">会話で読む</a><span class="ln" id="L80">80</span>    - Moko.say:
 <span class="ln" id="L81">81</span>        styles: [moko]
 <span class="ln" id="L82">82</span>        anchor: feature-2
-<span class="ln" id="L83">83</span>        text: 表示名は変えられるけど、idは作品の識別に使うんだね。
+<span class="ln" id="L83">83</span>        text: &quot;表示名とidって、どう違うの？ 表示名なら、あとで変えてもいい？&quot;
 <span class="ln" id="L84">84</span>        waitFor: advance
 </div><div class="action" id="feature-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-3">会話で読む</a><span class="ln" id="L85">85</span>    - Pura.say:
 <span class="ln" id="L86">86</span>        styles: [pura]
 <span class="ln" id="L87">87</span>        anchor: feature-3
-<span class="ln" id="L88">88</span>        text: そう。英数字の適切なidを選び、他の拡張と衝突させない。公開後に変えると既存作品との関係が変わり得るよ。
+<span class="ln" id="L88">88</span>        text: &quot;表示名は変えられますが、idは作品の識別に使います。英数字の適切なidを選び、他の拡張と衝突させないでください。公開後に変えると、既存作品との関係が変わり得ますよ。&quot;
 <span class="ln" id="L89">89</span>        waitFor: advance
 </div><div class="action" id="feature-4"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-4">会話で読む</a><span class="ln" id="L90">90</span>    - Moko.say:
 <span class="ln" id="L91">91</span>        styles: [moko]
 <span class="ln" id="L92">92</span>        anchor: feature-4
-<span class="ln" id="L93">93</span>        text: opcodeがgreetなら、実装もgreet(args)。名前がつながっている！
+<span class="ln" id="L93">93</span>        text: &quot;opcodeがgreetで、実装もgreet(args)。あ、同じ名前！ ここでつながってるんだ。&quot;
 <span class="ln" id="L94">94</span>        waitFor: advance
 </div><div class="action" id="feature-5"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-5">会話で読む</a><span class="ln" id="L95">95</span>    - Pura.say:
 <span class="ln" id="L96">96</span>        styles: [pura]
 <span class="ln" id="L97">97</span>        anchor: feature-5
-<span class="ln" id="L98">98</span>        text: 見た目のtextと、内部の識別子opcodeは別。翻訳で表示文を変えても、内部の約束は保つとよいね。
+<span class="ln" id="L98">98</span>        text: &quot;よく見つけました。見た目のtextと、内部の識別子opcodeは別のものです。翻訳で表示文を変えても、内部の約束は保つとよいですよ。&quot;
 <span class="ln" id="L99">99</span>        waitFor: advance
 </div><div class="action" id="feature-6"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-6">会話で読む</a><span class="ln" id="L100">100</span>    - Moko.say:
 <span class="ln" id="L101">101</span>        styles: [moko]
 <span class="ln" id="L102">102</span>        anchor: feature-6
-<span class="ln" id="L103">103</span>        text: ブロックの形は全部丸にする？
+<span class="ln" id="L103">103</span>        text: &quot;ブロックの形は、ぜんぶ丸でいい？ おだんごみたいでかわいいし。&quot;
 <span class="ln" id="L104">104</span>        waitFor: advance
 </div><div class="action" id="feature-7"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-7">会話で読む</a><span class="ln" id="L105">105</span>    - Pura.say:
 <span class="ln" id="L106">106</span>        styles: [pura]
 <span class="ln" id="L107">107</span>        anchor: feature-7
-<span class="ln" id="L108">108</span>        text: 値を返すreporter、真偽を返すboolean、動作するcommandなど、使う側が期待する役割に合わせよう。
+<span class="ln" id="L108">108</span>        text: &quot;かわいいのですが、使う側が期待する役割に合わせましょう。値を返すのはreporter、真偽を返すのはboolean、動作するのはcommandです。&quot;
 <span class="ln" id="L109">109</span>        waitFor: advance
 </div><div class="action" id="feature-8"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-8">会話で読む</a><span class="ln" id="L110">110</span>    - Moko.say:
 <span class="ln" id="L111">111</span>        styles: [moko]
 <span class="ln" id="L112">112</span>        anchor: feature-8
-<span class="ln" id="L113">113</span>        text: 最後にScratch.extensions.registerで登録すると、エディタに見つけてもらえるんだ。
+<span class="ln" id="L113">113</span>        text: &quot;で、最後にScratch.extensions.registerで登録。これをやらないと、エディタに見つけてもらえないんだね。&quot;
 <span class="ln" id="L114">114</span>        waitFor: advance
 </div><div class="action" id="feature-9"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--feature-9">会話で読む</a><span class="ln" id="L115">115</span>    - Pura.say:
 <span class="ln" id="L116">116</span>        styles: [pura]
 <span class="ln" id="L117">117</span>        anchor: feature-9
-<span class="ln" id="L118">118</span>        text: 宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さな状態で確認しよう。
+<span class="ln" id="L118">118</span>        text: &quot;はい。エディタはgetInfoの返り値からパレットを組み立てていて……こほん。宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さいうちに確認しましょう。&quot;
 <span class="ln" id="L119">119</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--how">会話で読む</a><span class="ln" id="L120">120</span>    - Moko.say:
 <span class="ln" id="L121">121</span>        styles: [moko]
 <span class="ln" id="L122">122</span>        anchor: how
-<span class="ln" id="L123">123</span>        text: 「見た目と処理」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L123">123</span>        text: &quot;「見た目と処理」、ぼくもやってみたい。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L124">124</span>        waitFor: advance
 </div><span class="ln" id="L125">125</span>    - goto: practice
 <span class="ln" id="L126">126</span><span id="scene-practice"></span>  practice:
@@ -134,22 +134,22 @@
 <span class="ln" id="L134">134</span>        styles: [pura]
 <span class="ln" id="L135">135</span>        anchor: prepare
 <span class="ln" id="L136">136</span>        point: code.workspace
-<span class="ln" id="L137">137</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+<span class="ln" id="L137">137</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。&quot;
 <span class="ln" id="L138">138</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--practice-0">会話で読む</a><span class="ln" id="L139">139</span>    - Pura.say:
 <span class="ln" id="L140">140</span>        styles: [pura]
 <span class="ln" id="L141">141</span>        anchor: practice-0
-<span class="ln" id="L142">142</span>        text: 例のgetInfoでidがpuramokolesson、最初のopcodeがgreetであることを確認しよう。表示文のNAMEとargumentsのNAMEも照合する。
+<span class="ln" id="L142">142</span>        text: &quot;例のgetInfoで、idがpuramokolesson、最初のopcodeがgreetであることを確認してください。表示文のNAMEと、argumentsのNAMEも照合しましょう。&quot;
 <span class="ln" id="L143">143</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--practice-1">会話で読む</a><span class="ln" id="L144">144</span>    - Moko.say:
 <span class="ln" id="L145">145</span>        styles: [moko]
 <span class="ln" id="L146">146</span>        anchor: practice-1
-<span class="ln" id="L147">147</span>        text: 同じクラスのgreet(args)を見つけるね。args.NAMEを文字列に変えて「さん」をつなぎ、returnしている。
+<span class="ln" id="L147">147</span>        text: &quot;同じクラスのgreet(args)は……あった！ args.NAMEを文字列に変えて、「さん」をくっつけて、returnしてる。&quot;
 <span class="ln" id="L148">148</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--practice-2">会話で読む</a><span class="ln" id="L149">149</span>    - Pura.say:
 <span class="ln" id="L150">150</span>        styles: [pura]
 <span class="ln" id="L151">151</span>        anchor: practice-2
-<span class="ln" id="L152">152</span>        text: 読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。
+<span class="ln" id="L152">152</span>        text: &quot;では、読み込んだあいさつブロックに「プラ」を入れて、結果が「プラさん」になることを確認してください。わたしの名前です、少し照れますね。&quot;
 <span class="ln" id="L153">153</span>        figure:
 <span class="ln" id="L154">154</span>          asset: result_contract_practice_2
 <span class="ln" id="L155">155</span>          alt: &quot;「プラにあいさつ」ブロックが赤い枠で囲まれている。ステージの星が「プラさん」と言っている。&quot;
@@ -158,7 +158,7 @@
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--practice-3">会話で読む</a><span class="ln" id="L158">158</span>    - Moko.say:
 <span class="ln" id="L159">159</span>        styles: [moko]
 <span class="ln" id="L160">160</span>        anchor: practice-3
-<span class="ln" id="L161">161</span>        text: 表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。
+<span class="ln" id="L161">161</span>        text: &quot;自分の作業コピーで表示文を変えたら、決まった手順で読み直して更新するね。見た目だけ変えたのか、opcodeや入力の契約まで変えたのか、分けて見とく。&quot;
 <span class="ln" id="L162">162</span>        waitFor: advance
 </div><span class="ln" id="L163">163</span>    - goto: more
 <span class="ln" id="L164">164</span><span id="scene-more"></span>  more:
@@ -172,35 +172,35 @@
 <span class="ln" id="L172">172</span>        styles: [pura]
 <span class="ln" id="L173">173</span>        anchor: question
 <span class="ln" id="L174">174</span>        text: |-
-<span class="ln" id="L175">175</span>          opcodeがgreetのブロックの処理は？
+<span class="ln" id="L175">175</span>          opcodeがgreetのブロックの処理について、正しいのはどちらでしょうか？
 <span class="ln" id="L176">176</span>          A：対応するgreetメソッドに書く
 <span class="ln" id="L177">177</span>          B：表示名と同じ文章のファイルを作ればよい
-<span class="ln" id="L178">178</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L178">178</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L179">179</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--explanation">会話で読む</a><span class="ln" id="L180">180</span>    - Pura.say:
 <span class="ln" id="L181">181</span>        styles: [pura]
 <span class="ln" id="L182">182</span>        anchor: explanation
-<span class="ln" id="L183">183</span>        text: A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。
+<span class="ln" id="L183">183</span>        text: &quot;答えはAです。opcodeと処理メソッドを対応させます。表示する文と内部の識別子は、役割を分けて考えましょう。&quot;
 <span class="ln" id="L184">184</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--caution-0">会話で読む</a><span class="ln" id="L185">185</span>    - Pura.say:
 <span class="ln" id="L186">186</span>        styles: [pura]
 <span class="ln" id="L187">187</span>        anchor: caution-0
-<span class="ln" id="L188">188</span>        text: 表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。
+<span class="ln" id="L188">188</span>        text: &quot;大事なことなので、もう一度。表示文、opcode、拡張idは役割が違います。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がありますよ。&quot;
 <span class="ln" id="L189">189</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--caution-1">会話で読む</a><span class="ln" id="L190">190</span>    - Moko.say:
 <span class="ln" id="L191">191</span>        styles: [moko]
 <span class="ln" id="L192">192</span>        anchor: caution-1
-<span class="ln" id="L193">193</span>        text: ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。
+<span class="ln" id="L193">193</span>        text: &quot;直したのに変わらない！ ってときは、ブラウザーが古い拡張を持ったままかも。変えたファイルと、ほんとに読み込んだ版を見比べるね。&quot;
 <span class="ln" id="L194">194</span>        waitFor: advance
 </div><span class="ln" id="L195">195</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#extension-authoring-contract--takeaway">会話で読む</a><span class="ln" id="L196">196</span>    - Moko.say:
 <span class="ln" id="L197">197</span>        styles: [moko]
 <span class="ln" id="L198">198</span>        anchor: takeaway
 <span class="ln" id="L199">199</span>        text: |-
-<span class="ln" id="L200">200</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L201">201</span>          getInfoはブロックの説明を返す
-<span class="ln" id="L202">202</span>          opcodeと処理メソッドを対応させる
-<span class="ln" id="L203">203</span>          表示文と内部の識別子を区別する
+<span class="ln" id="L200">200</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L201">201</span>          getInfoは、ブロックの説明を返す係
+<span class="ln" id="L202">202</span>          opcodeと処理メソッドは、名前でつながってる
+<span class="ln" id="L203">203</span>          見える文と、中の識別子は別もの！
 <span class="ln" id="L204">204</span>        waitFor: advance
 </div><span class="ln" id="L205">205</span>bubbleStyles:
 <span class="ln" id="L206">206</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

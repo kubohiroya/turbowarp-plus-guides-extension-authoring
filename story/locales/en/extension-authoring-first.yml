@@ -9,24 +9,24 @@ strings:
     en: Tell the comparison example made of standard blocks from the block you add with JavaScript.
 lines:
   want:
-    ja: 「モコさん」と返す自分のブロックを一つ作ってみたい。「モコさま」にしたい気持ちは、ぐっとこらえるよ。
+    ja: 「モコさん」って返すブロックを、自分で一つ作ってみたい。ほんとは「モコさま」がいいけど、ぐっとこらえる。
     en: I want to make one block of my own that returns "Moko!". I'd really like "The Great Moko!", but I'll hold back.
   clarify:
-    ja: まず表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたいのかな？
-    en: So rather than making it look fancy, you want to start with the smallest extension that takes an input and returns a string?
+    ja: よくこらえました。表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたい、ということですね？
+    en: Well done for holding back. So rather than making it look fancy, you want to start with the smallest extension that takes an input and returns a string?
   answer:
-    ja: うん。標準ブロックと同じ結果になることを確認したい。
-    en: Yes. I want to check that it gives the same result as the standard blocks.
+    ja: うん。標準ブロックで作ったのと、同じ結果になるか見たい。
+    en: Yeah. I want to see if it gives the same result as the standard blocks.
   capability:
-    ja: 標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。
-    en: You can tell the comparison example made of standard blocks from the block you add with JavaScript.
+    ja: では、標準ブロックでの比較例と、JavaScriptで追加するブロックを、区別できるようになりましょう。
+    en: Then let us learn to tell the comparison example made of standard blocks from the block you add with JavaScript.
   feature-0:
-    ja: 関数が分かったから、次はブロックを百個増やすぞ！
-    en: I've got functions now, so next I'll add a hundred blocks!
+    ja: 関数はもう分かった！ 次はブロックを百個増やして、あとは全部やってもらうぞ！
+    en: I've got functions now! Next I'll add a hundred blocks and let them do everything for me!
   feature-1:
-    ja: まず一個から。機能拡張は、エディタに新しいブロックとその処理を提供する仕組みだよ。
+    ja: 頼もしいですが、まず一個からにしましょう。機能拡張は、エディタに新しいブロックとその処理を提供する仕組みです。
     en:
-      - "Start with one. An extension is a way to give the editor "
+      - "That is the spirit, but please start with one. An extension is a way to give the editor "
       - span:
           text: new blocks and the code behind them
           style: keyword
@@ -39,35 +39,35 @@ lines:
         ja: ブロックを増やす
         en: Add a block of your own
   feature-2:
-    ja: Scratchの「ブロック定義」を作るのと同じ？
-    en: Is that the same as making a custom block in Scratch?
+    ja: Scratchの「ブロック定義」を作るのと同じ？ それなら楽ちんなんだけど。
+    en: Is that the same as making a custom block in Scratch? That would be easy.
   feature-3:
-    ja: 作品内の手順をまとめる定義ブロックとは違う。ここではTurboWarp互換のJavaScript拡張を作るんだ。
-    en: No. A custom block groups steps inside a project. Here we're making a TurboWarp-compatible JavaScript extension.
+    ja: いいえ、別のものなんです。ブロック定義は、作品内の手順をまとめるものです。ここではTurboWarp互換のJavaScript拡張を作ります。
+    en: No, they are different things. A custom block groups steps inside a project. Here we are making a TurboWarp-compatible JavaScript extension.
   feature-4:
     ja: じゃあ標準Scratchのサイトにも、そのまま読み込める？
     en: Then can I load it on the standard Scratch site too?
   feature-5:
-    ja: 任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではないよ。Plusや対応するTurboWarp環境を使おう。
-    en: You can't load just any JavaScript extension on the standard Scratch site. Use Plus, or a TurboWarp environment that supports it.
+    ja: 残念ながら、任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではありません。Plusや、対応するTurboWarp環境を使ってください。
+    en: Unfortunately, you cannot load just any JavaScript extension on the standard Scratch site. Please use Plus, or a TurboWarp environment that supports it.
   feature-6:
-    ja: 題材は「名前にさんをつける」丸いブロック。小さくて、結果が分かりやすいね。
-    en: Our example is a round block that adds "!" to a name. It's small, and the result is easy to see.
+    ja: 作るのは「名前にさんをつける」丸いブロック。小さい！ これなら、うまくいったかすぐ分かるね。
+    en: We're making a round block that adds "!" to a name. It's tiny! I can see right away if it worked.
   feature-7:
-    ja: ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録する。この三つが入口だ。
-    en: You declare the blocks in getInfo, write a method that does the work, and register an instance. Those three are the way in.
+    ja: ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録します。この三つが入口です。クラスが一つあれば足りるのが実に美しくて……はい、先へ進みますね。
+    en: You declare the blocks in getInfo, write a method that does the work, and register an instance. Those three are the way in. It is so beautiful that a single class is enough... yes, let us move on.
   feature-8:
-    ja: 完成例は教材のリンクから読めるよ。講座の会話を読むために、その例を読み込む必要はないんだ。
-    en: You can read the finished example from the link in the lesson. You don't have to load it just to read this conversation.
+    ja: 完成例、教材のリンクから読めるじゃん。会話を読むだけなら、読み込まなくていいの？
+    en: Hey, I can read the finished example from the link in the lesson. If I'm just reading this conversation, do I not have to load it?
   feature-9:
-    ja: 教材と開発例を分けてあるから、説明を読んでから、自分の練習用プロジェクトで試せるよ。
-    en: The lesson and the development example are separate, so you can read the explanation first, then try it in your own practice project.
+    ja: はい、必要ありません。教材と開発例は分けてあります。説明を読んでから、ご自分の練習用プロジェクトで試してくださいね。
+    en: That is right, you do not. The lesson and the development example are separate. Please read the explanation first, then try it in your own practice project.
   how:
-    ja: 「ブロックを増やす」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Add a block of your own" for myself. What do I use, and what should I check?
+    ja: 「ブロックを増やす」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Add a block of your own", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
-    en: Click the G script in the lesson sprite. It joins the input "Moko" and "!", and comparison result becomes "Moko!".
+    ja: 講座用スプライトのGのかたまりをクリックしてください。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になります。
+    en: Please click the G script in the lesson sprite. It joins the input "Moko" and "!", and comparison result becomes "Moko!".
     figure:
       alt:
         ja: 「入力」と「さん」をつないで「比較用の結果」に入れるかたまりと、実行後の変数。入力はモコ、比較用の結果はモコさん。
@@ -76,14 +76,14 @@ lines:
         ja: Gのかたまりを実行した後：比較用の結果は「モコさん」
         en: 'After running the G script: comparison result is "Moko!"'
   practice-1:
-    ja: JavaScript例を開き、getInfoの宣言とgreetの処理を読むね。ネット通信やファイル操作をしない例だよ。
-    en: I'll open the JavaScript example and read the declaration in getInfo and what greet does. This example doesn't use the network or files.
+    ja: 次はJavaScript例を開いて、getInfoの宣言とgreetの処理を読むね。ネット通信もファイル操作もしてない。よし！
+    en: Next I open the JavaScript example and read the declaration in getInfo and what greet does. No network, no files. Good!
   practice-2:
-    ja: 練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込もう。読み込み方法は利用しているEditorの機能ガイドで確認する。
-    en: In a practice project, open the screen for loading a custom extension, and load the example you've read, from a file or a supported URL. See the feature guide for your editor for how to load it.
+    ja: 練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込んでください。読み込み方法は、利用しているEditorの機能ガイドで確認できます。
+    en: In a practice project, please open the screen for loading a custom extension, and load the example you have read, from a file or a supported URL. You can see how to load it in the feature guide for your editor.
   practice-3:
-    ja: 追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。
-    en: I'll show the result of the new "say hi to Moko" block with "say". I'll check that it's "Moko!", the same as the standard example.
+    ja: 「モコにあいさつ」ってブロックが増えた！ 「言う」に入れたら……「モコさん」。標準の比較例と同じだ！
+    en: I've got a new "say hi to Moko" block! I put it in "say", and... "Moko!". Same as the standard example!
     figure:
       alt:
         ja: 「モコにあいさつ」ブロックが「言う」の中に入り、赤い枠で囲まれている。ステージの星が「モコさん」と言っている。
@@ -93,35 +93,35 @@ lines:
         en: "The extension's block inside \"say\": \"Moko!\", the same as the standard example"
   question:
     ja: |-
-      この講座で作るものは？
+      この講座で作るものは、どちらでしょうか？
       A：標準Scratchへ必ず追加できるブロック
       B：対応環境向けのJavaScript機能拡張
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       What do you make in this course?
       A: A block you can always add to standard Scratch
       B: A JavaScript extension for environments that support it
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。TurboWarp互換のAPIを使った機能拡張だよ。標準Scratchサイトと、対応環境の違いを確認して使おう。
-    en: B. It's an extension that uses a TurboWarp-compatible API. Check how the environments that support it differ from the standard Scratch site.
+    ja: 答えはBです。TurboWarp互換のAPIを使った機能拡張です。標準Scratchサイトと、対応環境の違いを確認して使いましょう。
+    en: The answer is B. It is an extension that uses a TurboWarp-compatible API. Please check how the environments that support it differ from the standard Scratch site.
   caution-0:
-    ja: この教材を開いても、教材のJavaScript例を信用・実行したことにはならない。読み込むコードと権限は別に確認する。
-    en: Opening this lesson doesn't mean you have trusted or run its JavaScript example. Check the code you load, and its permissions, separately.
+    ja: 念のため、この教材を開いても、教材のJavaScript例を信用・実行したことにはなりません。読み込むコードと権限は、別に確認してください。
+    en: Please note that opening this lesson does not mean you have trusted or run its JavaScript example. Please check the code you load, and its permissions, separately.
   caution-1:
-    ja: 標準の比較コードが動くことは、JavaScript拡張が読み込めた証拠ではない。追加カテゴリと実際の結果の両方を見る。
-    en: The standard comparison code working doesn't prove that the JavaScript extension has loaded. I'll look at both the new category and the real result.
+    ja: 標準の比較コードが動いても、JavaScript拡張が読み込めた証拠にはならないんだ。追加カテゴリと、ほんとの結果、両方見とくね。
+    en: So the standard comparison code working doesn't prove that the JavaScript extension loaded. I'll look at both the new category and the real result.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      定義ブロックと機能拡張は別の仕組み
-      対応するエディタとAPIを確認する
-      小さな一個から作り、動きを確かめる
+      ぼくも動かして確かめるね。
+      ブロック定義と機能拡張は、にてるけど別の仕組み
+      使えるエディタとAPIを見とく
+      百個はやめて、小さいのを一個。動かして確かめる！
     en: |-
-      I'll check for myself what I used and what happened.
-      Custom blocks and extensions are different things.
-      Check which editors and APIs it works with.
-      Start with one small block and check that it works.
+      I'll run it and check for myself.
+      Custom blocks and extensions look alike, but they're different things.
+      See which editors and APIs it works with.
+      Not a hundred: one small block. Run it and check!
 figures:
   figures/first.svg:
     - ja: ブロックを増やす

@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "ブロックの見た目は出たのに、クリックしても期待した処理が動かない。見た目は立派な自販機なのに、ボタンを押しても何も出てこないみたい。"
+        text: "ブロックの見た目は出たのに、クリックしても思ったように動かない。立派な自販機なのに、押してもジュースが出てこないみたい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 表示用の文と、内部で呼ぶメソッド名の対応を調べたいのかな？
+        text: "それはがっかりしますね。表示用の文と、内部で呼ぶメソッド名がどう対応しているかを、調べてみたいのでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。どの名前が一致していなければいけないか知りたい。
+        text: "それ。どことどこの名前が同じじゃないとダメなの？"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 宣言のopcode・引数名と、実装メソッドが対応しているか確認できます。
+        text: "宣言のopcode・引数名と、実装メソッドです。この二つが対応しているか、確かめ方をご案内しますね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: getInfoって「情報ください！」と大声で言う関数？
+        text: "getInfoって、「情報ください！」って大声で言う関数？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "エディタへブロックの説明を渡すメソッドだよ。"
+          - "逆に、エディタへブロックの説明を渡すメソッドなんです。"
           - span: {text: "拡張のid、表示名、ブロック一覧", style: keyword}
-          - "などを返すんだ。"
+          - "などを返しますよ。"
         figure:
           asset: figure_extension_authoring_contract
           alt: "見た目と処理の説明図"
@@ -80,47 +80,47 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: 表示名は変えられるけど、idは作品の識別に使うんだね。
+        text: "表示名とidって、どう違うの？ 表示名なら、あとで変えてもいい？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: そう。英数字の適切なidを選び、他の拡張と衝突させない。公開後に変えると既存作品との関係が変わり得るよ。
+        text: "表示名は変えられますが、idは作品の識別に使います。英数字の適切なidを選び、他の拡張と衝突させないでください。公開後に変えると、既存作品との関係が変わり得ますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: opcodeがgreetなら、実装もgreet(args)。名前がつながっている！
+        text: "opcodeがgreetで、実装もgreet(args)。あ、同じ名前！ ここでつながってるんだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: 見た目のtextと、内部の識別子opcodeは別。翻訳で表示文を変えても、内部の約束は保つとよいね。
+        text: "よく見つけました。見た目のtextと、内部の識別子opcodeは別のものです。翻訳で表示文を変えても、内部の約束は保つとよいですよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: ブロックの形は全部丸にする？
+        text: "ブロックの形は、ぜんぶ丸でいい？ おだんごみたいでかわいいし。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 値を返すreporter、真偽を返すboolean、動作するcommandなど、使う側が期待する役割に合わせよう。
+        text: "かわいいのですが、使う側が期待する役割に合わせましょう。値を返すのはreporter、真偽を返すのはboolean、動作するのはcommandです。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: 最後にScratch.extensions.registerで登録すると、エディタに見つけてもらえるんだ。
+        text: "で、最後にScratch.extensions.registerで登録。これをやらないと、エディタに見つけてもらえないんだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: 宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さな状態で確認しよう。
+        text: "はい。エディタはgetInfoの返り値からパレットを組み立てていて……こほん。宣言と実装が一致するか、登録が一回か、読み込みエラーがないかを、小さいうちに確認しましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「見た目と処理」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「見た目と処理」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -134,22 +134,22 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 例のgetInfoでidがpuramokolesson、最初のopcodeがgreetであることを確認しよう。表示文のNAMEとargumentsのNAMEも照合する。
+        text: "例のgetInfoで、idがpuramokolesson、最初のopcodeがgreetであることを確認してください。表示文のNAMEと、argumentsのNAMEも照合しましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: 同じクラスのgreet(args)を見つけるね。args.NAMEを文字列に変えて「さん」をつなぎ、returnしている。
+        text: "同じクラスのgreet(args)は……あった！ args.NAMEを文字列に変えて、「さん」をくっつけて、returnしてる。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 読み込んだあいさつブロックに「プラ」を入れ、結果が「プラさん」になることを確認しよう。
+        text: "では、読み込んだあいさつブロックに「プラ」を入れて、結果が「プラさん」になることを確認してください。わたしの名前です、少し照れますね。"
         figure:
           asset: result_contract_practice_2
           alt: "「プラにあいさつ」ブロックが赤い枠で囲まれている。ステージの星が「プラさん」と言っている。"
@@ -158,7 +158,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 表示文を自分の作業コピーで変えた場合は、対応する読み直し手順で拡張を更新するね。見た目だけを変えたのか、opcodeや入力の契約まで変えたのかを分けて確認する。
+        text: "自分の作業コピーで表示文を変えたら、決まった手順で読み直して更新するね。見た目だけ変えたのか、opcodeや入力の契約まで変えたのか、分けて見とく。"
         waitFor: advance
     - goto: more
   more:
@@ -172,35 +172,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          opcodeがgreetのブロックの処理は？
+          opcodeがgreetのブロックの処理について、正しいのはどちらでしょうか？
           A：対応するgreetメソッドに書く
           B：表示名と同じ文章のファイルを作ればよい
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。opcodeと処理メソッドを対応させるんだ。表示する文と内部の識別子は、役割を分けて考えよう。
+        text: "答えはAです。opcodeと処理メソッドを対応させます。表示する文と内部の識別子は、役割を分けて考えましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 表示文、opcode、拡張idには役割の違いがある。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がある。
+        text: "大事なことなので、もう一度。表示文、opcode、拡張idは役割が違います。既存作品が使うidやopcodeを変えると、保存済みブロックが動かなくなる場合がありますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: ブラウザーが古い拡張を保持している場合がある。変更したファイルと実際に読み込んだ版を確認する。
+        text: "直したのに変わらない！ ってときは、ブラウザーが古い拡張を持ったままかも。変えたファイルと、ほんとに読み込んだ版を見比べるね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          getInfoはブロックの説明を返す
-          opcodeと処理メソッドを対応させる
-          表示文と内部の識別子を区別する
+          ぼくも動かして確かめるね。
+          getInfoは、ブロックの説明を返す係
+          opcodeと処理メソッドは、名前でつながってる
+          見える文と、中の識別子は別もの！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

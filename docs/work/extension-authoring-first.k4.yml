@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "「モコさん」と返す自分のブロックを一つ作ってみたい。「モコさま」にしたい気持ちは、ぐっとこらえるよ。"
+        text: "「モコさん」って返すブロックを、自分で一つ作ってみたい。ほんとは「モコさま」がいいけど、ぐっとこらえる。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: まず表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたいのかな？
+        text: "よくこらえました。表示を飾るより、入力を受けて文字列を返す最小の拡張から始めたい、ということですね？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。標準ブロックと同じ結果になることを確認したい。
+        text: "うん。標準ブロックで作ったのと、同じ結果になるか見たい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 標準ブロックでの比較例と、JavaScriptで追加するブロックを区別できます。
+        text: "では、標準ブロックでの比較例と、JavaScriptで追加するブロックを、区別できるようになりましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 関数が分かったから、次はブロックを百個増やすぞ！
+        text: "関数はもう分かった！ 次はブロックを百個増やして、あとは全部やってもらうぞ！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "まず一個から。機能拡張は、エディタに"
+          - "頼もしいですが、まず一個からにしましょう。機能拡張は、エディタに"
           - span: {text: "新しいブロックとその処理", style: keyword}
-          - "を提供する仕組みだよ。"
+          - "を提供する仕組みです。"
         figure:
           asset: figure_extension_authoring_first
           alt: "ブロックを増やすの説明図"
@@ -80,47 +80,47 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: Scratchの「ブロック定義」を作るのと同じ？
+        text: "Scratchの「ブロック定義」を作るのと同じ？ それなら楽ちんなんだけど。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: 作品内の手順をまとめる定義ブロックとは違う。ここではTurboWarp互換のJavaScript拡張を作るんだ。
+        text: "いいえ、別のものなんです。ブロック定義は、作品内の手順をまとめるものです。ここではTurboWarp互換のJavaScript拡張を作ります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: じゃあ標準Scratchのサイトにも、そのまま読み込める？
+        text: "じゃあ標準Scratchのサイトにも、そのまま読み込める？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: 任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではないよ。Plusや対応するTurboWarp環境を使おう。
+        text: "残念ながら、任意のJavaScript拡張を標準Scratchサイトへ読み込めるわけではありません。Plusや、対応するTurboWarp環境を使ってください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 題材は「名前にさんをつける」丸いブロック。小さくて、結果が分かりやすいね。
+        text: "作るのは「名前にさんをつける」丸いブロック。小さい！ これなら、うまくいったかすぐ分かるね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録する。この三つが入口だ。
+        text: "ブロックの情報をgetInfoで宣言し、処理のメソッドを書き、インスタンスを登録します。この三つが入口です。クラスが一つあれば足りるのが実に美しくて……はい、先へ進みますね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: 完成例は教材のリンクから読めるよ。講座の会話を読むために、その例を読み込む必要はないんだ。
+        text: "完成例、教材のリンクから読めるじゃん。会話を読むだけなら、読み込まなくていいの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: 教材と開発例を分けてあるから、説明を読んでから、自分の練習用プロジェクトで試せるよ。
+        text: "はい、必要ありません。教材と開発例は分けてあります。説明を読んでから、ご自分の練習用プロジェクトで試してくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「ブロックを増やす」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「ブロックを増やす」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -134,13 +134,13 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: {block: key}
-        text: 講座用スプライトのGのかたまりをクリックしよう。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になる。
+        text: "講座用スプライトのGのかたまりをクリックしてください。入力「モコ」と「さん」をつないで、比較用の結果が「モコさん」になります。"
         figure:
           asset: result_first_practice_0
           alt: "「入力」と「さん」をつないで「比較用の結果」に入れるかたまりと、実行後の変数。入力はモコ、比較用の結果はモコさん。"
@@ -149,17 +149,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: JavaScript例を開き、getInfoの宣言とgreetの処理を読むね。ネット通信やファイル操作をしない例だよ。
+        text: "次はJavaScript例を開いて、getInfoの宣言とgreetの処理を読むね。ネット通信もファイル操作もしてない。よし！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込もう。読み込み方法は利用しているEditorの機能ガイドで確認する。
+        text: "練習用プロジェクトでカスタム拡張の読み込み画面を開き、確認した例をファイルまたは対応するURL指定で読み込んでください。読み込み方法は、利用しているEditorの機能ガイドで確認できます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 追加された「モコにあいさつ」ブロックの結果を「言う」などで表示するね。標準の比較例と同じ「モコさん」になることを確認する。
+        text: "「モコにあいさつ」ってブロックが増えた！ 「言う」に入れたら……「モコさん」。標準の比較例と同じだ！"
         figure:
           asset: result_first_practice_3
           alt: "「モコにあいさつ」ブロックが「言う」の中に入り、赤い枠で囲まれている。ステージの星が「モコさん」と言っている。"
@@ -177,35 +177,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この講座で作るものは？
+          この講座で作るものは、どちらでしょうか？
           A：標準Scratchへ必ず追加できるブロック
           B：対応環境向けのJavaScript機能拡張
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。TurboWarp互換のAPIを使った機能拡張だよ。標準Scratchサイトと、対応環境の違いを確認して使おう。
+        text: "答えはBです。TurboWarp互換のAPIを使った機能拡張です。標準Scratchサイトと、対応環境の違いを確認して使いましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: この教材を開いても、教材のJavaScript例を信用・実行したことにはならない。読み込むコードと権限は別に確認する。
+        text: "念のため、この教材を開いても、教材のJavaScript例を信用・実行したことにはなりません。読み込むコードと権限は、別に確認してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 標準の比較コードが動くことは、JavaScript拡張が読み込めた証拠ではない。追加カテゴリと実際の結果の両方を見る。
+        text: "標準の比較コードが動いても、JavaScript拡張が読み込めた証拠にはならないんだ。追加カテゴリと、ほんとの結果、両方見とくね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          定義ブロックと機能拡張は別の仕組み
-          対応するエディタとAPIを確認する
-          小さな一個から作り、動きを確かめる
+          ぼくも動かして確かめるね。
+          ブロック定義と機能拡張は、にてるけど別の仕組み
+          使えるエディタとAPIを見とく
+          百個はやめて、小さいのを一個。動かして確かめる！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

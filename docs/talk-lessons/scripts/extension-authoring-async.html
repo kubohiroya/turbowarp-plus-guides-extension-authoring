@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;待つ処理を書いたら、いつ結果が戻るか、停止すると何が残るか気になった。「ちょっと待ってて」って言われたまま、帰ってこない人を待つ気分。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;待つ処理を書いたけど、結果っていつ戻るの？ 止めたら何が残るの？ 「ちょっと待ってて」って言ったきり、おやつが出てこない気分。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 待機中にほかの処理が動くことと、タイマーの後片付けを分けたいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;それは落ち着きませんね。待機中にほかの処理が動くことと、タイマーの後片付けを、分けて考えたいのでしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: うん。この短い例が保証することと、まだ実装していないことを知りたい。
+<span class="ln" id="L48">48</span>        text: &quot;うん。この短い例で、どこまで当てにしていいの？ まだ作ってないとこも知りたい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,22 +58,22 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を確認できます。
+<span class="ln" id="L61">61</span>        text: &quot;では、Promiseで後から返る結果と、待ち時間の範囲・中断時の制約を、一つずつ確認していきましょう。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 時間のかかる処理？ 完了するまで、whileでずっと待てばいい！
+<span class="ln" id="L66">66</span>        text: &quot;時間のかかる処理？ 終わるまで、whileでぐるぐる待てばいいじゃん！ カップ麺の前でじーっと待つみたいに。&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;忙しく回り続ける待ち方は、処理を占有してしまう。&quot;
+<span class="ln" id="L72">72</span>          - &quot;ぐるぐる回り続ける待ち方だと、処理を占有してしまうんです。&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;非同期の処理&quot;, style: keyword}
 <span class="ln" id="L74">74</span>          - &quot;は、&quot;
 <span class="ln" id="L75">75</span>          - span: {text: &quot;Promise&quot;, style: keyword}
-<span class="ln" id="L76">76</span>          - &quot;で完了や結果を知らせよう。&quot;
+<span class="ln" id="L76">76</span>          - &quot;で完了や結果を知らせましょう。&quot;
 <span class="ln" id="L77">77</span>        figure:
 <span class="ln" id="L78">78</span>          asset: figure_extension_authoring_async
 <span class="ln" id="L79">79</span>          alt: &quot;待つ処理を作るの説明図&quot;
@@ -82,47 +82,47 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-2">会話で読む</a><span class="ln" id="L82">82</span>    - Moko.say:
 <span class="ln" id="L83">83</span>        styles: [moko]
 <span class="ln" id="L84">84</span>        anchor: feature-2
-<span class="ln" id="L85">85</span>        text: Promiseを返すと、そのブロックを呼んだスクリプトが結果を待てるんだね。
+<span class="ln" id="L85">85</span>        text: &quot;Promiseを返しとけば、ブロックを呼んだスクリプトが、結果が来るまで待っててくれるの？&quot;
 <span class="ln" id="L86">86</span>        waitFor: advance
 </div><div class="action" id="feature-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-3">会話で読む</a><span class="ln" id="L87">87</span>    - Pura.say:
 <span class="ln" id="L88">88</span>        styles: [pura]
 <span class="ln" id="L89">89</span>        anchor: feature-3
-<span class="ln" id="L90">90</span>        text: そう。他のスクリプトまで全部止める待ち方とは違う。サンプルには、少し待ってあいさつを返すブロックもあるよ。
+<span class="ln" id="L90">90</span>        text: &quot;はい。他のスクリプトまで全部止める待ち方とは違います。ちなみに、サンプルには少し待ってあいさつを返すブロックもありますよ。&quot;
 <span class="ln" id="L91">91</span>        waitFor: advance
 </div><div class="action" id="feature-4"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-4">会話で読む</a><span class="ln" id="L92">92</span>    - Moko.say:
 <span class="ln" id="L93">93</span>        styles: [moko]
 <span class="ln" id="L94">94</span>        anchor: feature-4
-<span class="ln" id="L95">95</span>        text: 待ち時間の入力を、とんでもなく大きくしたら？
+<span class="ln" id="L95">95</span>        text: &quot;じゃあさ、待ち時間にとんでもなく大きい数を入れたらどうなる？&quot;
 <span class="ln" id="L96">96</span>        waitFor: advance
 </div><div class="action" id="feature-5"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-5">会話で読む</a><span class="ln" id="L97">97</span>    - Pura.say:
 <span class="ln" id="L98">98</span>        styles: [pura]
 <span class="ln" id="L99">99</span>        anchor: feature-5
-<span class="ln" id="L100">100</span>        text: 扱う範囲を決めよう。今回の例は0〜2秒に収める。実際のアプリなら、要求や外部処理の性質に合わせて考える。
+<span class="ln" id="L100">100</span>        text: &quot;扱う範囲を決めておきましょう。今回の例は0〜2秒に収めます。実際のアプリなら、要求や外部処理の性質に合わせて考えてください。&quot;
 <span class="ln" id="L101">101</span>        waitFor: advance
 </div><div class="action" id="feature-6"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-6">会話で読む</a><span class="ln" id="L102">102</span>    - Moko.say:
 <span class="ln" id="L103">103</span>        styles: [moko]
 <span class="ln" id="L104">104</span>        anchor: feature-6
-<span class="ln" id="L105">105</span>        text: 通信に失敗したら、ずっと黙って待たせるのは困るね。
+<span class="ln" id="L105">105</span>        text: &quot;通信に失敗したら、ずーっと黙って待たされるの？ それはやだなあ。&quot;
 <span class="ln" id="L106">106</span>        waitFor: advance
 </div><div class="action" id="feature-7"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-7">会話で読む</a><span class="ln" id="L107">107</span>    - Pura.say:
 <span class="ln" id="L108">108</span>        styles: [pura]
 <span class="ln" id="L109">109</span>        anchor: feature-7
-<span class="ln" id="L110">110</span>        text: 失敗時に返す値や通知、タイムアウトなどを設計する。成功したふりをしないことが大切だよ。
+<span class="ln" id="L110">110</span>        text: &quot;ですから、失敗時に返す値や通知、タイムアウトなどを設計します。大切なのは、成功したふりをしないことです。&quot;
 <span class="ln" id="L111">111</span>        waitFor: advance
 </div><div class="action" id="feature-8"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-8">会話で読む</a><span class="ln" id="L112">112</span>    - Moko.say:
 <span class="ln" id="L113">113</span>        styles: [moko]
 <span class="ln" id="L114">114</span>        anchor: feature-8
-<span class="ln" id="L115">115</span>        text: 停止ボタンを押したら、外部で始めた仕事も必ず止まる？
+<span class="ln" id="L115">115</span>        text: &quot;停止ボタンを押したら、外で始めた仕事もぜんぶ止まる？&quot;
 <span class="ln" id="L116">116</span>        waitFor: advance
 </div><div class="action" id="feature-9"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--feature-9">会話で読む</a><span class="ln" id="L117">117</span>    - Pura.say:
 <span class="ln" id="L118">118</span>        styles: [pura]
 <span class="ln" id="L119">119</span>        anchor: feature-9
-<span class="ln" id="L120">120</span>        text: Promise自体に一律の中止機能はない。止められる仕組みや後始末が必要か、利用するAPIと実行環境に合わせて設計しよう。
+<span class="ln" id="L120">120</span>        text: &quot;Promise自体に一律の中止機能はないんです。中止にはAbortControllerという別の道具があって……あ、止める仕組みや後始末が必要か、利用するAPIと実行環境に合わせて設計しましょう。&quot;
 <span class="ln" id="L121">121</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--how">会話で読む</a><span class="ln" id="L122">122</span>    - Moko.say:
 <span class="ln" id="L123">123</span>        styles: [moko]
 <span class="ln" id="L124">124</span>        anchor: how
-<span class="ln" id="L125">125</span>        text: 「待つ処理を作る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L125">125</span>        text: &quot;長くなるとこだった。「待つ処理を作る」、ぼくもやってみたい。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L126">126</span>        waitFor: advance
 </div><span class="ln" id="L127">127</span>    - goto: practice
 <span class="ln" id="L128">128</span><span id="scene-practice"></span>  practice:
@@ -136,17 +136,17 @@
 <span class="ln" id="L136">136</span>        styles: [pura]
 <span class="ln" id="L137">137</span>        anchor: prepare
 <span class="ln" id="L138">138</span>        point: code.workspace
-<span class="ln" id="L139">139</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+<span class="ln" id="L139">139</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。&quot;
 <span class="ln" id="L140">140</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--practice-0">会話で読む</a><span class="ln" id="L141">141</span>    - Pura.say:
 <span class="ln" id="L142">142</span>        styles: [pura]
 <span class="ln" id="L143">143</span>        anchor: practice-0
-<span class="ln" id="L144">144</span>        text: greetLaterは秒数を数値化し、0から2秒の範囲に収めてからPromiseを返す、とコードから確認しよう。
+<span class="ln" id="L144">144</span>        text: &quot;コードのgreetLaterを見てください。秒数を数値化し、0から2秒の範囲に収めてからPromiseを返しています。&quot;
 <span class="ln" id="L145">145</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--practice-1">会話で読む</a><span class="ln" id="L146">146</span>    - Moko.say:
 <span class="ln" id="L147">147</span>        styles: [moko]
 <span class="ln" id="L148">148</span>        anchor: practice-1
-<span class="ln" id="L149">149</span>        text: 拡張の待つブロックへ1秒とモコを入れ、結果を「言う」で表示するね。約1秒後にモコさんとなることを確認する。
+<span class="ln" id="L149">149</span>        text: &quot;拡張の待つブロックに1秒とモコを入れて、「言う」で出してみる。……1秒くらい待ったら、モコさんって出た！&quot;
 <span class="ln" id="L150">150</span>        figure:
 <span class="ln" id="L151">151</span>          asset: result_async_practice_1
 <span class="ln" id="L152">152</span>          alt: &quot;「1秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。実行した直後の星は何も言わず、約1秒後に「モコさん」と言う。&quot;
@@ -155,7 +155,7 @@
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--practice-2">会話で読む</a><span class="ln" id="L155">155</span>    - Pura.say:
 <span class="ln" id="L156">156</span>        styles: [pura]
 <span class="ln" id="L157">157</span>        anchor: practice-2
-<span class="ln" id="L158">158</span>        text: 0、負の値、2より大きな値も試そう。負の値は0秒、大きな値は2秒までに制限され、無制限に長く待たない。
+<span class="ln" id="L158">158</span>        text: &quot;0、負の値、2より大きな値も試してみてください。負の値は0秒、大きな値は2秒までに制限されるので、無制限に長く待つことはありません。&quot;
 <span class="ln" id="L159">159</span>        figure:
 <span class="ln" id="L160">160</span>          asset: result_async_practice_2
 <span class="ln" id="L161">161</span>          alt: &quot;「5秒後にモコにあいさつ」ブロックが赤い枠で囲まれている。約1.5秒後はまだ何も言わず、2秒を過ぎると「モコさん」と言う。&quot;
@@ -164,7 +164,7 @@
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--practice-3">会話で読む</a><span class="ln" id="L164">164</span>    - Moko.say:
 <span class="ln" id="L165">165</span>        styles: [moko]
 <span class="ln" id="L166">166</span>        anchor: practice-3
-<span class="ln" id="L167">167</span>        text: 停止ボタンを押す場合と、結果まで待つ場合を分けて観察するね。この例のsetTimeout自体には取消処理がないので、中断できるネット通信の完成例とは扱わない。
+<span class="ln" id="L167">167</span>        text: &quot;停止を押したときと、最後まで待ったとき、別々に見るね。このsetTimeoutには取消処理がないんだ。じゃあ、途中でやめられるネット通信の完成例にはならないね。&quot;
 <span class="ln" id="L168">168</span>        waitFor: advance
 </div><span class="ln" id="L169">169</span>    - goto: more
 <span class="ln" id="L170">170</span><span id="scene-more"></span>  more:
@@ -178,35 +178,35 @@
 <span class="ln" id="L178">178</span>        styles: [pura]
 <span class="ln" id="L179">179</span>        anchor: question
 <span class="ln" id="L180">180</span>        text: |-
-<span class="ln" id="L181">181</span>          非同期処理の完了を知らせるには？
+<span class="ln" id="L181">181</span>          非同期処理の完了を知らせるには、どちらがよいでしょうか？
 <span class="ln" id="L182">182</span>          A：無限ループで処理を占有する
 <span class="ln" id="L183">183</span>          B：Promiseを返して結果や失敗を扱う
-<span class="ln" id="L184">184</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L184">184</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L185">185</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--explanation">会話で読む</a><span class="ln" id="L186">186</span>    - Pura.say:
 <span class="ln" id="L187">187</span>        styles: [pura]
 <span class="ln" id="L188">188</span>        anchor: explanation
-<span class="ln" id="L189">189</span>        text: B。完了の通知と失敗時の方針を用意しよう。停止やタイムアウト、後始末は別に設計が必要になる場合があるよ。
+<span class="ln" id="L189">189</span>        text: &quot;答えはBです。完了の通知と、失敗時の方針を用意しましょう。停止やタイムアウト、後始末は、別に設計が必要になる場合がありますよ。&quot;
 <span class="ln" id="L190">190</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--caution-0">会話で読む</a><span class="ln" id="L191">191</span>    - Pura.say:
 <span class="ln" id="L192">192</span>        styles: [pura]
 <span class="ln" id="L193">193</span>        anchor: caution-0
-<span class="ln" id="L194">194</span>        text: 待ち時間は正確な時計の保証ではない。負荷などで結果が遅れる場合がある。
+<span class="ln" id="L194">194</span>        text: &quot;念のため、待ち時間は正確な時計の保証ではありません。負荷などで結果が遅れる場合があります。&quot;
 <span class="ln" id="L195">195</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--caution-1">会話で読む</a><span class="ln" id="L196">196</span>    - Moko.say:
 <span class="ln" id="L197">197</span>        styles: [moko]
 <span class="ln" id="L198">198</span>        anchor: caution-1
-<span class="ln" id="L199">199</span>        text: 外部通信を追加する場合は許可・失敗・タイムアウト・取消・古い結果の無視を別に設計する。教材の短いタイマーだけではそこまで扱っていない。
+<span class="ln" id="L199">199</span>        text: &quot;外部通信をつけるなら、許可、失敗、タイムアウト、取消、古い結果の無視を別に設計するんだね。この短いタイマーだけじゃ、そこまでやってないもんね。&quot;
 <span class="ln" id="L200">200</span>        waitFor: advance
 </div><span class="ln" id="L201">201</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#extension-authoring-async--takeaway">会話で読む</a><span class="ln" id="L202">202</span>    - Moko.say:
 <span class="ln" id="L203">203</span>        styles: [moko]
 <span class="ln" id="L204">204</span>        anchor: takeaway
 <span class="ln" id="L205">205</span>        text: |-
-<span class="ln" id="L206">206</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L207">207</span>          Promiseで非同期処理の完了を伝える
-<span class="ln" id="L208">208</span>          失敗・入力範囲・時間の上限を考える
-<span class="ln" id="L209">209</span>          中止と後始末を別に検討する
+<span class="ln" id="L206">206</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L207">207</span>          非同期処理が終わったら、Promiseでお知らせ
+<span class="ln" id="L208">208</span>          失敗したとき、入力範囲、時間の上限も考えとく
+<span class="ln" id="L209">209</span>          中止と後始末は、また別の話！
 <span class="ln" id="L210">210</span>        waitFor: advance
 </div><span class="ln" id="L211">211</span>bubbleStyles:
 <span class="ln" id="L212">212</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "入力欄を空にしたり123を入れたりしたとき、結果を決めていなかった。空っぽの箱を渡されたら、ぼくだって困っちゃう。"
+        text: "入力欄が空のときとか、123を入れたときとか、結果を決めてなかった。お弁当箱を開けたら空っぽ、みたいな。ぼくなら泣く。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 文字列として扱う約束と、許す入力の範囲を先に決めたいのかな？
+        text: "それは困りますね。文字列として扱う約束と、許す入力の範囲を、先に決めておきたいということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。三つの入力で同じ規則を使えているか確かめたい。
+        text: "うん。三つ入れてみて、どれも同じ規則になってるか確かめたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,22 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 文字列・空欄・数値の入力について、変換後の結果を具体的に確認できます。
+        text: "分かりました。文字列・空欄・数値を入れたとき、変換後にどんな結果になるのかを、具体的に確認していきましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: "[NAME]って書けば、ぼくの名前を自動で知ってくれる？"
+        text: "[NAME]って書いとけば、ぼくの名前を勝手に入れてくれる？ 打つのめんどくさい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "そこは入力の置き場所。"
+          - "そこは入力の置き場所なんです。"
           - span: {text: "arguments", style: keyword}
           - "にNAMEの型や初期値を宣言し、実行時は"
           - span: {text: "args.NAME", style: keyword}
-          - "で受け取るよ。"
+          - "で受け取りますよ。"
         figure:
           asset: figure_extension_authoring_arguments
           alt: "入力と結果の説明図"
@@ -82,47 +82,47 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: 初期値は「モコ」。そこへ「プラ」を入れれば「プラさん」が返るね。
+        text: "あ、初期値が「モコ」になってる！ じゃあ「プラ」に変えたら、「プラさん」が返ってくるんだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: reporterの結果はreturnで返す。consoleへのログや、画面へセリフを出すこととは違う働きだよ。
+        text: "はい。reporterの結果はreturnで返します。ちなみに、consoleへのログや、画面へセリフを出すこととは違う働きですよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: 入力型を文字列に指定したから、絶対に文字しか来ないよね？
+        text: "入力型は文字列にしたよ。もう絶対、文字しか来ないよね？ 安心して寝ていい？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: 型の指定は入力欄の形などの目安で、実行時の値を保証しない。必要な型へ変換して扱おう。
+        text: "寝るのは少し待ってください。型の指定は入力欄の形などの目安で、実行時の値は保証しません。必要な型へ変換して扱いましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 今回はScratch.Cast.toStringを使う。数値が入っても、文字としてつなげられるね。
+        text: "Scratch.Cast.toStringってやつに通すんだ。数値が来ても、文字になってつながる。便利！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 数値ならtoNumberなど、意図に合った変換を選ぼう。空欄や想定外の入力をどう扱うかも仕様にするんだ。
+        text: "数値ならtoNumberなど、意図に合った変換を選びます。JavaScriptは足し算と文字の連結が同じ+なので、型しだいで……失礼、空欄や想定外の入力をどう扱うかも仕様にしましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: 「モコ」、空文字、123。別々の入力で、期待した結果と比べてみよう。
+        text: "「モコ」と、空文字と、123。ひとつずつ入れて、思ったとおりになるか食べ比べ……じゃなくて、見比べる！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: 一般の関数講座で扱った入力・結果・契約が、拡張ブロックの設計にもつながるね。
+        text: "よい比べ方です。一般の関数講座で扱った入力・結果・契約が、拡張ブロックの設計にもつながるんですよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「入力と結果」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「入力と結果」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -136,18 +136,18 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: この例の約束を「入力を文字列にして、その後ろへ『さん』を付ける」と読む。期待値はモコさん、さん、123さんだよ。
+        text: "この例の約束は「入力を文字列にして、その後ろへ『さん』を付ける」と読みます。期待値は、モコさん、さん、123さんです。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: key}
-        text: 比較用スプライトの入力をモコ・空欄・123へ順番に変えてGを実行するね。それぞれの比較用の結果を記録する。
+        text: "比較用スプライトの入力を、モコ・空欄・123の順に変えて、毎回Gを実行。出てきた比較用の結果も、ちゃんとメモしたよ。"
         figure:
           asset: result_arguments_practice_1
           alt: "入力がモコのとき比較用の結果はモコさん。入力が空欄のとき、さん。入力が123のとき、123さん。"
@@ -156,12 +156,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 実際の拡張ブロックでも同じ三つの入力を試し、決めた期待値と照合しよう。
+        text: "ありがとうございます。実際の拡張ブロックでも同じ三つの入力を試し、決めた期待値と照合してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: もし数値の計算をする拡張なら、数値変換・範囲・不正な入力を別に設計するね。文字列の例の動きをそのまま一般化しない。
+        text: "数値を計算する拡張だったら、数値変換と範囲と、変な入力のときを別に考えるんだね。文字列の例がこうだから計算も同じ、とは思わないでおく。"
         waitFor: advance
     - goto: more
   more:
@@ -175,35 +175,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          宣言した入力型について正しいのは？
+          宣言した入力型について正しいのは、どちらでしょうか？
           A：実行時の値の型を常に保証する
           B：必要に応じて実装で型を変換する
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。別の形の値が届くことも考え、処理に必要な型へ変換しよう。初期値と実際の入力も区別してね。
+        text: "答えはBです。別の形の値が届くことも考え、処理に必要な型へ変換しましょう。初期値と実際の入力も区別してくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 見た目が数字でも文字列の用途がある。この例では123を計算せず、文字として扱う。
+        text: "見た目が数字でも、文字列として使うことがあります。念のため、この例では123を計算せず、文字として扱います。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 入力の宣言だけで処理が正しくなるわけではない。実装側の変換と範囲チェックを読む。
+        text: "入力を宣言したら終わり、じゃないんだ。中身のほうで変換してるか、範囲を見てるか、コードも読んどくね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          引数名を宣言・表示・実装で一致させる
-          結果はreturnで呼ぶ側へ返す
-          入力を必要な型へ変換して扱う
+          ぼくも動かして確かめるね。
+          引数名は、宣言・表示・実装でぜんぶ同じにする
+          結果はreturnで、呼んだほうへ返す
+          来た入力は、使いたい型に変えてから使う！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

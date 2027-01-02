@@ -52,13 +52,13 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-first__clarify
-        text: So rather than making it look fancy, you want to start with the smallest extension that takes an input and returns a string?
+        text: Well done for holding back. So rather than making it look fancy, you want to start with the smallest extension that takes an input and returns a string?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__answer
-        text: Yes. I want to check that it gives the same result as the standard blocks.
+        text: Yeah. I want to see if it gives the same result as the standard blocks.
         waitFor: advance
     - goto: extension-authoring-first__feature
   extension-authoring-first__feature:
@@ -87,20 +87,20 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-first__capability
-        text: You can tell the comparison example made of standard blocks from the block you add with JavaScript.
+        text: Then let us learn to tell the comparison example made of standard blocks from the block you add with JavaScript.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__feature-0
-        text: I've got functions now, so next I'll add a hundred blocks!
+        text: I've got functions now! Next I'll add a hundred blocks and let them do everything for me!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__feature-1
         text:
-          - "Start with one. An extension is a way to give the editor "
+          - "That is the spirit, but please start with one. An extension is a way to give the editor "
           - span:
               text: new blocks and the code behind them
               style: keyword
@@ -114,13 +114,13 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-first__feature-2
-        text: Is that the same as making a custom block in Scratch?
+        text: Is that the same as making a custom block in Scratch? That would be easy.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__feature-3
-        text: No. A custom block groups steps inside a project. Here we're making a TurboWarp-compatible JavaScript extension.
+        text: No, they are different things. A custom block groups steps inside a project. Here we are making a TurboWarp-compatible JavaScript extension.
         waitFor: advance
     - Moko.say:
         styles:
@@ -132,37 +132,37 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-first__feature-5
-        text: You can't load just any JavaScript extension on the standard Scratch site. Use Plus, or a TurboWarp environment that supports it.
+        text: Unfortunately, you cannot load just any JavaScript extension on the standard Scratch site. Please use Plus, or a TurboWarp environment that supports it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__feature-6
-        text: Our example is a round block that adds "!" to a name. It's small, and the result is easy to see.
+        text: We're making a round block that adds "!" to a name. It's tiny! I can see right away if it worked.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__feature-7
-        text: You declare the blocks in getInfo, write a method that does the work, and register an instance. Those three are the way in.
+        text: You declare the blocks in getInfo, write a method that does the work, and register an instance. Those three are the way in. It is so beautiful that a single class is enough... yes, let us move on.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__feature-8
-        text: You can read the finished example from the link in the lesson. You don't have to load it just to read this conversation.
+        text: Hey, I can read the finished example from the link in the lesson. If I'm just reading this conversation, do I not have to load it?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__feature-9
-        text: The lesson and the development example are separate, so you can read the explanation first, then try it in your own practice project.
+        text: That is right, you do not. The lesson and the development example are separate. Please read the explanation first, then try it in your own practice project.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__how
-        text: I want to try "Add a block of your own" for myself. What do I use, and what should I check?
+        text: I want to try "Add a block of your own", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: extension-authoring-first__practice
   extension-authoring-first__practice:
@@ -192,7 +192,7 @@ scenes:
           - pura
         anchor: extension-authoring-first__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
@@ -200,7 +200,7 @@ scenes:
         anchor: extension-authoring-first__practice-0
         point:
           block: key
-        text: Click the G script in the lesson sprite. It joins the input "Moko" and "!", and comparison result becomes "Moko!".
+        text: Please click the G script in the lesson sprite. It joins the input "Moko" and "!", and comparison result becomes "Moko!".
         figure:
           asset: result_first_practice_0
           alt: The script that joins "input" and "!" into "comparison result", and the variables after running it. Input is Moko, and comparison result is Moko!.
@@ -210,19 +210,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-first__practice-1
-        text: I'll open the JavaScript example and read the declaration in getInfo and what greet does. This example doesn't use the network or files.
+        text: Next I open the JavaScript example and read the declaration in getInfo and what greet does. No network, no files. Good!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__practice-2
-        text: In a practice project, open the screen for loading a custom extension, and load the example you've read, from a file or a supported URL. See the feature guide for your editor for how to load it.
+        text: In a practice project, please open the screen for loading a custom extension, and load the example you have read, from a file or a supported URL. You can see how to load it in the feature guide for your editor.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__practice-3
-        text: I'll show the result of the new "say hi to Moko" block with "say". I'll check that it's "Moko!", the same as the standard example.
+        text: I've got a new "say hi to Moko" block! I put it in "say", and... "Moko!". Same as the standard example!
         figure:
           asset: result_first_practice_3
           alt: The "say hi to Moko" block is inside "say", outlined in red. The star on the stage says "Moko!".
@@ -259,25 +259,25 @@ scenes:
           What do you make in this course?
           A: A block you can always add to standard Scratch
           B: A JavaScript extension for environments that support it
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__explanation
-        text: B. It's an extension that uses a TurboWarp-compatible API. Check how the environments that support it differ from the standard Scratch site.
+        text: The answer is B. It is an extension that uses a TurboWarp-compatible API. Please check how the environments that support it differ from the standard Scratch site.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-first__caution-0
-        text: Opening this lesson doesn't mean you have trusted or run its JavaScript example. Check the code you load, and its permissions, separately.
+        text: Please note that opening this lesson does not mean you have trusted or run its JavaScript example. Please check the code you load, and its permissions, separately.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-first__caution-1
-        text: The standard comparison code working doesn't prove that the JavaScript extension has loaded. I'll look at both the new category and the real result.
+        text: So the standard comparison code working doesn't prove that the JavaScript extension loaded. I'll look at both the new category and the real result.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -285,10 +285,10 @@ scenes:
           - moko
         anchor: extension-authoring-first__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Custom blocks and extensions are different things.
-          Check which editors and APIs it works with.
-          Start with one small block and check that it works.
+          I'll run it and check for myself.
+          Custom blocks and extensions look alike, but they're different things.
+          See which editors and APIs it works with.
+          Not a hundred: one small block. Run it and check!
         waitFor: advance
     - goto: extension-authoring-contract__motivation
   extension-authoring-contract__motivation:
@@ -317,19 +317,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-contract__want
-        text: My block showed up, but clicking it doesn't do what I expected. It's like a fine-looking vending machine that gives you nothing when you press the button.
+        text: My block showed up, but clicking it doesn't do what I expected. It's like a fine-looking vending machine that won't give me any juice.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__clarify
-        text: So you want to see how the text on the block matches the name of the method called inside?
+        text: How disappointing. So you would like to see how the text on the block matches the name of the method called inside?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__answer
-        text: Yes. I want to know which names have to match.
+        text: That's it. Which names have to match which?
         waitFor: advance
     - goto: extension-authoring-contract__feature
   extension-authoring-contract__feature:
@@ -358,7 +358,7 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-contract__capability
-        text: You can check that the opcode and argument names in the declaration match the method that does the work.
+        text: The opcode and argument names in the declaration have to match the method that does the work. I will show you how to check that they do.
         waitFor: advance
     - Moko.say:
         styles:
@@ -371,7 +371,7 @@ scenes:
           - pura
         anchor: extension-authoring-contract__feature-1
         text:
-          - "It's a method that hands the editor a description of the blocks. It returns things like "
+          - "It is the other way round: it is a method that hands the editor a description of the blocks. It returns things like "
           - span:
               text: the extension's id, its display name and the list of blocks
               style: keyword
@@ -385,55 +385,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-2
-        text: I can change the display name, but projects use the id to tell which extension it is.
+        text: What's the difference between the display name and the id? Can I change the display name later?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-3
-        text: Right. Choose a suitable id made of letters and numbers that won't clash with other extensions. If you change it after release, it may no longer match existing projects.
+        text: You can change the display name, but projects use the id to tell which extension it is. Please choose a suitable id made of letters and numbers that will not clash with other extensions. If you change it after release, it may no longer match existing projects.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-4
-        text: If the opcode is greet, the method is greet(args). The names are connected!
+        text: The opcode is greet, and the method is greet(args). Hey, same name! So that's where they connect.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-5
-        text: The text you see and the opcode, the internal identifier, are separate. If you change the text for a translation, it's best to keep the internal promise the same.
+        text: You found it well. The text you see and the opcode, the internal identifier, are separate. If you change the text for a translation, it is best to keep the internal promise the same.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-6
-        text: Should I make every block round?
+        text: Can I make every block round? They'd be cute, like dumplings.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-7
-        text: "Match the role the user expects: a reporter returns a value, a Boolean returns true or false, and a command does something."
+        text: They would be cute, but please match the role the user expects. A reporter returns a value, a Boolean returns true or false, and a command does something.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__feature-8
-        text: Finally, we register it with Scratch.extensions.register, so the editor can find it.
+        text: Then last of all, register it with Scratch.extensions.register. Skip that, and the editor can't find it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__feature-9
-        text: While it's still small, check that the declaration matches the code, that it's registered just once, and that there are no loading errors.
+        text: Yes. The editor builds the palette from what getInfo returns, and... ahem. While it is still small, please check that the declaration matches the code, that it is registered just once, and that there are no loading errors.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__how
-        text: I want to try "The look and the work" for myself. What do I use, and what should I check?
+        text: I want to try "The look and the work", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: extension-authoring-contract__practice
   extension-authoring-contract__practice:
@@ -463,25 +463,25 @@ scenes:
           - pura
         anchor: extension-authoring-contract__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__practice-0
-        text: In the example's getInfo, check that the id is puramokolesson and the first opcode is greet. Also match NAME in the text with NAME in arguments.
+        text: In the example's getInfo, please check that the id is puramokolesson and the first opcode is greet. Please also match NAME in the text with NAME in arguments.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__practice-1
-        text: I'll find greet(args) in the same class. It turns args.NAME into a string, adds "!" and returns it.
+        text: greet(args) in the same class... found it! It turns args.NAME into a string, sticks "!" on the end and returns it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__practice-2
-        text: Put "Pura" in the greeting block you loaded, and check that the result is "Pura!".
+        text: Now please put "Pura" in the greeting block you loaded, and check that the result is "Pura!". That is my name. I feel a little shy.
         figure:
           asset: result_contract_practice_2
           alt: The "say hi to Pura" block is outlined in red. The star on the stage says "Pura!".
@@ -491,7 +491,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-contract__practice-3
-        text: If I change the text in my own working copy, I'll reload the extension in the right way to update it. I'll check separately whether I changed just the look, or the opcode and the promise about inputs too.
+        text: "If I change the text in my own working copy, I'll reload the extension the right way to update it. And I'll check separately: did I change just the look, or the opcode and the promise about inputs too?"
         waitFor: advance
     - goto: extension-authoring-contract__more
   extension-authoring-contract__more:
@@ -524,25 +524,25 @@ scenes:
           What does a block with the opcode greet run?
           A: Write it in the matching greet method
           B: Just make a file with the same words as the display name
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__explanation
-        text: A. The opcode has to match the method that does the work. Think of the text people see and the internal identifier as having different roles.
+        text: The answer is A. The opcode has to match the method that does the work. Please think of the text people see and the internal identifier as having different roles.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-contract__caution-0
-        text: The text, the opcode and the extension id have different roles. If you change an id or opcode that existing projects use, their saved blocks may stop working.
+        text: This is important, so let me say it again. The text, the opcode and the extension id have different roles. If you change an id or opcode that existing projects use, their saved blocks may stop working.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-contract__caution-1
-        text: The browser may still be holding an old copy of the extension. I'll check the file I changed against the version that was actually loaded.
+        text: If I fix it and nothing changes, the browser may still be holding an old copy of the extension. I'll compare the file I changed with the version that was really loaded.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -550,10 +550,10 @@ scenes:
           - moko
         anchor: extension-authoring-contract__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          getInfo returns a description of the blocks.
-          The opcode must match the method that does the work.
-          The text people see isn't the internal identifier.
+          I'll run it and check for myself.
+          getInfo's job is to return a description of the blocks.
+          The opcode and the method are linked by name.
+          The text you see and the identifier inside are different things!
         waitFor: advance
     - goto: extension-authoring-arguments__motivation
   extension-authoring-arguments__motivation:
@@ -582,19 +582,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-arguments__want
-        text: I hadn't decided what should happen when the slot is empty, or when someone types 123. If you handed me an empty box, I wouldn't know what to do either.
+        text: I hadn't decided what should happen when the slot is empty, or when someone types 123. It's like opening your lunch box and finding nothing. I'd cry.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__clarify
-        text: So you want to decide first that inputs are treated as strings, and which inputs you allow?
+        text: That would be a problem. So you want to decide first that inputs are treated as strings, and which inputs you allow?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__answer
-        text: Yes. I want to check that three inputs all follow the same rule.
+        text: Yeah. I want to try three inputs and check that they all follow the same rule.
         waitFor: advance
     - goto: extension-authoring-arguments__feature
   extension-authoring-arguments__feature:
@@ -623,20 +623,20 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-arguments__capability
-        text: You can check exactly what comes out after conversion for a string, an empty slot and a number.
+        text: Certainly. Let us check exactly what comes out after conversion for a string, an empty slot and a number.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-0
-        text: If I write [NAME], will it know my name automatically?
+        text: If I write [NAME], will it fill in my name for me? I can't be bothered to type it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-1
         text:
-          - "That's just where the input goes. Declare the type and default value of NAME in "
+          - "That is just where the input goes. You declare the type and default value of NAME in "
           - span:
               text: arguments
               style: keyword
@@ -654,55 +654,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-2
-        text: The default is "Moko". If I put "Pura" there, it returns "Pura!".
+        text: Oh, the default is "Moko"! So if I change it to "Pura", I get "Pura!" back.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-3
-        text: A reporter hands back its result with return. That's different from writing to the console or showing words on the screen.
+        text: Yes. A reporter hands back its result with return. By the way, that is different from writing to the console or showing words on the screen.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-4
-        text: I set the input type to string, so only text can ever arrive, right?
+        text: I set the input type to string. So only text can ever arrive, right? Can I go to sleep now?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-5
-        text: The type is a guide to things like the shape of the slot. It doesn't guarantee the value at run time. Convert it to the type you need.
+        text: Please wait a little before you sleep. The type is a guide to things like the shape of the slot. It does not guarantee the value at run time. Please convert it to the type you need.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-6
-        text: This time we use Scratch.Cast.toString. Even if a number comes in, we can join it as text.
+        text: So I put it through this Scratch.Cast.toString thing. Even if a number comes in, it turns into text and joins up. Handy!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-7
-        text: For numbers, choose a conversion that fits what you mean, such as toNumber. How to handle an empty slot or an unexpected input is part of the spec too.
+        text: For numbers, choose a conversion that fits what you mean, such as toNumber. JavaScript uses the same + for adding and for joining text, so the type decides... excuse me. Please make the handling of empty slots and unexpected inputs part of the spec too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__feature-8
-        text: "\"Moko\", an empty string, and 123. Let's compare each input with the result we expect."
+        text: "\"Moko\", an empty string, and 123. I'll put them in one by one and taste... I mean, compare each with the result we expect!"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__feature-9
-        text: The inputs, results and contracts from the functions course are useful for designing extension blocks too.
+        text: That is a good way to compare. The inputs, results and contracts from the functions course are useful for designing extension blocks too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__how
-        text: I want to try "Inputs and results" for myself. What do I use, and what should I check?
+        text: I want to try "Inputs and results", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: extension-authoring-arguments__practice
   extension-authoring-arguments__practice:
@@ -732,13 +732,13 @@ scenes:
           - pura
         anchor: extension-authoring-arguments__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__practice-0
-        text: Read this example's promise as "turn the input into a string, and put '!' after it". The expected values are Moko!, ! and 123!.
+        text: Please read this example's promise as "turn the input into a string, and put '!' after it". The expected values are Moko!, ! and 123!.
         waitFor: advance
     - Moko.say:
         styles:
@@ -746,7 +746,7 @@ scenes:
         anchor: extension-authoring-arguments__practice-1
         point:
           block: key
-        text: In the comparison sprite, I'll change input to Moko, empty and 123 in turn, and run G. I'll write down comparison result each time.
+        text: In the comparison sprite, I change input to Moko, then empty, then 123, and run G each time. I wrote down comparison result for each one, too.
         figure:
           asset: result_arguments_practice_1
           alt: When input is Moko, comparison result is Moko!. When input is empty, it is !. When input is 123, it is 123!.
@@ -756,13 +756,13 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-arguments__practice-2
-        text: Try the same three inputs with the real extension block, and compare them with the expected values.
+        text: Thank you. Please try the same three inputs with the real extension block, and compare them with the expected values.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__practice-3
-        text: If my extension did calculations, I'd design number conversion, ranges and invalid inputs separately. I won't assume that everything works like this string example.
+        text: If my extension did calculations, I'd work out number conversion, ranges and bad inputs separately. I won't assume numbers go the same way as this string example.
         waitFor: advance
     - goto: extension-authoring-arguments__more
   extension-authoring-arguments__more:
@@ -795,25 +795,25 @@ scenes:
           Which is true of an input type you declare?
           A: It always guarantees the type of the value at run time
           B: Convert the type in the code when you need to
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__explanation
-        text: B. A value of another type may arrive, so convert it to the type you need. Don't mix up the default value and the actual input either.
+        text: The answer is B. A value of another type may arrive, so please convert it to the type you need. Please do not mix up the default value and the actual input either.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-arguments__caution-0
-        text: Something that looks like a number may be meant as text. This example treats 123 as characters, and doesn't calculate with it.
+        text: Something that looks like a number may be meant as text. To be clear, this example treats 123 as characters, and does not calculate with it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-arguments__caution-1
-        text: Declaring the input isn't enough to make the code correct. I'll read the conversion and range checks in the code.
+        text: So declaring the input isn't the end of it. I'll read the code too, and see where it converts the value and checks the range.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -821,10 +821,10 @@ scenes:
           - moko
         anchor: extension-authoring-arguments__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Use the same argument name in the declaration, the text and the code.
+          I'll run it and check for myself.
+          Same argument name in the declaration, the text and the code.
           Hand the result back to the caller with return.
-          Convert inputs to the type you need.
+          Turn inputs into the type I need, then use them!
         waitFor: advance
     - goto: extension-authoring-state__motivation
   extension-authoring-state__motivation:
@@ -853,19 +853,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__want
-        text: I made a block that remembers how many times it ran, but I've lost track of when it goes back to zero. I'm good at counting. I just don't know when to stop.
+        text: I made a block that remembers how many times it ran, but I've lost track of when it goes back to zero. I never lose count of my second helpings, though.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__clarify
-        text: So you want to tell the count the extension keeps from a variable in a sprite?
+        text: Second helpings aside, you want to tell the count the extension keeps from a variable in a sprite. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__answer
-        text: Yes. I want to separate just reading, adding one, and resetting.
+        text: Yeah. Just reading, adding one, and going back to the start. They're all jumbled up, and I want them apart.
         waitFor: advance
     - goto: extension-authoring-state__feature
   extension-authoring-state__feature:
@@ -894,20 +894,20 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-state__capability
-        text: "You can compare code that keeps state with code that does not: how it is reset, and who shares it."
+        text: "Certainly. Let us compare code that keeps state with code that does not: how it is reset, and who shares it."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__feature-0
-        text: I made a block whose count goes up every time you call it. Whose count is it? That's a secret!
+        text: I made a block whose count goes up every time you call it. Whose count is it? I couldn't be bothered to decide, so... it's a secret!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-1
         text:
-          - "Let's decide that. "
+          - "Please decide it rather than keep it secret. "
           - span:
               text: A field of the extension instance
               style: keyword
@@ -925,55 +925,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__feature-2
-        text: If I used this.count as a score for each sprite, they might get mixed up.
+        text: Huh? So if I use this.count as a score for each sprite, they might get mixed up?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-3
-        text: "Right. The whole project, one sprite, or a single call: decide first who the data belongs to."
+        text: "Yes, that can happen. The whole project, one sprite, or a single call: please decide first who the data belongs to."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__feature-4
-        text: If I click the green flag, does the JavaScript field always go back to zero too?
+        text: But if I click the green flag, the JavaScript field always goes back to zero too, right?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-5
-        text: Don't assume that it happens by itself. You need to design how it's set up and reset, and check it in the environments you support.
+        text: Please do not assume that it happens by itself. You need to design how it is set up and reset, and check it in the environments you support.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__feature-6
-        text: If I save and open the project again, are the field's values all still there?
+        text: Then if I save and open the project again, are the field's values all still there?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-7
-        text: Don't think of a plain JavaScript field as part of the saved project. Keeping it is a separate promise.
+        text: A plain JavaScript field is not the same as the saved project. A field is just a value in memory, and... in short, keeping it is a separate promise.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__feature-8
-        text: The greeting block just makes a result from its input. It doesn't need any shared state.
+        text: The greeting block just makes a result from its input, right? It doesn't need any shared state. Easy!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__feature-9
-        text: Not adding state until you need it is good design too. If you do keep state, be ready to explain who owns it, its starting value, how long it lasts and whether it's saved.
+        text: Yes, not adding state until you need it is good design too. If you do keep state, please be ready to explain who owns it, its starting value, how long it lasts and whether it is saved.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__how
-        text: I want to try "If your block remembers things" for myself. What do I use, and what should I check?
+        text: I want to try "If your block remembers things", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: extension-authoring-state__practice
   extension-authoring-state__practice:
@@ -1003,7 +1003,7 @@ scenes:
           - pura
         anchor: extension-authoring-state__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
@@ -1011,7 +1011,7 @@ scenes:
         anchor: extension-authoring-state__practice-0
         point:
           block: reset
-        text: In the standard comparison sprite, run R and then run C twice, and check that "times tried" becomes 2. This is a variable that belongs to that sprite only.
+        text: In the standard comparison sprite, please run R and then run C twice, and check that "times tried" becomes 2. By the way, this is a variable that belongs to that sprite only.
         figure:
           asset: result_state_practice_0
           alt: Right after R, times tried is 0. After running C twice, it is 2.
@@ -1021,13 +1021,13 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__practice-1
-        text: I'll read constructor, nextCount, readCount and resetCount in the JavaScript example. The extension instance owns count, and all blocks of the same instance share it.
+        text: I read constructor, nextCount, readCount and resetCount in the JavaScript example. The extension instance owns count, and all blocks of the same instance share it. Like one big plate of food.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__practice-2
-        text: Run the reset in the real extension, then try the block that adds one and returns the count, twice. Check that you get 1 and 2, and that the block that only reads doesn't add anything.
+        text: Yes, one plate for everyone. Now please run the reset in the real extension, then try the block that adds one and returns the count, twice. Please check that you get 1 and 2, and that the block that only reads does not add anything.
         figure:
           asset: result_state_practice_2
           alt: 'Three scripts: R has "set greeting count to 0", C has "add 1 to greeting count and return it", and G has "greeting count". The result becomes 1, then 2 as it is added to, and stays at 2 when it is read.'
@@ -1037,7 +1037,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-state__practice-3
-        text: Finally, I'll reset and read 0. I'll explain that greet returns the same string for the same input, which is different from the code that adds to the counter.
+        text: "Last, I reset and read it: 0! With greet, the same input always gives the same string. That's different from the one that adds to the counter."
         waitFor: advance
     - goto: extension-authoring-state__more
   extension-authoring-state__more:
@@ -1067,28 +1067,28 @@ scenes:
           - pura
         anchor: extension-authoring-state__question
         text: |-
-          What is a field such as this.count?
+          Which is true of a field such as this.count?
           A: Design who owns it, and how it is reset and saved
           B: It is always saved separately for each sprite
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__explanation
-        text: A. Make it clear whose state the field is, when it's initialized and what is saved. It doesn't turn into a project variable by itself.
+        text: The answer is A. Please make it clear whose state the field is, when it is initialized and what is saved. It does not turn into a project variable by itself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-state__caution-0
-        text: This example doesn't write count into the project's saved data. Don't expect it to be saved with the SB3, or reset by the green flag, by itself.
+        text: This example does not write count into the project's saved data. To be safe, please do not expect it to be saved with the SB3, or reset by the green flag, by itself.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-state__caution-1
-        text: If reading a value changes the result, watch out for monitors and repeated evaluation. I'll use readCount for just reading, and nextCount for changing.
+        text: If just reading changed the number, it might go up every time a monitor shows it or something evaluates it again. So readCount for just looking, and nextCount for changing.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1096,10 +1096,10 @@ scenes:
           - moko
         anchor: extension-authoring-state__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Decide who owns the state.
-          Design how it's initialized and reset.
-          A JS field isn't part of the saved project.
+          I'll run it and check for myself.
+          First decide who owns the state.
+          Decide what happens when it's initialized and reset, too.
+          Saving the project is one thing. A JS field is another!
         waitFor: advance
     - goto: extension-authoring-async__motivation
   extension-authoring-async__motivation:
@@ -1128,19 +1128,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-async__want
-        text: I wrote some code that waits, and started to wonder when the result comes back, and what's left behind if I stop it. It's like waiting for someone who said "just a moment" and never came back.
+        text: I wrote some code that waits. But when does the result come back? And what's left behind if I stop it? It's like being told "just a moment", and then the snack never comes.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__clarify
-        text: So you want to look separately at other scripts running during the wait, and at cleaning up the timer?
+        text: That would make anyone restless. So you want to look separately at other scripts running during the wait, and at cleaning up the timer?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__answer
-        text: Yes. I want to know what this short example guarantees, and what it doesn't do yet.
+        text: Yeah. How far can I count on this short example? And which parts aren't done yet?
         waitFor: advance
     - goto: extension-authoring-async__feature
   extension-authoring-async__feature:
@@ -1169,13 +1169,13 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-async__capability
-        text: You can check a result that comes back later through a Promise, the limits on waiting time, and what happens if it is interrupted.
+        text: "Then let us check these one by one: a result that comes back later through a Promise, the limits on waiting time, and what happens if it is interrupted."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__feature-0
-        text: Something takes time? Just wait in a while loop until it's done!
+        text: Something takes time? Just go round and round in a while loop until it's done! Like staring at instant noodles.
         waitFor: advance
     - Pura.say:
         styles:
@@ -1186,7 +1186,7 @@ scenes:
           - span:
               text: asynchronous work
               style: keyword
-          - ", use a "
+          - ", please use a "
           - span:
               text: Promise
               style: keyword
@@ -1200,37 +1200,37 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-async__feature-2
-        text: If I return a Promise, the script that called the block can wait for the result.
+        text: If I return a Promise, the script that called the block waits for the result for me?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__feature-3
-        text: Right. It doesn't make every other script stop and wait. The sample also has a block that waits a little and then returns the greeting.
+        text: Yes. It does not make every other script stop and wait. By the way, the sample also has a block that waits a little and then returns the greeting.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__feature-4
-        text: What if someone enters a ridiculously long waiting time?
+        text: Then what if someone enters a ridiculously long waiting time?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__feature-5
-        text: Decide the range you accept. This example keeps it between 0 and 2 seconds. In a real app, base it on what you need and on how the outside work behaves.
+        text: Please decide the range you accept. This example keeps it between 0 and 2 seconds. In a real app, please base it on what you need and on how the outside work behaves.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__feature-6
-        text: If a network request fails, it's not nice to keep people waiting in silence forever.
+        text: If a network request fails, do I just get left waiting in silence forever? I'd hate that.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__feature-7
-        text: Design what to return on failure, how to report it, and a timeout. What matters is not to pretend that it worked.
+        text: That is why you design what to return on failure, how to report it, and a timeout. What matters is not to pretend that it worked.
         waitFor: advance
     - Moko.say:
         styles:
@@ -1242,13 +1242,13 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-async__feature-9
-        text: A Promise has no built-in way to cancel. Think about whether you need a way to stop or clean up, and design it for the API and environment you use.
+        text: A Promise has no built-in way to cancel. There is a separate tool for that, called AbortController, and... oh, please think about whether you need a way to stop or clean up, and design it for the API and environment you use.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__how
-        text: I want to try "Make a block that waits" for myself. What do I use, and what should I check?
+        text: That was about to get long. I want to try "Make a block that waits", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: extension-authoring-async__practice
   extension-authoring-async__practice:
@@ -1278,19 +1278,19 @@ scenes:
           - pura
         anchor: extension-authoring-async__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__practice-0
-        text: "Read the code of greetLater: it turns the seconds into a number, keeps it between 0 and 2, and then returns a Promise."
+        text: Please read the code of greetLater. It turns the seconds into a number, keeps it between 0 and 2, and then returns a Promise.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__practice-1
-        text: I'll put 1 second and Moko into the extension's waiting block, and show the result with "say". I'll check that it becomes Moko! after about 1 second.
+        text: I put 1 second and Moko into the extension's waiting block, and show the result with "say". ...After about 1 second, it said Moko!
         figure:
           asset: result_async_practice_1
           alt: The "after 1 seconds say hi to Moko" block is outlined in red. Right after it runs, the star says nothing. About 1 second later it says "Moko!".
@@ -1300,7 +1300,7 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-async__practice-2
-        text: Also try 0, a negative number and a number greater than 2. Negative numbers become 0 seconds and big ones are limited to 2, so it never waits forever.
+        text: Please also try 0, a negative number and a number greater than 2. Negative numbers become 0 seconds and big ones are limited to 2, so it never waits forever.
         figure:
           asset: result_async_practice_2
           alt: The "after 5 seconds say hi to Moko" block is outlined in red. After about 1.5 seconds the star still says nothing. After 2 seconds it says "Moko!".
@@ -1310,7 +1310,7 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-async__practice-3
-        text: I'll watch what happens when I press stop, and when I wait for the result. The setTimeout in this example can't be cancelled, so I won't treat it as a finished example of a network request you can interrupt.
+        text: I'll watch pressing stop and waiting to the end separately. This setTimeout can't be cancelled, huh? Then it's not a finished example of a network request you can interrupt.
         waitFor: advance
     - goto: extension-authoring-async__more
   extension-authoring-async__more:
@@ -1343,25 +1343,25 @@ scenes:
           How do you let it know that asynchronous work is done?
           A: Hold everything up in an endless loop
           B: Return a Promise, and handle the result or failure
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__explanation
-        text: B. Prepare a way to report completion, and a plan for failure. Stopping, timeouts and cleaning up may need a design of their own.
+        text: The answer is B. Please prepare a way to report completion, and a plan for failure. Stopping, timeouts and cleaning up may need a design of their own.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-async__caution-0
-        text: The waiting time isn't an exact clock. The result can come late when the computer is busy, for example.
+        text: Please note that the waiting time is not an exact clock. The result can come late when the computer is busy, for example.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-async__caution-1
-        text: If I add network access, I need to design permission, failure, timeouts, cancelling and ignoring old results separately. The short timer in this lesson doesn't cover all that.
+        text: If I add network access, I have to design permission, failure, timeouts, cancelling and ignoring old results separately. This short timer doesn't do all that.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1369,10 +1369,10 @@ scenes:
           - moko
         anchor: extension-authoring-async__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Report the end of asynchronous work with a Promise.
-          Think about failure, the input range and a time limit.
-          Consider cancelling and cleaning up separately.
+          I'll run it and check for myself.
+          When asynchronous work is done, a Promise tells you.
+          Think about failure, the input range and a time limit too.
+          Cancelling and cleaning up are separate matters!
         waitFor: advance
     - goto: extension-authoring-share__motivation
   extension-authoring-share__motivation:
@@ -1401,19 +1401,19 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-share__want
-        text: I gave someone an example that worked on my PC, and they didn't know which version to open. I had three files, and I'd called every one of them "the latest".
+        text: I gave someone an example that worked on my PC, and they asked which version to open. I had three files, all called "the latest".
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__clarify
-        text: So you want to tell them which editor to use, which extension file, and which inputs and results to try, all together?
+        text: That happens a lot. So you want to tell them which editor to use, which extension file, and which inputs and results to try, all together?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__answer
-        text: Yes. I also want to be sure that I'm not asking for permissions it doesn't need.
+        text: Yeah. And I want to see that I'm not asking for permissions it doesn't need.
         waitFor: advance
     - goto: extension-authoring-share__feature
   extension-authoring-share__feature:
@@ -1442,24 +1442,24 @@ scenes:
         styles:
           - pura
         anchor: extension-authoring-share__capability
-        text: You can sort out the version, permissions and checks of an extension, and share it so that others can check it again.
+        text: That is a wonderful attitude. Let us learn to sort out the version, permissions and checks of an extension, and share it so that others can check it again.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__feature-0
-        text: It works! I'll hand it out with all the settings on, even the ones I don't understand!
+        text: It works! There are settings I don't get, but looking them up is a pain. I'll just turn them all on and hand it out!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-1
         text:
-          - "Only after explaining "
+          - "Before that, please explain "
           - span:
               text: the permissions it needs and where it works
               style: keyword
-          - ". An example that just handles text doesn't need to leave the "
+          - ". An example that just handles text does not need to leave the "
           - span:
               text: sandbox
               style: keyword
@@ -1473,55 +1473,55 @@ scenes:
         styles:
           - moko
         anchor: extension-authoring-share__feature-2
-        text: Everything gets faster without the sandbox, so isn't that always better?
+        text: But everything gets faster without the sandbox, right? So isn't it better to take it off?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-3
-        text: It widens what the code can do, and what it can affect. Decide whether you need it for a certain API, and use it only with code you trust.
+        text: Without it, the code can do more and also affect more. Please decide whether you need it for a certain API, and use it only with code you trust.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__feature-4
-        text: The permissions for this lesson's guide and kamishibai runtime are a different matter from those of my practice extension.
+        text: This lesson's guide and kamishibai runtime use permissions too, right? Is that a different matter from my practice extension?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-5
-        text: Right. The example doesn't use the network or files. Start by checking the results for "Moko", an empty slot and "123".
+        text: Yes, it is a different matter. The example does not use the network or files. Please start by checking the results for "Moko", an empty slot and "123".
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__feature-6
-        text: If I change an opcode or argument name after release, old projects might stop working, even if the block looks the same.
+        text: What if I change an opcode or argument name after release? Could old projects stop working, even if the block looks the same?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-7
-        text: Explain changes that affect compatibility, and record the version and where it came from. Check that it really runs in the editors you support, too.
+        text: That can happen. Please explain changes that affect compatibility, and record the version and where it came from. Please also check that it really runs in the editors you support.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__feature-8
-        text: If I include the source, how to use it, the license and where I tried it, it's easier for people to decide.
+        text: I'll add the source, how to use it, the license and where I tried it. Like the back of a snack bag! It helps people decide.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__feature-9
-        text: Read the finished example and think of one small block of your own. Start with a block whose input, result and effects you can explain!
+        text: That is a good example. Now please read the finished example and think of one small block of your own. Please start with a block whose input, result and effects you can explain.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__how
-        text: I want to try "Try it out and share it" for myself. What do I use, and what should I check?
+        text: I want to try "Try it out and share it", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: extension-authoring-share__practice
   extension-authoring-share__practice:
@@ -1551,31 +1551,31 @@ scenes:
           - pura
         anchor: extension-authoring-share__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The lesson sprite here uses standard blocks for comparison, and doesn't load the JavaScript extension by itself. To try the extension, read the code in the link, then load it yourself as a custom extension in a practice project.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The lesson sprite here is for comparing with standard blocks, and it does not load the JavaScript extension by itself. To try the real code, please read it from the link, then load it as a custom extension in a practice project yourself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__practice-0
-        text: Decide which version of the JavaScript to share, and explain the id, the opcodes, the environment it needs and how to load it. The example doesn't use the network or files.
+        text: Please decide which version of the JavaScript to share, and explain the id, the opcodes, the environment it needs and how to load it. To be safe, please also mention that the example does not use the network or files.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__practice-1
-        text: I'll check the expected values for Moko, empty and 123, the counter reset, and waiting times from 0 to 2 seconds with the real extension. I won't stop at the standard comparison example.
+        text: The expected values for Moko, empty and 123, the counter reset, and waiting times from 0 to 2 seconds. I'd love to stop at the standard comparison example, but... I'll do it with the real extension.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__practice-2
-        text: Load the same file into a newly opened practice project, and check the blocks and results again. When you update it, check that existing projects still work too.
+        text: Thank you. Please load the same file into a newly opened practice project, and check the blocks and results again. When you update it, please check that existing projects still work too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__practice-3
-        text: In what I share, I'll write the source, license, known limits and environments I haven't checked. Before publishing, I'll go through the code to make sure there's no secret information or unneeded URL in it.
+        text: I'll write down the source, license, known limits and environments I haven't checked. And before publishing, I'll go through the code to make sure there's no secret information or unneeded URL in it.
         waitFor: advance
     - broadcastMessageAndWait: extension-authoring-share__check lesson action
     - goto: extension-authoring-share__more
@@ -1609,25 +1609,25 @@ scenes:
           How should you try a simple greeting extension?
           A: Keep the sandbox on, and check it in a practice project
           B: Allow every permission without looking into why
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__explanation
-        text: A. Start with just the permissions you need. If you also record where you tried it, how to use it, the version and where it came from, it's easier for users to decide.
+        text: The answer is A. Please start with just the permissions you need. If you also record where you tried it, how to use it, the version and where it came from, it is easier for users to decide.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: extension-authoring-share__caution-0
-        text: Check the permissions of the guide and the kamishibai runtime separately from those of the extension you're making. Yours doesn't need the same ones just because the lesson uses them.
+        text: Please check the permissions of the guide and the kamishibai runtime separately from those of the extension you are making. Yours does not need the same ones just because the lesson uses them.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: extension-authoring-share__caution-1
-        text: An extension URL may give you different code at a later date. I'll make it clear which version I share and where to get it, so that people can check what changed.
+        text: An extension URL can give you different code later? Then I'll say clearly which version it is and where to get it, and make it possible to check what changed.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1635,10 +1635,10 @@ scenes:
           - moko
         anchor: extension-authoring-share__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Choose the permissions you need, knowing what they do.
+          I'll run it and check for myself.
+          Know what each permission is for, and choose only the ones I need.
           Test inputs, boundaries and supported environments.
-          Tell people about compatibility, version, usage and license.
+          Tell people about compatibility, version, usage and license, too!
         waitFor: advance
 bubbleStyles:
   pura:

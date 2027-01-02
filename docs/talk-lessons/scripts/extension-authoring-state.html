@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;実行した回数を覚えるブロックを作ったら、いつゼロへ戻るか分からなくなった。数えるのは得意だけど、やめどきが分からない。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;実行した回数を覚えるブロックを作ったんだけど、いつゼロに戻るのか分かんなくなった。おかわりの回数なら、ちゃんと覚えてるのに。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 拡張が持つ回数と、スプライトの変数を分けて理解したいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;おかわりはさておき、拡張が持つ回数と、スプライトの変数を、分けて理解したいということでしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: そう。読むだけの処理と、増やす処理と、初期化を分けたい。
+<span class="ln" id="L48">48</span>        text: &quot;そう。読むだけのと、増やすのと、最初に戻すの。ごちゃごちゃだから分けたい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,22 +58,22 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比較できます。
+<span class="ln" id="L61">61</span>        text: &quot;分かりました。状態を持つ処理の初期化と共有範囲を、状態を持たない処理と比べながら見ていきましょう。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 呼ぶたびに回数が増えるブロックを作ったよ。誰の回数かは、ひみつ！
+<span class="ln" id="L66">66</span>        text: &quot;呼ぶたびに回数が増えるブロックを作ったよ。誰の回数かは……決めるのめんどくさいから、ひみつ！&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;そこを決めよう。&quot;
+<span class="ln" id="L72">72</span>          - &quot;ひみつにせず、決めておきましょう。&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;拡張インスタンスのフィールド&quot;, style: keyword}
 <span class="ln" id="L74">74</span>          - &quot;は、同じ拡張を呼ぶ複数のスクリプトで&quot;
 <span class="ln" id="L75">75</span>          - span: {text: &quot;共有&quot;, style: keyword}
-<span class="ln" id="L76">76</span>          - &quot;され得るよ。&quot;
+<span class="ln" id="L76">76</span>          - &quot;され得ますよ。&quot;
 <span class="ln" id="L77">77</span>        figure:
 <span class="ln" id="L78">78</span>          asset: figure_extension_authoring_state
 <span class="ln" id="L79">79</span>          alt: &quot;拡張のフィールドthis.countの例。読み込むと0、呼ぶと1、緑の旗を押しても1のまま、もう一度呼ぶと2、作品を開き直すと0に戻る。リセットと保存は自分で設計する。&quot;
@@ -82,47 +82,47 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-2">会話で読む</a><span class="ln" id="L82">82</span>    - Moko.say:
 <span class="ln" id="L83">83</span>        styles: [moko]
 <span class="ln" id="L84">84</span>        anchor: feature-2
-<span class="ln" id="L85">85</span>        text: スプライトごとの点数のつもりでthis.countを使うと、混ざってしまうかも。
+<span class="ln" id="L85">85</span>        text: &quot;え、スプライトごとの点数のつもりでthis.countを使ったら、混ざっちゃうの？&quot;
 <span class="ln" id="L86">86</span>        waitFor: advance
 </div><div class="action" id="feature-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-3">会話で読む</a><span class="ln" id="L87">87</span>    - Pura.say:
 <span class="ln" id="L88">88</span>        styles: [pura]
 <span class="ln" id="L89">89</span>        anchor: feature-3
-<span class="ln" id="L90">90</span>        text: そう。作品全体、スプライト、呼び出し一回。誰に属するデータかを先に決めよう。
+<span class="ln" id="L90">90</span>        text: &quot;はい、その心配があります。作品全体、スプライト、呼び出し一回。誰に属するデータかを、先に決めましょう。&quot;
 <span class="ln" id="L91">91</span>        waitFor: advance
 </div><div class="action" id="feature-4"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-4">会話で読む</a><span class="ln" id="L92">92</span>    - Moko.say:
 <span class="ln" id="L93">93</span>        styles: [moko]
 <span class="ln" id="L94">94</span>        anchor: feature-4
-<span class="ln" id="L95">95</span>        text: 緑の旗を押せば、JavaScriptのフィールドも必ずゼロに戻る？
+<span class="ln" id="L95">95</span>        text: &quot;でも緑の旗を押せば、JavaScriptのフィールドも必ずゼロに戻るよね？&quot;
 <span class="ln" id="L96">96</span>        waitFor: advance
 </div><div class="action" id="feature-5"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-5">会話で読む</a><span class="ln" id="L97">97</span>    - Pura.say:
 <span class="ln" id="L98">98</span>        styles: [pura]
 <span class="ln" id="L99">99</span>        anchor: feature-5
-<span class="ln" id="L100">100</span>        text: 自動でそうなると決めつけない。初期化やリセットの動作を設計し、対応する環境で確かめる必要があるよ。
+<span class="ln" id="L100">100</span>        text: &quot;自動でそうなるとは、決めつけないでください。初期化やリセットの動作を設計し、対応する環境で確かめる必要がありますよ。&quot;
 <span class="ln" id="L101">101</span>        waitFor: advance
 </div><div class="action" id="feature-6"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-6">会話で読む</a><span class="ln" id="L102">102</span>    - Moko.say:
 <span class="ln" id="L103">103</span>        styles: [moko]
 <span class="ln" id="L104">104</span>        anchor: feature-6
-<span class="ln" id="L105">105</span>        text: 保存して開き直したら、フィールドの値も全部残る？
+<span class="ln" id="L105">105</span>        text: &quot;じゃあ、保存して開き直したら、フィールドの値も全部残る？&quot;
 <span class="ln" id="L106">106</span>        waitFor: advance
 </div><div class="action" id="feature-7"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-7">会話で読む</a><span class="ln" id="L107">107</span>    - Pura.say:
 <span class="ln" id="L108">108</span>        styles: [pura]
 <span class="ln" id="L109">109</span>        anchor: feature-7
-<span class="ln" id="L110">110</span>        text: ただのJavaScriptフィールドを、作品データの保存と同じだと思わないでね。永続化は別の約束になる。
+<span class="ln" id="L110">110</span>        text: &quot;ただのJavaScriptフィールドと、作品データの保存は別のものです。フィールドはメモリー上の値にすぎず……つまり、残すこと（永続化）は別の約束になります。&quot;
 <span class="ln" id="L111">111</span>        waitFor: advance
 </div><div class="action" id="feature-8"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-8">会話で読む</a><span class="ln" id="L112">112</span>    - Moko.say:
 <span class="ln" id="L113">113</span>        styles: [moko]
 <span class="ln" id="L114">114</span>        anchor: feature-8
-<span class="ln" id="L115">115</span>        text: 今回のあいさつブロックは、入力から結果を作るだけ。共有状態を持たなくて済むね。
+<span class="ln" id="L115">115</span>        text: &quot;あいさつブロックは、入れたものから結果を作るだけだよね。共有状態、いらないじゃん。楽ちん！&quot;
 <span class="ln" id="L116">116</span>        waitFor: advance
 </div><div class="action" id="feature-9"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--feature-9">会話で読む</a><span class="ln" id="L117">117</span>    - Pura.say:
 <span class="ln" id="L118">118</span>        styles: [pura]
 <span class="ln" id="L119">119</span>        anchor: feature-9
-<span class="ln" id="L120">120</span>        text: 必要になるまで増やさないのも設計だよ。状態を持つなら、所有者・初期値・寿命・保存を説明できるようにしよう。
+<span class="ln" id="L120">120</span>        text: &quot;はい、必要になるまで増やさないのも設計です。状態を持つなら、所有者・初期値・寿命・保存を説明できるようにしましょう。&quot;
 <span class="ln" id="L121">121</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--how">会話で読む</a><span class="ln" id="L122">122</span>    - Moko.say:
 <span class="ln" id="L123">123</span>        styles: [moko]
 <span class="ln" id="L124">124</span>        anchor: how
-<span class="ln" id="L125">125</span>        text: 「状態を持つなら」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L125">125</span>        text: &quot;「状態を持つなら」、ぼくもやってみたい。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L126">126</span>        waitFor: advance
 </div><span class="ln" id="L127">127</span>    - goto: practice
 <span class="ln" id="L128">128</span><span id="scene-practice"></span>  practice:
@@ -136,13 +136,13 @@
 <span class="ln" id="L136">136</span>        styles: [pura]
 <span class="ln" id="L137">137</span>        anchor: prepare
 <span class="ln" id="L138">138</span>        point: code.workspace
-<span class="ln" id="L139">139</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+<span class="ln" id="L139">139</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。&quot;
 <span class="ln" id="L140">140</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--practice-0">会話で読む</a><span class="ln" id="L141">141</span>    - Pura.say:
 <span class="ln" id="L142">142</span>        styles: [pura]
 <span class="ln" id="L143">143</span>        anchor: practice-0
 <span class="ln" id="L144">144</span>        point: {block: reset}
-<span class="ln" id="L145">145</span>        text: 標準の比較用スプライトでRを実行してからCを二回実行し、「試した回数」が2になることを確認しよう。これはそのスプライト専用の変数だよ。
+<span class="ln" id="L145">145</span>        text: &quot;標準の比較用スプライトで、Rを実行してからCを二回実行し、「試した回数」が2になることを確認してください。ちなみに、これはそのスプライト専用の変数です。&quot;
 <span class="ln" id="L146">146</span>        figure:
 <span class="ln" id="L147">147</span>          asset: result_state_practice_0
 <span class="ln" id="L148">148</span>          alt: &quot;Rの直後は試した回数が0。Cを二回実行した後は2。&quot;
@@ -151,12 +151,12 @@
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--practice-1">会話で読む</a><span class="ln" id="L151">151</span>    - Moko.say:
 <span class="ln" id="L152">152</span>        styles: [moko]
 <span class="ln" id="L153">153</span>        anchor: practice-1
-<span class="ln" id="L154">154</span>        text: JavaScript例のconstructor、nextCount、readCount、resetCountを読むね。countはこの拡張インスタンスが持ち、同じインスタンスのブロックから共有される。
+<span class="ln" id="L154">154</span>        text: &quot;JavaScript例のconstructor、nextCount、readCount、resetCountを読んだよ。countはこの拡張インスタンスのもので、同じインスタンスのブロックみんなで使ってる。大皿料理だ。&quot;
 <span class="ln" id="L155">155</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--practice-2">会話で読む</a><span class="ln" id="L156">156</span>    - Pura.say:
 <span class="ln" id="L157">157</span>        styles: [pura]
 <span class="ln" id="L158">158</span>        anchor: practice-2
-<span class="ln" id="L159">159</span>        text: 実際の拡張のリセットを実行し、増やして返すブロックを二回試そう。結果が1、2となり、読むだけのブロックでは増えないことを確かめる。
+<span class="ln" id="L159">159</span>        text: &quot;はい、みんなで一皿です。では実際の拡張のリセットを実行し、増やして返すブロックを二回試してください。結果が1、2となり、読むだけのブロックでは増えないことを確かめましょう。&quot;
 <span class="ln" id="L160">160</span>        figure:
 <span class="ln" id="L161">161</span>          asset: result_state_practice_2
 <span class="ln" id="L162">162</span>          alt: &quot;Rに「あいさつの回数を0にする」、Cに「あいさつの回数を1増やして返す」、Gに「あいさつの回数」を入れた三つのかたまり。結果は、増やすたびに1、2となり、読んだときは2のまま。&quot;
@@ -165,7 +165,7 @@
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--practice-3">会話で読む</a><span class="ln" id="L165">165</span>    - Moko.say:
 <span class="ln" id="L166">166</span>        styles: [moko]
 <span class="ln" id="L167">167</span>        anchor: practice-3
-<span class="ln" id="L168">168</span>        text: 最後にリセットして0を読むね。greetは同じ入力なら同じ文字列を返す処理で、カウンターを増やす処理とは別だと説明しよう。
+<span class="ln" id="L168">168</span>        text: &quot;最後にリセットして読んだら、0！ greetは同じものを入れたら、いつも同じ文字列。カウンターを増やすやつとは違うんだね。&quot;
 <span class="ln" id="L169">169</span>        waitFor: advance
 </div><span class="ln" id="L170">170</span>    - goto: more
 <span class="ln" id="L171">171</span><span id="scene-more"></span>  more:
@@ -179,35 +179,35 @@
 <span class="ln" id="L179">179</span>        styles: [pura]
 <span class="ln" id="L180">180</span>        anchor: question
 <span class="ln" id="L181">181</span>        text: |-
-<span class="ln" id="L182">182</span>          this.countのようなフィールドは？
+<span class="ln" id="L182">182</span>          this.countのようなフィールドについて、正しいのはどちらでしょうか？
 <span class="ln" id="L183">183</span>          A：所有範囲とリセット・保存を設計する
 <span class="ln" id="L184">184</span>          B：必ずスプライト別に保存される
-<span class="ln" id="L185">185</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L185">185</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L186">186</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--explanation">会話で読む</a><span class="ln" id="L187">187</span>    - Pura.say:
 <span class="ln" id="L188">188</span>        styles: [pura]
 <span class="ln" id="L189">189</span>        anchor: explanation
-<span class="ln" id="L190">190</span>        text: A。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しよう。自動で作品変数になるわけではないよ。
+<span class="ln" id="L190">190</span>        text: &quot;答えはAです。そのフィールドが誰の状態なのか、いつ初期化され、何が保存されるかを明示しましょう。自動で作品変数になるわけではありませんよ。&quot;
 <span class="ln" id="L191">191</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--caution-0">会話で読む</a><span class="ln" id="L192">192</span>    - Pura.say:
 <span class="ln" id="L193">193</span>        styles: [pura]
 <span class="ln" id="L194">194</span>        anchor: caution-0
-<span class="ln" id="L195">195</span>        text: この例はcountを作品の保存データへ書き出さない。SB3の保存や緑の旗で自動的に保存・初期化されるとは考えない。
+<span class="ln" id="L195">195</span>        text: &quot;この例は、countを作品の保存データへ書き出しません。念のため、SB3の保存や緑の旗で自動的に保存・初期化されるとは考えないでください。&quot;
 <span class="ln" id="L196">196</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--caution-1">会話で読む</a><span class="ln" id="L197">197</span>    - Moko.say:
 <span class="ln" id="L198">198</span>        styles: [moko]
 <span class="ln" id="L199">199</span>        anchor: caution-1
-<span class="ln" id="L200">200</span>        text: 同じ値を何度読むかが結果を変える処理は、モニター表示や繰り返し評価にも注意する。読むだけのreadCountと変更するnextCountを使い分ける。
+<span class="ln" id="L200">200</span>        text: &quot;読むだけで数が変わったら、モニター表示や繰り返し評価のたびに増えちゃうかも。だから見るだけならreadCount、変えるならnextCountだね。&quot;
 <span class="ln" id="L201">201</span>        waitFor: advance
 </div><span class="ln" id="L202">202</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#extension-authoring-state--takeaway">会話で読む</a><span class="ln" id="L203">203</span>    - Moko.say:
 <span class="ln" id="L204">204</span>        styles: [moko]
 <span class="ln" id="L205">205</span>        anchor: takeaway
 <span class="ln" id="L206">206</span>        text: |-
-<span class="ln" id="L207">207</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L208">208</span>          状態の所有範囲を決める
-<span class="ln" id="L209">209</span>          初期化とリセットの動作を設計する
-<span class="ln" id="L210">210</span>          作品の保存とJSフィールドを混同しない
+<span class="ln" id="L207">207</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L208">208</span>          この状態は誰のもの？ を先に決める
+<span class="ln" id="L209">209</span>          初期化とリセットで何が起きるかも決めとく
+<span class="ln" id="L210">210</span>          作品を保存しても、JSフィールドは別もの！
 <span class="ln" id="L211">211</span>        waitFor: advance
 </div><span class="ln" id="L212">212</span>bubbleStyles:
 <span class="ln" id="L213">213</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "自分のPCで動いた例を渡したら、相手がどの版を開けばよいか迷った。「最新版はこれ」って言ったファイルが三つあったんだ。"
+        text: "ぼくのPCで動いた例を渡したら、どの版を開けばいいのって聞かれた。「最新版はこれ」ってファイル、三つあったんだよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 使うEditor、拡張ファイル、試す入力と結果を一緒に案内したいのかな？
+        text: "よくあることです。使うEditor、拡張ファイル、試す入力と結果を、一緒に案内したいということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。必要のない権限まで要求しないことも確認したい。
+        text: "そう。あと、いらない権限までくださいって言ってないかも見たい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,21 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せます。
+        text: "すばらしい心がけです。拡張の版・権限・確認条件を整理し、受け手が再確認できる形で渡せるようになりましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 動いた！ じゃあ、よく分からない設定も全部オンで配ろう！
+        text: "動いた！ よく分かんない設定もあるけど、調べるのめんどくさいから全部オンで配ろう！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
+          - "その前に、"
           - span: {text: "必要な権限と対応環境", style: keyword}
-          - "を説明してからだよ。単純な文字列処理の例では、"
+          - "を説明しましょう。単純な文字列処理の例では、"
           - span: {text: "sandbox", style: keyword}
-          - "を外す必要はない。"
+          - "を外す必要はありませんよ。"
         figure:
           asset: figure_extension_authoring_share
           alt: "試す・配るの説明図"
@@ -81,47 +82,47 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: sandboxなしなら、なんでも速くなるから正義？
+        text: "でも、sandboxなしなら、なんでも速くなるんでしょ？ なら外したほうがよくない？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: できることと影響範囲が広がる。必要なAPIのためかを判断し、信頼するコードだけで使おう。
+        text: "外すと、できることと影響範囲が広がります。必要なAPIのためかを判断し、信頼するコードだけで使ってください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: この教材のGuideや紙芝居runtimeの権限と、ぼくの練習拡張の権限も、別の話だね。
+        text: "この教材のGuideとか紙芝居runtimeも、権限を使ってるよね。ぼくの練習拡張のとは、別の話？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: そう。例はネット通信もファイル操作も行わない。まず「モコ」「空欄」「123」で結果を確認してみよう。
+        text: "はい、別の話です。例はネット通信もファイル操作も行いません。まず「モコ」「空欄」「123」で結果を確認してみましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 公開後にopcodeや引数名を変えたら、見た目が似ていても古い作品が動かなくなるかも。
+        text: "配ったあとでopcodeとか引数名を変えたら、どうなる？ 見た目は同じでも、古い作品が動かなくなっちゃう？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 互換性の変更を説明し、版と配布元を記録しよう。対応するエディタでの実動作も確かめるんだ。
+        text: "その心配があります。互換性の変更を説明し、版と配布元を記録しましょう。対応するエディタでの実動作も確かめてくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: ソース、使い方、ライセンス、試した環境を添えれば、使う人も判断しやすいね。
+        text: "ソースと、使い方と、ライセンスと、試した環境をつけとく。お菓子の袋の裏みたいなやつだ！ あれがあると、安心して選べるもんね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: 完成例を読んで、自分の小さな一個を考えてみよう。入力・結果・影響を説明できるブロックから始めよう！
+        text: "よいたとえですね。では、完成例を読んで、ご自分の小さな一個を考えてみましょう。入力・結果・影響を説明できるブロックから始めてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「試す・配る」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「試す・配る」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -135,27 +136,27 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込まない。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作を自分で行おう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この教材の講座用スプライトは標準ブロックの比較用で、JavaScript拡張を自動では読み込みません。実装を試すときはリンク先のコードを読み、練習用プロジェクトでカスタム拡張の読み込み操作をご自分で行ってください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しよう。例は外部通信やファイル操作を行わない。
+        text: "配るJavaScriptの版を決め、id・opcode・必要な環境・読み込み方法を説明しましょう。念のため、例は外部通信やファイル操作を行わないことも書き添えてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: モコ・空欄・123の期待値、カウンターのリセット、待ち時間0〜2秒の確認を実際の拡張で行うね。標準の比較例だけで済ませない。
+        text: "モコ・空欄・123の期待値と、カウンターのリセットと、待ち時間0〜2秒。標準の比較例だけで済ませたいけど……本物の拡張でやるね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認しよう。更新時は既存作品との互換性も確認する。
+        text: "ありがとうございます。新しく開いた練習用プロジェクトへ同じファイルを読み込み、ブロックと結果を再確認してください。更新時は、既存作品との互換性も確認しましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 配布物には出典・ライセンス・既知の制限・未確認の環境を記すね。公開する前に、秘密情報や不要なURLが入っていないかコードを見直す。
+        text: "出典、ライセンス、分かってる制限、まだ試してない環境も書いとくね。公開する前に、秘密情報やいらないURLが入ってないか、コードも見直す。"
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
     - goto: more
@@ -170,35 +171,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          単純なあいさつ拡張を試すなら？
+          単純なあいさつ拡張を試すなら、どちらでしょうか？
           A：sandboxを外さず、練習作品で確認
           B：理由を調べず、すべての権限を許可
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。必要な権限から始めよう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすいね。
+        text: "答えはAです。必要な権限から始めましょう。試した環境、使い方、版や配布元も記録すると、使う人が判断しやすくなりますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: Guideや紙芝居runtimeの権限と、今作る拡張の権限は別々に確認する。教材で使っているから同じ権限が必要とは限らない。
+        text: "Guideや紙芝居runtimeの権限と、今作る拡張の権限は、別々に確認してください。教材で使っているから同じ権限が必要、とは限りません。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 拡張URLから後日違うコードが届く場合がある。共有する版と入手元を明確にし、変更内容を確認できるようにする。
+        text: "拡張URLって、あとで違うコードが届くこともあるの？ じゃあ、どの版をどこからもらうか、はっきり書く。何が変わったかも見られるようにしとく。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          必要な権限を理解して選ぶ
-          入力と境界、対応環境をテストする
-          互換性・版・使い方・ライセンスを伝える
+          ぼくも動かして確かめるね。
+          権限は、なんのためか分かってから、いるものだけ選ぶ
+          入力と境界と対応環境をテスト
+          互換性・版・使い方・ライセンスも一緒に伝える！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
