@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-import {SpriteBuilder, block, named} from '../../scripts/talk-sprite-builder.ts';
+import {SpriteBuilder, block, named} from '@kubohiroya/turbowarp-plus-guides-template/src/talk-sprite-builder.mjs';
 export function createPractice(unit: string, title: string) {
     const b = new SpriteBuilder('extension-authoring-' + unit, title);
     b.variable('入力', 'モコ'); b.variable('比較用の結果', ''); b.variable('試した回数');
